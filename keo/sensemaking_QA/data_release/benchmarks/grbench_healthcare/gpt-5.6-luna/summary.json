@@ -1,0 +1,25 @@
+{
+  "benchmark": "GRBench",
+  "domain": "healthcare",
+  "n_nodes": 47031,
+  "dangling_edges": 0,
+  "n_questions": 60,
+  "per_level": 30,
+  "budget_chars": 1800,
+  "answer_model": "gpt-5.6-luna",
+  "note": "Node names versus the real healthcare edges versus those edges rewired. Not the Graph-CoT agent. The other GRBench graphs were not downloaded.",
+  "rouge_l": {
+    "text": {
+      "n": 60.0,
+      "rouge_l": 0.011423728324683911
+    },
+    "graph": {
+      "n": 60.0,
+      "rouge_l": 0.14826923423896995
+    },
+    "graph_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.033597306033746714
+    }
+  }
+}

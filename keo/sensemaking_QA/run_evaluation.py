@@ -121,6 +121,77 @@ def load_method_answers(answers_data):
     return method_answers, failed_counts
 
 
+def drop_identical_arms(method_answers):
+    """Drop a later arm whose answers are the same strings as an earlier arm.
+
+    ``generate_ablation_answers.py`` copies ``keo_answer`` into ``graphrag_answer``.
+    Judging both sends the same text twice. Two calls on one string are not two
+    methods, and the scores need not match.
+
+    An arm is an alias only when every question id and answer text matches an
+    arm already kept. A partial overlap is kept and judged.
+    """
+    seen = {}
+    aliases = {}
+    out = {name: list(rows) for name, rows in method_answers.items()}
+    for name, _field in METHOD_FIELDS:
+        rows = out.get(name) or []
+        if not rows:
+            continue
+        signature = tuple(sorted((row.get("question_id"), row.get("answer")) for row in rows))
+        if signature in seen:
+            aliases[name] = seen[signature]
+            out[name] = []
+            continue
+        seen[signature] = name
+    return out, aliases
+
+
+def _run_standard_comparison(
+    evaluator, questions, answered_question_ids, timestamp, output_dir,
+    vanilla_answers, textchunkrag_answers, graphrag_answers,
+):
+    """Score text against graph on the four-criterion answer rubric."""
+    non_action_questions = [
+        q for q in questions
+        if q.get("category") != "action_specific"
+        and q.get("type") != "global"
+        and q.get("id") in answered_question_ids
+    ]
+    if not non_action_questions:
+        print("No standard questions to compare")
+        return
+    print(f"Comparing methods on answered standard questions (n={len(non_action_questions)})")
+    arms = {
+        "vanilla": vanilla_answers,
+        "textchunkrag": textchunkrag_answers,
+        "graphrag": graphrag_answers,
+    }
+    standard_comparison = {
+        "timestamp": timestamp,
+        "questions_evaluated": len(non_action_questions),
+        "comparisons": {},
+    }
+    any_ok = False
+    for a, b in (("vanilla", "textchunkrag"), ("vanilla", "graphrag"), ("textchunkrag", "graphrag")):
+        if not arms[a] or not arms[b]:
+            print(f"SKIP standard {a} vs {b} (missing arm)")
+            continue
+        cmp = evaluator.compare_answer_methods(
+            arms[a], arms[b], non_action_questions, a, b
+        )
+        key = f"{a}_vs_{b}"
+        standard_comparison[key] = cmp
+        standard_comparison["comparisons"][key] = cmp
+        any_ok = True
+    if any_ok:
+        path = f"{output_dir}/standard_method_comparison_{timestamp}.json"
+        evaluator.save_evaluation_results(standard_comparison, path)
+        print(f"✓ Standard method comparison saved to {path}")
+    else:
+        print("No pairwise standard comparisons (need ≥2 method arms)")
+
+
 def run_comprehensive_evaluation(
     questions_file,
     answers_file,
@@ -130,6 +201,7 @@ def run_comprehensive_evaluation(
     API_provider="nebius",
     judge_grade=None,
     final=False,
+    standard_comparison=False,
 ):
     """Run comprehensive evaluation including action-specific ground truth evaluation"""
     
@@ -227,6 +299,12 @@ def run_comprehensive_evaluation(
         answers_data = json.load(f)
     
     method_answers, failed_counts = load_method_answers(answers_data)
+    method_answers, answer_aliases = drop_identical_arms(method_answers)
+    if answer_aliases:
+        print(
+            "✓ Identical answer text judged once: "
+            + ", ".join(f"{dup} aliases {src}" for dup, src in answer_aliases.items())
+        )
 
     # Back-compat aliases used by remaining three-way code
     vanilla_answers = method_answers["vanilla"]
@@ -313,7 +391,6 @@ def run_comprehensive_evaluation(
 
         any_ok = False
         for name, answers in present.items():
-            # Prefer the primary method field; skip duplicate graphrag alias of keo when identical
             print(f"  → action scoring {name} (n={len(answers)})")
             result = evaluator.evaluate_action_specific_answers(answers, action_questions)
             action_evaluation["by_method"][name] = result
@@ -382,7 +459,7 @@ def run_comprehensive_evaluation(
         print(f"Evaluating present method arms on {len(global_questions)} global questions")
 
         # Absolute scores for every present arm (works for single-method paper-min files)
-        global_evaluation = {"timestamp": timestamp, "by_method": {}}
+        global_evaluation = {"timestamp": timestamp, "by_method": {}, "answer_aliases": answer_aliases}
         # Record the answerer on the eval itself. Skip-on-exists compares this to
         # answers_meta.json; without it a regenerated arm would inherit the old scores.
         answer_model = answers_model_from_answers_file(answers_file)
@@ -497,7 +574,8 @@ def run_comprehensive_evaluation(
                     global_evaluation["graphrag_global"] = global_evaluation["by_method"][cand]
                     break
 
-        if scored:
+        n_present = len(present)
+        if scored == n_present and scored:
             global_evaluation["partial"] = False
             global_evaluation["complete"] = True
             global_eval_file = f"{output_dir}/global_sensemaking_evaluation_{timestamp}.json"
@@ -518,52 +596,30 @@ def run_comprehensive_evaluation(
     
     else:
         print("No global sensemaking questions found")
+
+    # The anchored rejudge exists to rescore the holistic rubric. Step 5 calls the
+    # judge again, on a different rubric, for every answer in the file. That pass
+    # is not a reported table.
+    env_skip = os.environ.get("KEO_SKIP_STANDARD_COMPARISON")
+    if standard_comparison or env_skip == "0":
+        skip_standard = False
+    elif env_skip == "1":
+        skip_standard = True
+    else:
+        skip_standard = "anchored_rejudge" in os.path.abspath(output_dir)
     print("\n" + "=" * 70)
     print("STEP 5: STANDARD METHOD COMPARISON")
     print("=" * 70)
-    
-    # Standard comparison for non-action questions that have been answered
-    non_action_questions = [q for q in questions 
-                           if q.get('category') != 'action_specific' and q.get('type') != 'global' and q.get('id') in answered_question_ids]
-    
-    if non_action_questions:
-        print(f"Comparing methods on answered standard questions (n={len(non_action_questions)})")
-        arms = {
-            "vanilla": vanilla_answers,
-            "textchunkrag": textchunkrag_answers,
-            "graphrag": graphrag_answers,
-        }
-        standard_comparison = {
-            "timestamp": timestamp,
-            "questions_evaluated": len(non_action_questions),
-            "comparisons": {},
-        }
-        any_ok = False
-        for a, b in (("vanilla", "textchunkrag"), ("vanilla", "graphrag"), ("textchunkrag", "graphrag")):
-            if not arms[a] or not arms[b]:
-                print(f"SKIP standard {a} vs {b} (missing arm)")
-                continue
-            cmp = evaluator.compare_answer_methods(
-                arms[a], arms[b], non_action_questions, a, b
-            )
-            key = f"{a}_vs_{b}"
-            standard_comparison[key] = cmp
-            standard_comparison["comparisons"][key] = cmp
-            any_ok = True
-        if any_ok:
-            standard_eval_file = f"{output_dir}/standard_method_comparison_{timestamp}.json"
-            evaluator.save_evaluation_results(standard_comparison, standard_eval_file)
-            print(f"✓ Standard method comparison saved to {standard_eval_file}")
-        else:
-            print("No pairwise standard comparisons (need ≥2 method arms)")
-        
-        print("\nStandard Evaluation Summary:")
-        print("=" * 50)
-        print(f"Questions Evaluated: {len(non_action_questions)}")
-        print("\nPairwise Standard Comparisons:")
-        for key, cmp in standard_comparison.get("comparisons", {}).items():
-            summary = cmp.get("evaluation_summary", "N/A") if isinstance(cmp, dict) else "N/A"
-            print(f"  {key}: {summary}")
+    if skip_standard:
+        print(
+            "Skipped. Holistic scores are already saved. "
+            "Pass --standard-comparison to score the other rubric too."
+        )
+    else:
+        _run_standard_comparison(
+            evaluator, questions, answered_question_ids, timestamp, output_dir,
+            vanilla_answers, textchunkrag_answers, graphrag_answers,
+        )
     
     print("\n" + "=" * 70)
     print("EVALUATION COMPLETE!")
@@ -645,6 +701,11 @@ def main():
         help='Use final-tier judge model (claude-sonnet-5 / sonnet / gpt-5.6-terra)'
     )
     parser.add_argument(
+        '--standard-comparison',
+        action='store_true',
+        help='Also score the four-criterion answer rubric. Off for anchored_rejudge, which reports the holistic scores only.'
+    )
+    parser.add_argument(
         '--API-provider',
         default="nebius",
         help='API provider for HuggingFace InferenceClient (only used when provider=huggingface, default: nebius)'
@@ -662,12 +723,14 @@ def main():
             API_provider=args.API_provider,
             judge_grade=args.judge_grade,
             final=args.final,
+            standard_comparison=args.standard_comparison,
         )
         print("\n✅ Evaluation completed successfully!")
     except Exception as e:
         print(f"\n❌ Error in evaluation: {e}")
         import traceback
         traceback.print_exc()
+        raise SystemExit(1) from e
 
 if __name__ == "__main__":
     main()

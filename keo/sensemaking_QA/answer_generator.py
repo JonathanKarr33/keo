@@ -1724,12 +1724,17 @@ Analysis:
             else:
                 structure_graph = undirected_subgraph
 
-            connected_components = list(nx.connected_components(structure_graph))
+            connected_components = sorted(
+                nx.connected_components(structure_graph),
+                key=lambda comp: max((seed_sims.get(n, 0.0) for n in comp), default=0.0),
+                reverse=True,
+            )
 
             context_narratives = []
             evidence_triples = []
+            path_i = 0
             
-            for i, component in enumerate(connected_components):
+            for component in connected_components:
                 if len(component) < 2:
                     continue
                     
@@ -1740,12 +1745,16 @@ Analysis:
                     # already selected under budget; nothing further to prune
                     structure = component_undirected
                 elif self.use_mst:
-                    structure = self._find_maximum_spanning_tree(component_undirected)
+                    structure = self._find_maximum_spanning_tree(
+                        component_undirected, seed_sims
+                    )
                 else:
                     structure = component_undirected
                 
                 if structure and len(structure.edges()) > 0:
-                    narrative = self._generate_narrative_from_mst(structure, component_subgraph)
+                    narrative = self._generate_narrative_from_mst(
+                        structure, component_subgraph, seed_sims
+                    )
                     if narrative:
                         # Same surface form as the MST arm on purpose: only the edge
                         # selection differs, so a judge cannot reward the format.
@@ -1754,7 +1763,8 @@ Analysis:
                             if self.selector == "subgraph" and not self.use_mst
                             else "Knowledge Path"
                         )
-                        context_narratives.append(f"{label} {i+1}:\n{narrative}")
+                        path_i += 1
+                        context_narratives.append(f"{label} {path_i}:\n{narrative}")
                     for u, v, data in structure.edges(data=True):
                         if self.strip_relations:
                             rel = "related_to"
@@ -1774,6 +1784,15 @@ Analysis:
                             "weight": w,
                         })
             
+            covered = {t["head"] for t in evidence_triples} | {t["tail"] for t in evidence_triples}
+            lone_seeds = [n for n in top_nodes if n not in covered]
+            if lone_seeds:
+                context_narratives.insert(
+                    0,
+                    "Query entities with no retained edge:\n"
+                    + ", ".join(str(n) for n in lone_seeds),
+                )
+
             conf = float(np.mean(list(seed_sims.values()))) if seed_sims else 0.0
             self._last_evidence = {
                 "seed_nodes": [{"id": n, "sim": float(seed_sims.get(n, 0.0))} for n in top_nodes],
@@ -1898,7 +1917,7 @@ Analysis:
             "questions_with_high_severity_candidates": len(recalls),
         }
 
-    def _find_maximum_spanning_tree(self, graph: nx.Graph) -> nx.Graph:
+    def _find_maximum_spanning_tree(self, graph: nx.Graph, seed_sims: Dict[str, float] = None) -> nx.Graph:
         """
         Find Maximum Spanning Tree using edge weights
         
@@ -1910,43 +1929,62 @@ Analysis:
         """
         try:
             # Ensure we have a connected graph
-            if not nx.is_connected(graph):
-                # Get the largest connected component
-                largest_cc = max(nx.connected_components(graph), key=len)
-                graph = graph.subgraph(largest_cc)
+            if graph.number_of_nodes() and not nx.is_connected(graph):
+                comps = list(nx.connected_components(graph))
+                seed_sims = seed_sims or {}
+                def _seed_rank(comp):
+                    return max((float(seed_sims.get(n, 0.0)) for n in comp), default=0.0)
+                ranked = max(comps, key=_seed_rank)
+                chosen = ranked if _seed_rank(ranked) > 0 else max(comps, key=len)
+                graph = graph.subgraph(chosen).copy()
             
             # Check if edges have weights
             has_weights = any('weight' in data for _, _, data in graph.edges(data=True))
             
+            seed_sims = seed_sims or {}
+            # Equal corpus weights are a tie. A small bonus keeps edges that touch
+            # the query seeds ahead of a high-degree hub such as "AIRCRAFT".
+            work = graph.copy()
+            for u, v, data in work.edges(data=True):
+                base = float(data.get("weight", 1.0) or 1.0)
+                data["mst_key"] = base + 1e-3 * (
+                    float(seed_sims.get(u, 0.0)) + float(seed_sims.get(v, 0.0))
+                )
             if has_weights:
                 # For maximum spanning tree, we need to negate weights for minimum spanning tree algorithm
                 # or use maximum_spanning_tree if available
                 try:
-                    mst = nx.maximum_spanning_tree(graph, weight='weight')
+                    mst = nx.maximum_spanning_tree(work, weight='mst_key')
                 except:
                     # Fallback: negate weights and use minimum spanning tree
-                    temp_graph = graph.copy()
+                    temp_graph = work.copy()
                     for u, v, data in temp_graph.edges(data=True):
-                        if 'weight' in data:
-                            data['weight'] = -data['weight']
-                    mst = nx.minimum_spanning_tree(temp_graph, weight='weight')
-                    # Restore original weights
+                        data['mst_key'] = -float(data.get('mst_key', 1.0))
+                    mst = nx.minimum_spanning_tree(temp_graph, weight='mst_key')
                     for u, v, data in mst.edges(data=True):
-                        if 'weight' in data:
-                            data['weight'] = -data['weight']
+                        src = work.get_edge_data(u, v) or {}
+                        if 'weight' in src:
+                            data['weight'] = src['weight']
             else:
                 # If no weights, treat all edges as weight 1
                 for u, v in graph.edges():
                     graph[u][v]['weight'] = 1.0
-                mst = nx.maximum_spanning_tree(graph, weight='weight')
-            
+                mst = nx.maximum_spanning_tree(work, weight='mst_key')
+
+            for _, _, data in mst.edges(data=True):
+                data.pop("mst_key", None)
             return mst
             
         except Exception as e:
             print(f"Error finding MST: {e}")
             return nx.Graph()
     
-    def _generate_narrative_from_mst(self, mst: nx.Graph, original_graph: nx.Graph) -> str:
+    def _generate_narrative_from_mst(
+        self,
+        mst: nx.Graph,
+        original_graph: nx.Graph,
+        seed_sims: Dict[str, float] = None,
+    ) -> str:
         """
         Generate textual narrative from MST using DFS traversal
         
@@ -1961,21 +1999,24 @@ Analysis:
             if len(mst.edges()) == 0:
                 return ""
             
-            # Find the edge with maximum weight to start DFS
-            max_weight = -float('inf')
-            start_edge = None
-            
-            for u, v, data in mst.edges(data=True):
-                weight = data.get('weight', 0)
-                if weight > max_weight:
-                    max_weight = weight
-                    start_edge = (u, v)
-            
-            if not start_edge:
-                return ""
-            
-            # Start DFS from one node of the maximum weight edge
-            start_node = start_edge[0]
+            seed_sims = seed_sims or {}
+            seeded = [n for n in mst.nodes() if seed_sims.get(n, 0.0) > 0]
+            if seeded:
+                start_node = max(seeded, key=lambda n: seed_sims.get(n, 0.0))
+            else:
+                # Find the edge with maximum weight to start DFS
+                max_weight = -float('inf')
+                start_edge = None
+
+                for u, v, data in mst.edges(data=True):
+                    weight = data.get('weight', 0)
+                    if weight > max_weight:
+                        max_weight = weight
+                        start_edge = (u, v)
+
+                if not start_edge:
+                    return ""
+                start_node = start_edge[0]
             visited = set()
             narrative_parts = []
             

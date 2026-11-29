@@ -1,3 +1,18 @@
+async function nextPage(who, role) {
+  if (role === "adjudicator" || who === "3") return "adjudicate.html";
+  const [sev, e4b] = await Promise.all([
+    fetch("/api/severity/labels").then((r) => r.json()),
+    fetch("/api/e4b/labels").then((r) => r.json()),
+  ]);
+  const sevN = ((sev.summary || {}).by_annotator || {})[who] || {};
+  const e4bN = ((e4b.summary || {}).by_annotator || {})[who] || {};
+  const sevMax = (sev.summary && sev.summary.n_items) || 100;
+  const e4bMax = (e4b.summary && e4b.summary.n_items) || 17;
+  if ((sevN.n_rated || 0) < sevMax) return "severity.html";
+  if ((e4bN.n_rated || 0) < e4bMax) return "e4b.html";
+  return "status.html";
+}
+
 (() => {
   const { api, setToken, headers, token } = window.KEOAuth;
   const form = document.getElementById("login-form");
@@ -5,8 +20,8 @@
 
   if (token()) {
     api("/api/me", { headers: headers() })
-      .then((me) => {
-        location.href = me.role === "adjudicator" ? "adjudicate.html" : "rate.html";
+      .then(async (me) => {
+        location.href = await nextPage(me.annotator, me.role);
       })
       .catch(() => {
         window.KEOAuth.clearToken();
@@ -28,7 +43,7 @@
         body: JSON.stringify({ annotator: who, password: pw }),
       });
       setToken(data.token);
-      location.href = data.role === "adjudicator" ? "adjudicate.html" : "rate.html";
+      location.href = await nextPage(who, data.role);
     } catch (ex) {
       err.textContent = ex.message || "Login failed";
       err.hidden = false;

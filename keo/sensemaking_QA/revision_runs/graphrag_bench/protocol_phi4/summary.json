@@ -1,0 +1,24 @@
+{
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_chunks": 1349,
+  "n_questions": 60,
+  "budget_chars": 1800,
+  "answer_model": "mlx-community/phi-4-4bit",
+  "style": "graph",
+  "note": "Text chunks versus a kNN chunk graph versus that graph rewired. Not the GraphRAG or LightRAG codebases.",
+  "rouge_l": {
+    "text": {
+      "n": 60.0,
+      "rouge_l": 0.25691246609429236
+    },
+    "graph": {
+      "n": 60.0,
+      "rouge_l": 0.25691246609429236
+    },
+    "graph_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.25691246609429236
+    }
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "description": "Headline numbers recomputed from the files in this release. A nonsignificant gap is not equivalence. Official program scores are not the homemade retrieval scores.",
+  "anchored_rescore": {
+    "replaces_published_tables": false,
+    "rubric": "mean of five holistic criteria on 83 questions",
+    "g31b_sonnet": {
+      "reportable": true,
+      "reason": "Complete seven-arm rescore."
+    },
+    "runs": {
+      "e4b_haiku": {
+        "reportable": true,
+        "source": "judges/anchored/e4b_haiku.json",
+        "means": {
+          "textchunkrag": 2.417,
+          "keo": 2.222,
+          "chunk_tok": 2.508,
+          "chunk_sum": 2.59,
+          "chunk_dedup": 2.467,
+          "keo_shuf": 2.267,
+          "keo_norel": 2.195
+        },
+        "means_full": {
+          "textchunkrag": 2.416867469879518,
+          "keo": 2.2216867469879515,
+          "chunk_tok": 2.5084337349397594,
+          "chunk_sum": 2.5903614457831323,
+          "chunk_dedup": 2.4674698795180725,
+          "keo_shuf": 2.2674698795180723,
+          "keo_norel": 2.1951807228915663
+        }
+      },
+      "e4b_sonnet": {
+        "reportable": true,
+        "source": "judges/anchored/e4b_sonnet.json",
+        "means": {
+          "textchunkrag": 1.901,
+          "keo": 1.961,
+          "chunk_tok": 2.007,
+          "chunk_sum": 2.152,
+          "chunk_dedup": 1.877,
+          "keo_shuf": 1.952,
+          "keo_norel": 1.952
+        },
+        "means_full": {
+          "textchunkrag": 1.9012048192771087,
+          "keo": 1.96144578313253,
+          "chunk_tok": 2.00722891566265,
+          "chunk_sum": 2.1518072289156627,
+          "chunk_dedup": 1.87710843373494,
+          "keo_shuf": 1.9518072289156627,
+          "keo_norel": 1.9518072289156627
+        }
+      },
+      "e4b_gpt": {
+        "reportable": true,
+        "source": "judges/anchored/e4b_gpt.json",
+        "means": {
+          "textchunkrag": 2.347,
+          "keo": 2.386,
+          "chunk_tok": 2.439,
+          "chunk_sum": 2.511,
+          "chunk_dedup": 2.325,
+          "keo_shuf": 2.33,
+          "keo_norel": 2.352
+        },
+        "means_full": {
+          "textchunkrag": 2.346987951807229,
+          "keo": 2.3855421686746987,
+          "chunk_tok": 2.43855421686747,
+          "chunk_sum": 2.5108433734939757,
+          "chunk_dedup": 2.325301204819277,
+          "keo_shuf": 2.3301204819277106,
+          "keo_norel": 2.3518072289156624
+        }
+      },
+      "phi4_haiku": {
+        "reportable": true,
+        "source": "judges/anchored/phi4_haiku.json",
+        "means": {
+          "textchunkrag": 2.371,
+          "keo": 2.424,
+          "chunk_tok": 2.366,
+          "chunk_sum": 2.542,
+          "chunk_dedup": 2.386,
+          "keo_shuf": 2.414,
+          "keo_norel": 2.506
+        },
+        "means_full": {
+          "textchunkrag": 2.3710843373493975,
+          "keo": 2.4240963855421684,
+          "chunk_tok": 2.3662650602409636,
+          "chunk_sum": 2.5421686746987953,
+          "chunk_dedup": 2.3855421686746987,
+          "keo_shuf": 2.4144578313253016,
+          "keo_norel": 2.5060240963855422
+        }
+      },
+      "phi4_sonnet": {
+        "reportable": true,
+        "source": "judges/anchored/phi4_sonnet.json",
+        "means": {
+          "textchunkrag": 2.002,
+          "keo": 2.188,
+          "chunk_tok": 2.087,
+          "chunk_sum": 2.272,
+          "chunk_dedup": 1.986,
+          "keo_shuf": 2.152,
+          "keo_norel": 2.212
+        },
+        "means_full": {
+          "textchunkrag": 2.0024096385542167,
+          "keo": 2.1879518072289157,
+          "chunk_tok": 2.086746987951807,
+          "chunk_sum": 2.272289156626506,
+          "chunk_dedup": 1.985542168674699,
+          "keo_shuf": 2.1518072289156627,
+          "keo_norel": 2.212048192771084
+        }
+      },
+      "g31b_haiku": {
+        "reportable": true,
+        "source": "judges/anchored/g31b_haiku.json",
+        "means": {
+          "textchunkrag": 2.935,
+          "keo": 3.207,
+          "chunk_tok": 3.166,
+          "chunk_sum": 3.202,
+          "chunk_dedup": 2.925,
+          "keo_shuf": 3.258,
+          "keo_norel": 3.193
+        },
+        "means_full": {
+          "textchunkrag": 2.9349397590361446,
+          "keo": 3.2072289156626503,
+          "chunk_tok": 3.166265060240964,
+          "chunk_sum": 3.2024096385542165,
+          "chunk_dedup": 2.9253012048192772,
+          "keo_shuf": 3.257831325301205,
+          "keo_norel": 3.1927710843373496
+        }
+      },
+      "g31b_sonnet": {
+        "reportable": true,
+        "source": "judges/anchored/g31b_sonnet.json",
+        "means": {
+          "textchunkrag": 2.525,
+          "keo": 2.773,
+          "chunk_tok": 2.901,
+          "chunk_sum": 2.86,
+          "chunk_dedup": 2.489,
+          "keo_shuf": 2.894,
+          "keo_norel": 2.875
+        },
+        "means_full": {
+          "textchunkrag": 2.525301204819277,
+          "keo": 2.773493975903614,
+          "chunk_tok": 2.9012048192771083,
+          "chunk_sum": 2.860240963855422,
+          "chunk_dedup": 2.4891566265060243,
+          "keo_shuf": 2.893975903614458,
+          "keo_norel": 2.8746987951807226
+        }
+      }
+    }
+  },
+  "official_programs": {
+    "graphrag": {
+      "reportable": true,
+      "note": "GraphRAG 3.3.0. Its own retrieval, not the 1,800-character cap.",
+      "rouge_l": {
+        "basic": 0.271,
+        "local": 0.239,
+        "global": 0.177
+      },
+      "rouge_l_full": {
+        "basic": 0.27107533183233296,
+        "local": 0.23922066998478836,
+        "global": 0.17683720021820168
+      }
+    },
+    "lightrag": {
+      "reportable": true,
+      "note": "LightRAG 1.5.8. Its own retrieval, not the 1,800-character cap. Not the homemade theme split.",
+      "rouge_l": {
+        "naive": 0.249,
+        "local": 0.265,
+        "global": 0.276,
+        "hybrid": 0.256
+      },
+      "rouge_l_full": {
+        "naive": 0.24868037349960642,
+        "local": 0.2649393870236235,
+        "global": 0.2756067499355795,
+        "hybrid": 0.2556426609451317
+      }
+    }
+  },
+  "this_paper_retrieval": {
+    "graphrag_bench_280": {
+      "note": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "reportable_as_graph_test": true,
+      "models": {
+        "gpt-5.6-luna": {
+          "rouge_l": {
+            "text": 0.274,
+            "graph": 0.266,
+            "graph_shuffled": 0.272
+          },
+          "rouge_l_full": {
+            "text": 0.2743863030368544,
+            "graph": 0.2660905778337556,
+            "graph_shuffled": 0.2719652580106594
+          },
+          "answer_files": {
+            "text": "benchmarks/graphrag_bench_280/gpt-5.6-luna/text.json",
+            "graph": "benchmarks/graphrag_bench_280/gpt-5.6-luna/graph.json",
+            "graph_shuffled": "benchmarks/graphrag_bench_280/gpt-5.6-luna/graph_shuffled.json"
+          }
+        },
+        "phi4": {
+          "rouge_l": {
+            "text": 0.273,
+            "graph": 0.251,
+            "graph_shuffled": 0.253
+          },
+          "rouge_l_full": {
+            "text": 0.27339566856593667,
+            "graph": 0.25062586909887846,
+            "graph_shuffled": 0.2531538111662682
+          },
+          "answer_files": {
+            "text": "benchmarks/graphrag_bench_280/phi4/text.json",
+            "graph": "benchmarks/graphrag_bench_280/phi4/graph.json",
+            "graph_shuffled": "benchmarks/graphrag_bench_280/phi4/graph_shuffled.json"
+          }
+        },
+        "gemma4_31b": {
+          "rouge_l": {
+            "text": 0.299,
+            "graph": 0.291,
+            "graph_shuffled": 0.289
+          },
+          "rouge_l_full": {
+            "text": 0.29894294375318503,
+            "graph": 0.29052977165753757,
+            "graph_shuffled": 0.28934862476072803
+          },
+          "answer_files": {
+            "text": "benchmarks/graphrag_bench_280/gemma4_31b/text.json",
+            "graph": "benchmarks/graphrag_bench_280/gemma4_31b/graph.json",
+            "graph_shuffled": "benchmarks/graphrag_bench_280/gemma4_31b/graph_shuffled.json"
+          }
+        }
+      }
+    },
+    "graphrag_bench_900_not_a_graph_test": {
+      "note": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "reportable_as_graph_test": false,
+      "models": {
+        "gpt-5.6-luna": {
+          "rouge_l": {
+            "text": 0.247,
+            "graph": 0.249,
+            "graph_shuffled": 0.25
+          },
+          "rouge_l_full": {
+            "text": 0.2466932811761182,
+            "graph": 0.2486896776833477,
+            "graph_shuffled": 0.24995999876019803
+          },
+          "answer_files": {
+            "text": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/text.json",
+            "graph": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/graph.json",
+            "graph_shuffled": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/graph_shuffled.json"
+          }
+        },
+        "phi4": {
+          "rouge_l": {
+            "text": 0.257,
+            "graph": 0.257,
+            "graph_shuffled": 0.257
+          },
+          "rouge_l_full": {
+            "text": 0.25691246609429236,
+            "graph": 0.25691246609429236,
+            "graph_shuffled": 0.25691246609429236
+          },
+          "answer_files": {
+            "text": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/text.json",
+            "graph": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/graph.json",
+            "graph_shuffled": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/graph_shuffled.json"
+          }
+        }
+      }
+    },
+    "lightrag_style": {
+      "note": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "reportable_as_graph_test": false,
+      "models": {
+        "gpt-5.6-luna": {
+          "rouge_l": {
+            "low": 0.259,
+            "high": 0.242,
+            "hybrid": 0.265,
+            "hybrid_shuffled": 0.246
+          },
+          "rouge_l_full": {
+            "low": 0.2586344423750018,
+            "high": 0.24162829920318252,
+            "hybrid": 0.2648610587090003,
+            "hybrid_shuffled": 0.24562493140579664
+          },
+          "answer_files": {
+            "low": "benchmarks/lightrag_style/gpt-5.6-luna/low.json",
+            "high": "benchmarks/lightrag_style/gpt-5.6-luna/high.json",
+            "hybrid": "benchmarks/lightrag_style/gpt-5.6-luna/hybrid.json",
+            "hybrid_shuffled": "benchmarks/lightrag_style/gpt-5.6-luna/hybrid_shuffled.json"
+          }
+        },
+        "phi4": {
+          "rouge_l": {
+            "low": 0.257,
+            "high": 0.233,
+            "hybrid": 0.253,
+            "hybrid_shuffled": 0.251
+          },
+          "rouge_l_full": {
+            "low": 0.25691246609429236,
+            "high": 0.23253930664422598,
+            "hybrid": 0.2527075643183538,
+            "hybrid_shuffled": 0.2509974957570869
+          },
+          "answer_files": {
+            "low": "benchmarks/lightrag_style/phi4/low.json",
+            "high": "benchmarks/lightrag_style/phi4/high.json",
+            "hybrid": "benchmarks/lightrag_style/phi4/hybrid.json",
+            "hybrid_shuffled": "benchmarks/lightrag_style/phi4/hybrid_shuffled.json"
+          }
+        },
+        "gemma4_31b": {
+          "rouge_l": {
+            "low": 0.293,
+            "high": 0.241,
+            "hybrid": 0.279,
+            "hybrid_shuffled": 0.257
+          },
+          "rouge_l_full": {
+            "low": 0.29254775740799094,
+            "high": 0.24141104274485276,
+            "hybrid": 0.27887023046269305,
+            "hybrid_shuffled": 0.2569370887668428
+          },
+          "answer_files": {
+            "low": "benchmarks/lightrag_style/gemma4_31b/low.json",
+            "high": "benchmarks/lightrag_style/gemma4_31b/high.json",
+            "hybrid": "benchmarks/lightrag_style/gemma4_31b/hybrid.json",
+            "hybrid_shuffled": "benchmarks/lightrag_style/gemma4_31b/hybrid_shuffled.json"
+          }
+        }
+      }
+    },
+    "grbench_healthcare": {
+      "note": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "reportable_as_graph_test": true,
+      "models": {
+        "gpt-5.6-luna": {
+          "rouge_l": {
+            "text": 0.011,
+            "graph": 0.148,
+            "graph_shuffled": 0.034
+          },
+          "rouge_l_full": {
+            "text": 0.011423728324683911,
+            "graph": 0.14826923423896995,
+            "graph_shuffled": 0.033597306033746714
+          },
+          "answer_files": {
+            "text": "benchmarks/grbench_healthcare/gpt-5.6-luna/text.json",
+            "graph": "benchmarks/grbench_healthcare/gpt-5.6-luna/graph.json",
+            "graph_shuffled": "benchmarks/grbench_healthcare/gpt-5.6-luna/graph_shuffled.json"
+          }
+        },
+        "phi4": {
+          "rouge_l": {
+            "text": 0.008,
+            "graph": 0.094,
+            "graph_shuffled": 0.008
+          },
+          "rouge_l_full": {
+            "text": 0.007618455331633626,
+            "graph": 0.0940379602681736,
+            "graph_shuffled": 0.007576440023400448
+          },
+          "answer_files": {
+            "text": "benchmarks/grbench_healthcare/phi4/text.json",
+            "graph": "benchmarks/grbench_healthcare/phi4/graph.json",
+            "graph_shuffled": "benchmarks/grbench_healthcare/phi4/graph_shuffled.json"
+          }
+        },
+        "gemma4_31b": {
+          "rouge_l": {
+            "text": 0.008,
+            "graph": 0.128,
+            "graph_shuffled": 0.007
+          },
+          "rouge_l_full": {
+            "text": 0.007824675324675325,
+            "graph": 0.1281831267619019,
+            "graph_shuffled": 0.0074611135990446335
+          },
+          "answer_files": {
+            "text": "benchmarks/grbench_healthcare/gemma4_31b/text.json",
+            "graph": "benchmarks/grbench_healthcare/gemma4_31b/graph.json",
+            "graph_shuffled": "benchmarks/grbench_healthcare/gemma4_31b/graph_shuffled.json"
+          }
+        }
+      }
+    }
+  },
+  "phi4_followup": {
+    "phi4_labeled": {
+      "haiku": {
+        "keo": 2.417
+      },
+      "sonnet": {
+        "keo": 2.12
+      },
+      "gpt": {
+        "keo": 2.412
+      }
+    },
+    "phi4_stripped": {
+      "haiku": {
+        "keo": 2.446
+      },
+      "sonnet": {
+        "keo": 2.125
+      },
+      "gpt": {
+        "keo": 2.388
+      }
+    },
+    "phi4_shuffled": {
+      "haiku": {
+        "keo_shuf": 2.371
+      },
+      "sonnet": {
+        "keo_shuf": 2.043
+      }
+    },
+    "phi4_closed_book": {
+      "haiku": {
+        "vanilla": 2.111
+      },
+      "sonnet": {
+        "vanilla": 1.651
+      }
+    },
+    "phi4_supported": {
+      "haiku": {
+        "keo": 2.316
+      },
+      "sonnet": {
+        "keo": 2.128
+      }
+    },
+    "phi4_supported_shuffle": {
+      "haiku": {
+        "keo_shuf": 2.41
+      },
+      "sonnet": {
+        "keo_shuf": 2.111
+      }
+    },
+    "main_graph/phi4_labeled": {
+      "haiku": {
+        "keo": 2.349
+      },
+      "sonnet": {
+        "keo": 2.065
+      },
+      "gpt": {
+        "keo": 2.378
+      }
+    },
+    "main_graph/phi4_stripped": {
+      "haiku": {
+        "keo_norel": 2.417
+      },
+      "sonnet": {
+        "keo_norel": 2.08
+      },
+      "gpt": {
+        "keo_norel": 2.381
+      }
+    },
+    "main_graph/phi4_labeled_shuffle": {
+      "haiku": {
+        "keo_shuf": 2.282
+      },
+      "sonnet": {
+        "keo_shuf": 2.01
+      },
+      "gpt": {
+        "keo_shuf": 2.323
+      }
+    },
+    "main_graph/phi4_labeled_shuffle_s29": {
+      "haiku": {
+        "keo_shuf": 2.342
+      },
+      "sonnet": {
+        "keo_shuf": 2.101
+      },
+      "gpt": {
+        "keo_shuf": 2.342
+      }
+    },
+    "main_graph/phi4_labeled_shuffle_s47": {
+      "haiku": {
+        "keo_shuf": 2.342
+      },
+      "sonnet": {
+        "keo_shuf": 1.995
+      },
+      "gpt": {
+        "keo_shuf": 2.376
+      }
+    }
+  },
+  "release": {
+    "final": true,
+    "refresh": "python3 keo/sensemaking_QA/build_data_release.py",
+    "note": "This snapshot includes the finished Gemma-4 31B Sonnet rescore. The builder replaces this directory. Do not hand-edit scores.json."
+  }
+}

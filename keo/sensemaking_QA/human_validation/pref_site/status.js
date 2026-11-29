@@ -2,6 +2,9 @@
   const summary = document.getElementById("summary");
   const agree = document.getElementById("agree");
   const tbody = document.querySelector("#labels-table tbody");
+  const e4bSummary = document.getElementById("e4b-summary");
+  const e4bAgree = document.getElementById("e4b-agree");
+  const e4bBody = document.querySelector("#e4b-table tbody");
   const sevSummary = document.getElementById("sev-summary");
   const sevAgree = document.getElementById("sev-agree");
   const sevBody = document.querySelector("#sev-table tbody");
@@ -75,6 +78,64 @@
       });
   }
 
+  function loadE4b() {
+    return fetch("/api/e4b/labels")
+      .then((r) => r.json())
+      .then((data) => {
+        const by = (data.summary && data.summary.by_annotator) || {};
+        const cons = (data.summary && data.summary.consensus) || {};
+        const nItems = (data.summary && data.summary.n_items) || 17;
+        const nDisc = (data.summary && data.summary.disagreements) || 0;
+
+        e4bSummary.innerHTML = ["1", "2", "3"]
+          .map((who) => {
+            const row = by[who] || {};
+            const n = row.n_rated ?? 0;
+            const pct = Math.round((100 * n) / nItems);
+            const title = who === "3" ? "Adjudicator" : `Annotator ${who}`;
+            return `<div class="status-card">
+              <h2>${title}</h2>
+              <p class="big">${n} <span>/ ${nItems}</span></p>
+              <div class="mini-bar"><span style="width:${Math.min(pct, 100)}%"></span></div>
+              <p class="sub">Updated ${esc(row.updated_at || "—")}</p>
+            </div>`;
+          })
+          .join("");
+
+        e4bAgree.hidden = false;
+        e4bAgree.innerHTML = `<strong>E4B consensus</strong>
+          agree ${cons.n_agree ?? 0} ·
+          <span class="agree-pct">${cons.n_open ?? nItems} open</span>
+          <span class="agree-hint">${nDisc} disagreements where both primaries voted</span>`;
+
+        const rows = data.rows || [];
+        e4bBody.innerHTML = rows.length
+          ? rows
+              .map((r) => {
+                const sys = String(r.preference_system || "");
+                const badge =
+                  sys === "tie" || sys === "neither"
+                    ? "badge-neither"
+                    : sys === "keo"
+                      ? "badge-keo"
+                      : "badge-tok";
+                const sysCell = sys
+                  ? `<span class="badge ${badge}">${esc(sys)}</span>`
+                  : "—";
+                return `<tr>
+              <td>${esc(r.annotator)}${r.annotator === "3" ? " (adj)" : ""}</td>
+              <td>${esc(r.item_num)}</td>
+              <td><code>${esc(r.item_id)}</code></td>
+              <td>${esc(r.preference_ab)}</td>
+              <td>${sysCell}</td>
+              <td class="when">${esc(r.updated_at)}</td>
+            </tr>`;
+              })
+              .join("")
+          : `<tr><td colspan="6" class="empty">No E4B votes yet — open E4B.</td></tr>`;
+      });
+  }
+
   function loadSeverity() {
     return fetch("/api/severity/labels")
       .then((r) => r.json())
@@ -129,12 +190,12 @@
           : `<tr><td colspan="5" class="empty">No severity votes yet — open Severity.</td></tr>`;
 
         paths.textContent =
-          "Prefs: human_pref_votes_annotator{1,2,3}.json · Severity: severity_votes_annotator{1,2,3}.json · severity_consensus.json (prior key stays offline)";
+          "Pairs, E4B, and severity each keep votes for annotators 1, 2, and 3. The scoring keys stay offline.";
       });
   }
 
   function load() {
-    Promise.all([loadPrefs(), loadSeverity()]).catch((err) => {
+    Promise.all([loadPrefs(), loadE4b(), loadSeverity()]).catch((err) => {
       summary.innerHTML = `<p class="error">Could not load: ${esc(err.message)}</p>`;
     });
   }

@@ -111,6 +111,23 @@ def test_unrelated_prose_does_not_capture_a_number():
     print(f"  {len(cases)} prose lines yielded no score (no delimiter, no number taken)")
 
 
+def test_spaced_label_matches_underscore_criterion():
+    """The answer prompt says 'Human Enfranchisement'; the key uses an underscore."""
+    text = (
+        "Comprehensiveness: 4 - covers the question\n"
+        "Human Enfranchisement: 2 - no sources cited\n"
+        "Diversity: 3 - one extra angle\n"
+        "Faithfulness: 5 - grounded\n"
+    )
+    scores, report = parse_criterion_scores(
+        text,
+        ["comprehensiveness", "human_enfranchisement", "diversity", "faithfulness"],
+    )
+    assert scores["human_enfranchisement"] == 2.0, scores
+    assert report["missing"] == [], report
+    print("  'Human Enfranchisement' fills human_enfranchisement")
+
+
 def test_later_mention_wins():
     """Judges restate scores in summaries; the trailing value was what the old code kept."""
     text = "Synthesis Quality: 2 - initial read\nSynthesis Quality: 4 - on reflection\n"
@@ -251,6 +268,7 @@ def main():
         ("out-of-scale rejected", test_out_of_scale_numbers_are_rejected),
         ("no-number reported", test_missing_number_is_reported_not_invented),
         ("prose not captured", test_unrelated_prose_does_not_capture_a_number),
+        ("spaced label matches underscore key", test_spaced_label_matches_underscore_criterion),
         ("later mention wins", test_later_mention_wins),
         ("scale bounds inclusive", test_scale_bounds_are_inclusive),
         ("total failure visible", test_total_parse_failure_is_visible),

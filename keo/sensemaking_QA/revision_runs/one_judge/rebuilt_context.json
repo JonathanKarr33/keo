@@ -1,0 +1,148 @@
+{
+  "context": "Graph-based Knowledge Context:\n\nQuery entities with no retained edge:\nBAD OIL LEAK, POWER FAILURE, COMPRESSOR STALL, CRACKED ENGINE CASE, CRACKED WINDSHIELD\n\nKnowledge Path 2:\nWorn Out & Ineffective Brakes, which relates to Struck\n\nKnowledge Path 3:\nAnnual Inspection, which relates to Aircraft, which relates to Brake Problems, which relates to Parking, which relates to Rpm Loss, which relates to Descent, which relates to Nosed Over In Furrows, which relates to Ferry Flight\n\nKnowledge Path 4:\nFuel Exhaustion, which relates to Fuel Siphoned\n\nKnowledge Path 6:\nFuel Contamination, which relates to Fuel Filter, which relates to Airframe Fuel Filter, which relates to Engine Driven Fuel Pump Filter",
+  "evidence": {
+    "seed_nodes": [
+      {
+        "id": "BAD OIL LEAK",
+        "sim": 0.3991393813902485
+      },
+      {
+        "id": "WORN OUT & INEFFECTIVE BRAKES",
+        "sim": 0.38772102273405246
+      },
+      {
+        "id": "ANNUAL INSPECTION",
+        "sim": 0.3404818867069669
+      },
+      {
+        "id": "FUEL EXHAUSTION",
+        "sim": 0.32224408578125985
+      },
+      {
+        "id": "POWER FAILURE",
+        "sim": 0.3050986530773776
+      },
+      {
+        "id": "FUEL CONTAMINATION",
+        "sim": 0.3006085590773508
+      },
+      {
+        "id": "COMPRESSOR STALL",
+        "sim": 0.3000916140552595
+      },
+      {
+        "id": "BRAKE PROBLEMS",
+        "sim": 0.2808217709264523
+      },
+      {
+        "id": "CRACKED ENGINE CASE",
+        "sim": 0.25507875411545405
+      },
+      {
+        "id": "CRACKED WINDSHIELD",
+        "sim": 0.25495646287303014
+      }
+    ],
+    "triples": [
+      {
+        "id": "c5ca6c2dca29",
+        "head": "STRUCK",
+        "relation": "related_to",
+        "tail": "WORN OUT & INEFFECTIVE BRAKES",
+        "weight": 1.0
+      },
+      {
+        "id": "b85d7f912b0a",
+        "head": "BRAKE PROBLEMS",
+        "relation": "related_to",
+        "tail": "AIRCRAFT",
+        "weight": 1.0
+      },
+      {
+        "id": "efa545ad1d85",
+        "head": "PARKING",
+        "relation": "related_to",
+        "tail": "AIRCRAFT",
+        "weight": 1.0
+      },
+      {
+        "id": "40b061b8f0c7",
+        "head": "RPM LOSS",
+        "relation": "related_to",
+        "tail": "AIRCRAFT",
+        "weight": 1.0
+      },
+      {
+        "id": "cab8909fb447",
+        "head": "ANNUAL INSPECTION",
+        "relation": "related_to",
+        "tail": "AIRCRAFT",
+        "weight": 1.0
+      },
+      {
+        "id": "79090e541272",
+        "head": "AIRCRAFT",
+        "relation": "related_to",
+        "tail": "DESCENT",
+        "weight": 1.0
+      },
+      {
+        "id": "574dc8acb619",
+        "head": "AIRCRAFT",
+        "relation": "related_to",
+        "tail": "NOSED OVER IN FURROWS",
+        "weight": 1.0
+      },
+      {
+        "id": "e808ff057284",
+        "head": "AIRCRAFT",
+        "relation": "related_to",
+        "tail": "FERRY FLIGHT",
+        "weight": 1.0
+      },
+      {
+        "id": "9d5f0c8ff95c",
+        "head": "FUEL SIPHONED",
+        "relation": "related_to",
+        "tail": "FUEL EXHAUSTION",
+        "weight": 1.0
+      },
+      {
+        "id": "2078b315ca94",
+        "head": "FUEL FILTER",
+        "relation": "related_to",
+        "tail": "FUEL CONTAMINATION",
+        "weight": 1.0
+      },
+      {
+        "id": "b2d656ea4864",
+        "head": "FUEL CONTAMINATION",
+        "relation": "related_to",
+        "tail": "AIRFRAME FUEL FILTER",
+        "weight": 1.0
+      },
+      {
+        "id": "dc688231f417",
+        "head": "FUEL CONTAMINATION",
+        "relation": "related_to",
+        "tail": "ENGINE DRIVEN FUEL PUMP FILTER",
+        "weight": 1.0
+      }
+    ],
+    "confidence": 0.31462421907374527,
+    "use_mst": true,
+    "edge_weight": "freq",
+    "embedding_backend": "local",
+    "controls": {
+      "shuffle_edges": false,
+      "strip_relations": false,
+      "dedup_chunks": false,
+      "match_context_budget": false,
+      "control_seed": null
+    },
+    "selection": {
+      "selector": "mst",
+      "use_mst": true
+    }
+  }
+}

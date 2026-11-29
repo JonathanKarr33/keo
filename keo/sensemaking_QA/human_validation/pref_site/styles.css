@@ -65,6 +65,7 @@ kbd {
 }
 .site-header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.35rem;
 }
 .site-header nav a {
@@ -180,7 +181,10 @@ kbd {
   background: rgba(255,255,255,0.55);
   border: 1px solid var(--line);
   border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
 }
+a.feature:hover { border-color: var(--accent); }
 .f-ico {
   font: 700 1rem/1 var(--display);
   color: var(--accent);
@@ -188,6 +192,16 @@ kbd {
 }
 .feature strong { display: block; font-size: 0.92rem; }
 .feature p { margin: 0.15rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.feature.now { border-color: var(--accent); background: #fff; }
+.feature.done { opacity: 0.72; }
+.feature .tag {
+  display: inline-block;
+  margin-left: 0.4rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
 
 .login-card {
   background: var(--card);

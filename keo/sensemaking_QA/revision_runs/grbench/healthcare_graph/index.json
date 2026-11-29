@@ -1,0 +1,17 @@
+{
+  "nodes": 47031,
+  "parts": [
+    "Anatomy_nodes.json",
+    "Biological_Process_nodes.json",
+    "Cellular_Component_nodes.json",
+    "Compound_nodes.json",
+    "Disease_nodes.json",
+    "Gene_nodes.json",
+    "Molecular_Function_nodes.json",
+    "Pathway_nodes.json",
+    "Pharmacologic_Class_nodes.json",
+    "Side_Effect_nodes.json",
+    "Symptom_nodes.json"
+  ],
+  "note": "Split by node type so each file stays under GitHub's 100 MB limit. Merge the part objects to recover the original graph."
+}

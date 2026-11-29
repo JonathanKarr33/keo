@@ -1,0 +1,30 @@
+{
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_chunks": 1349,
+  "chunk_size": 900,
+  "chunk_overlap": 120,
+  "n_questions": 60,
+  "budget_chars": 1800,
+  "answer_model": "google/gemma-4-31b-it",
+  "style": "lightrag",
+  "note": "Specific chunks, the nearest theme, and both together, with the theme reassigned. Not the LightRAG codebase.",
+  "rouge_l": {
+    "low": {
+      "n": 60.0,
+      "rouge_l": 0.29254775740799094
+    },
+    "high": {
+      "n": 60.0,
+      "rouge_l": 0.24141104274485276
+    },
+    "hybrid": {
+      "n": 60.0,
+      "rouge_l": 0.27887023046269305
+    },
+    "hybrid_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.2569370887668428
+    }
+  }
+}

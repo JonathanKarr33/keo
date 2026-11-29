@@ -42,6 +42,10 @@ ROOT = Path(__file__).resolve().parent
 RATINGS = ROOT.parent / "ratings"
 BLIND_PATH = RATINGS / "answer_calibration_n40.json"
 KEY_PATH = RATINGS / "answer_calibration_n40_key.json"
+E4B_BLIND_PATH = RATINGS / "e4b_disagreement.json"
+E4B_KEY_PATH = RATINGS / "e4b_disagreement_key.json"
+E4B_LABELS_CSV = RATINGS / "e4b_pref_labels.csv"
+E4B_CONSENSUS_PATH = RATINGS / "e4b_pref_consensus.json"
 LABELS_CSV = RATINGS / "human_pref_labels.csv"
 CONSENSUS_PATH = RATINGS / "human_pref_consensus.json"
 SEVERITY_PACK = RATINGS / "severity_expert_n100.json"
@@ -69,13 +73,18 @@ STOP = set(
 
 _BLIND: Optional[dict] = None
 _KEY_BY_ID: Dict[str, dict] = {}
+_E4B: Optional[dict] = None
+_E4B_KEY_BY_ID: Dict[str, dict] = {}
 
 
 def load_data() -> None:
-    global _BLIND, _KEY_BY_ID
+    global _BLIND, _KEY_BY_ID, _E4B, _E4B_KEY_BY_ID
     _BLIND = json.loads(BLIND_PATH.read_text())
     key = json.loads(KEY_PATH.read_text())
     _KEY_BY_ID = {it["item_id"]: it for it in key.get("items") or []}
+    _E4B = json.loads(E4B_BLIND_PATH.read_text())
+    e4b_key = json.loads(E4B_KEY_PATH.read_text())
+    _E4B_KEY_BY_ID = {it["item_id"]: it for it in e4b_key.get("items") or []}
 
 
 def votes_path(annotator: str) -> Path:
@@ -462,11 +471,13 @@ def word_diff_html(a: str, b: str) -> Tuple[str, str, List[str], List[str]]:
     return html_a, html_b, uniq_keep(only_a), uniq_keep(only_b)
 
 
-def build_item_payload(annotator: str, item_num: int, raw: dict) -> dict:
+def build_item_payload(
+    annotator: str, item_num: int, raw: dict, key_by_id: Optional[Dict[str, dict]] = None
+) -> dict:
     item_id = raw["item_id"]
     left = raw.get("answer_left") or ""
     right = raw.get("answer_right") or ""
-    key = _KEY_BY_ID.get(item_id) or {}
+    key = (key_by_id if key_by_id is not None else _KEY_BY_ID).get(item_id) or {}
     left_sys = key.get("left_system", "unknown")
     right_sys = key.get("right_system", "unknown")
 
@@ -503,6 +514,92 @@ def map_pref_to_system(pref_ab: str, a_sys: str, b_sys: str) -> str:
     if pref_ab == "neither":
         return "tie"
     return ""
+
+
+def e4b_votes_path(annotator: str) -> Path:
+    return RATINGS / f"e4b_pref_votes_annotator{annotator}.json"
+
+
+def load_e4b_votes(annotator: str) -> dict:
+    path = e4b_votes_path(annotator)
+    if not path.exists():
+        return {"annotator": annotator, "updated_at": None, "n_rated": 0, "votes": {}}
+    return json.loads(path.read_text())
+
+
+def save_e4b_votes(annotator: str, blob: dict) -> None:
+    RATINGS.mkdir(parents=True, exist_ok=True)
+    blob["annotator"] = annotator
+    blob["updated_at"] = time.strftime("%Y-%m-%dT%H:%M:%S")
+    blob["n_rated"] = sum(
+        1 for v in (blob.get("votes") or {}).values() if v.get("preference_ab")
+    )
+    path = e4b_votes_path(annotator)
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(blob, indent=2))
+    tmp.replace(path)
+    rewrite_e4b_labels_csv()
+    write_e4b_consensus()
+
+
+def rewrite_e4b_labels_csv() -> None:
+    rows = []
+    for who in ("1", "2", "3"):
+        blob = load_e4b_votes(who)
+        for item_num, v in sorted(
+            (blob.get("votes") or {}).items(), key=lambda kv: int(kv[0])
+        ):
+            rows.append({
+                "annotator": who,
+                "item_num": item_num,
+                "item_id": v.get("item_id", ""),
+                "preference_ab": v.get("preference_ab", ""),
+                "preference_system": v.get("preference_system", ""),
+                "a_system": v.get("a_system", ""),
+                "b_system": v.get("b_system", ""),
+                "updated_at": v.get("updated_at", ""),
+            })
+    with E4B_LABELS_CSV.open("w", newline="", encoding="utf-8") as handle:
+        fields = [
+            "annotator", "item_num", "item_id", "preference_ab",
+            "preference_system", "a_system", "b_system", "updated_at",
+        ]
+        writer = csv.DictWriter(handle, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def write_e4b_consensus() -> None:
+    assert _E4B is not None
+    v1 = load_e4b_votes("1").get("votes") or {}
+    v2 = load_e4b_votes("2").get("votes") or {}
+    items = []
+    n_agree = 0
+    for i, raw in enumerate(_E4B.get("items") or [], 1):
+        num = str(i)
+        s1 = (v1.get(num) or {}).get("preference_system")
+        s2 = (v2.get(num) or {}).get("preference_system")
+        if s1 and s2 and s1 == s2:
+            n_agree += 1
+            final = s1
+        else:
+            final = ""
+        items.append({
+            "item_num": i,
+            "item_id": raw["item_id"],
+            "ann1": s1 or "",
+            "ann2": s2 or "",
+            "final": final,
+        })
+    blob = {
+        "batch_id": "e4b_disagreement",
+        "n_items": len(items),
+        "n_agree": n_agree,
+        "items": items,
+    }
+    tmp = E4B_CONSENSUS_PATH.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(blob, indent=2))
+    tmp.replace(E4B_CONSENSUS_PATH)
 
 
 def system_to_ab(pref_sys: Optional[str], a_sys: str, b_sys: str) -> str:
@@ -610,6 +707,38 @@ class Handler(BaseHTTPRequestHandler):
                 },
             )
 
+        if path == "/api/e4b/items":
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            if sess["annotator"] == "3":
+                return self._json(403, {"error": "primary rater login required"})
+            assert _E4B is not None
+            who = sess["annotator"]
+            items = []
+            meta = {}
+            for i, raw in enumerate(_E4B.get("items") or [], 1):
+                payload = build_item_payload(who, i, raw, _E4B_KEY_BY_ID)
+                meta["e4b:" + str(i)] = payload.pop("_meta")
+                items.append(payload)
+            with LOCK:
+                sess.setdefault("item_meta", {}).update(meta)
+            votes = load_e4b_votes(who)
+            return self._json(
+                200,
+                {
+                    "annotator": who,
+                    "n": len(items),
+                    "pack": "e4b",
+                    "items": items,
+                    "votes": {
+                        k: v.get("preference_ab")
+                        for k, v in (votes.get("votes") or {}).items()
+                    },
+                    "note": "A/B sides are randomized per item; systems are not shown.",
+                },
+            )
+
         if path == "/api/disagreements":
             sess = self._session()
             if not sess:
@@ -692,6 +821,42 @@ class Handler(BaseHTTPRequestHandler):
                     "updated_at": blob.get("updated_at"),
                     "role": "adjudicator" if who == "3" else "primary",
                     "path": str(votes_path(who)),
+                }
+            return self._json(
+                200, {"summary": summary, "rows": rows, "consensus": consensus}
+            )
+
+        if path == "/api/e4b/labels":
+            rows = []
+            if E4B_LABELS_CSV.exists():
+                with E4B_LABELS_CSV.open(newline="", encoding="utf-8") as handle:
+                    rows = list(csv.DictReader(handle))
+            write_e4b_consensus()
+            consensus = {}
+            if E4B_CONSENSUS_PATH.exists():
+                consensus = json.loads(E4B_CONSENSUS_PATH.read_text())
+            n_items = int(consensus.get("n_items") or len((_E4B or {}).get("items") or []))
+            both = [
+                row for row in consensus.get("items") or []
+                if row.get("ann1") and row.get("ann2")
+            ]
+            n_disagree = sum(1 for row in both if row.get("ann1") != row.get("ann2"))
+            summary = {
+                "n_rows": len(rows),
+                "n_items": n_items,
+                "by_annotator": {},
+                "disagreements": n_disagree,
+                "consensus": {
+                    "n_agree": consensus.get("n_agree", 0),
+                    "n_open": n_items - int(consensus.get("n_agree") or 0),
+                },
+            }
+            for who in ("1", "2", "3"):
+                blob = load_e4b_votes(who)
+                summary["by_annotator"][who] = {
+                    "n_rated": blob.get("n_rated", 0),
+                    "updated_at": blob.get("updated_at"),
+                    "role": "adjudicator" if who == "3" else "primary",
                 }
             return self._json(
                 200, {"summary": summary, "rows": rows, "consensus": consensus}
@@ -817,6 +982,58 @@ class Handler(BaseHTTPRequestHandler):
             role = "adjudicator" if who == "3" else "primary"
             return self._json(
                 200, {"token": token, "annotator": who, "role": role}
+            )
+
+        if path == "/api/e4b/vote":
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            if sess["annotator"] == "3":
+                return self._json(403, {"error": "primary rater login required"})
+            who = sess["annotator"]
+            item_num = str(body.get("item_num") or "")
+            pref = str(body.get("preference_ab") or "")
+            if pref not in {"A", "B", "neither"}:
+                return self._json(400, {"error": "preference_ab must be A, B, or neither"})
+            if not item_num.isdigit():
+                return self._json(400, {"error": "bad item_num"})
+            meta_key = "e4b:" + item_num
+            meta = (sess.get("item_meta") or {}).get(meta_key)
+            assert _E4B is not None
+            raws = _E4B.get("items") or []
+            idx = int(item_num) - 1
+            if idx < 0 or idx >= len(raws):
+                return self._json(400, {"error": "item out of range"})
+            if not meta:
+                payload = build_item_payload(who, int(item_num), raws[idx], _E4B_KEY_BY_ID)
+                meta = payload["_meta"]
+                with LOCK:
+                    sess.setdefault("item_meta", {})[meta_key] = meta
+            a_sys = meta["a_system"]
+            b_sys = meta["b_system"]
+            pref_sys = map_pref_to_system(pref, a_sys, b_sys)
+            with LOCK:
+                blob = load_e4b_votes(who)
+                votes = blob.setdefault("votes", {})
+                votes[item_num] = {
+                    "item_id": raws[idx]["item_id"],
+                    "preference_ab": pref,
+                    "preference_system": pref_sys,
+                    "a_system": a_sys,
+                    "b_system": b_sys,
+                    "swapped_from_pack": bool(meta.get("swapped_from_pack")),
+                    "updated_at": time.strftime("%Y-%m-%dT%H:%M:%S"),
+                }
+                save_e4b_votes(who, blob)
+            return self._json(
+                200,
+                {
+                    "ok": True,
+                    "item_num": int(item_num),
+                    "preference_ab": pref,
+                    "n_rated": load_e4b_votes(who).get("n_rated", 0),
+                    "saved_to": str(e4b_votes_path(who)),
+                },
             )
 
         if path == "/api/vote":
@@ -1054,6 +1271,8 @@ def main() -> None:
 
     if not BLIND_PATH.exists() or not KEY_PATH.exists():
         raise SystemExit(f"Missing pack files under {RATINGS}")
+    if not E4B_BLIND_PATH.exists() or not E4B_KEY_PATH.exists():
+        raise SystemExit(f"Missing E4B disagreement pack under {RATINGS}")
     load_data()
     rewrite_labels_csv()
     write_consensus()
@@ -1061,7 +1280,8 @@ def main() -> None:
     httpd = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"KEO preference + severity site: http://{args.host}:{args.port}/")
     print("Annotator 1 / keo  |  Annotator 2 / eok  |  Adjudicator 3 / adj")
-    print("Prefs: /rate.html  ·  Severity: /severity.html  ·  Status: /status.html")
+    print("Prefs: /rate.html  ·  E4B disagreements: /e4b.html  ·  Severity: /severity.html")
+    print(f"E4B pack: {E4B_BLIND_PATH.name} ({len((_E4B or {}).get('items') or [])} pairs)")
     print(f"Severity pack: {SEVERITY_PACK.name} ({len(load_severity_pack().get('items') or [])} triples)")
     print("Ctrl+C to stop.")
     try:

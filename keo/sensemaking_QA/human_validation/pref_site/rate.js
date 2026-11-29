@@ -1,6 +1,9 @@
 (() => {
   const { api, headers, token, logout, clearToken } = window.KEOAuth;
-  const INDEX_KEY = "keo_pref_index_v2";
+  const pack = document.body.dataset.pack || "";
+  const itemsUrl = pack === "e4b" ? "/api/e4b/items" : "/api/items";
+  const voteUrl = pack === "e4b" ? "/api/e4b/vote" : "/api/vote";
+  const INDEX_KEY = pack === "e4b" ? "keo_pref_index_e4b" : "keo_pref_index_v2";
 
   if (!token()) {
     location.href = "index.html";
@@ -85,6 +88,8 @@
     progressLabel.textContent = `${n} / ${items.length}`;
     progressBar.style.width = `${(100 * n) / Math.max(items.length, 1)}%`;
     paintDots();
+    const doneTitle = doneOverlay.querySelector("h2");
+    if (doneTitle) doneTitle.textContent = `${n} / ${items.length} rated`;
     if (n >= items.length && items.length) {
       doneOverlay.hidden = false;
     } else {
@@ -157,7 +162,7 @@
       b.disabled = true;
     });
     try {
-      const data = await api("/api/vote", {
+      const data = await api(voteUrl, {
         method: "POST",
         headers: headers(true),
         body: JSON.stringify({ item_num: it.item_num, preference_ab: pref }),
@@ -209,13 +214,14 @@
         location.href = "adjudicate.html";
         return;
       }
-      const data = await api("/api/items", { headers: headers() });
+      const data = await api(itemsUrl, { headers: headers() });
       annotator = data.annotator;
       items = data.items || [];
       votes = data.votes || {};
       whoLabel.textContent = `Annotator ${annotator}`;
-      orderNote.textContent =
-        "Sides are randomized — systems stay hidden.";
+      orderNote.textContent = pack === "e4b"
+        ? "E4B answers where the two graders disagreed. Sides are randomized — systems stay hidden."
+        : "Sides are randomized — systems stay hidden.";
 
       const saved = Number(localStorage.getItem(INDEX_KEY) || "0");
       index = Number.isFinite(saved) ? Math.max(0, Math.min(items.length - 1, saved)) : 0;

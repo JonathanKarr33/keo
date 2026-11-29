@@ -14,26 +14,25 @@
     <a class="brand" href="index.html">KEO</a>
     <nav>
       <a href="index.html" aria-current="page">Sign in</a>
-      <a href="rate.html">Prefs</a>
+      <a href="rate.html">Pairs</a>
+      <a href="e4b.html">E4B</a>
       <a href="severity.html">Severity</a>
-      <a href="adjudicate.html">Adjudicate</a>
+      <a href="adjudicate.html">Conflicts</a>
       <a href="status.html">Status</a>
     </nav>
   </header>
 
   <main class="login-hero">
     <section class="login-copy">
-      <p class="eyebrow">Human calibration · prefs + severity</p>
-      <h1>Rate answers and risk</h1>
-      <p class="lede">
-        Blind pairwise judgments for aviation sensemaking,
-        plus expert severity classes on KG triples (lexicon prior hidden).
-        Primaries rate independently; disagreements go to an adjudicator or conference.
+      <p class="eyebrow">What we still need</p>
+      <h1 id="home-title">Two packs are still open</h1>
+      <p class="lede" id="home-lede">
+        Loading what each rater has finished.
       </p>
       <div class="feature-grid">
-        <div class="feature"><span class="f-ico">①</span><div><strong>Answer prefs</strong><p>Prefer A / B / Neither on 40 pairs</p></div></div>
-        <div class="feature"><span class="f-ico">②</span><div><strong>Severity</strong><p>100 triples · catastrophic→none</p></div></div>
-        <div class="feature"><span class="f-ico">③</span><div><strong>Auto-save</strong><p>Votes and consensus on disk</p></div></div>
+        <a class="feature done" href="rate.html"><span class="f-ico">1</span><div><strong>Answer pairs <span class="tag" id="tag-pairs">Pairs</span></strong><p id="blurb-pairs">40 blind pairs.</p></div></a>
+        <a class="feature now" href="severity.html"><span class="f-ico">2</span><div><strong>Severity <span class="tag" id="tag-sev">Severity</span></strong><p id="blurb-sev">100 triples. No prior class is shown.</p></div></a>
+        <a class="feature now" href="e4b.html"><span class="f-ico">3</span><div><strong>E4B disagreements <span class="tag" id="tag-e4b">E4B</span></strong><p id="blurb-e4b">17 blind pairs.</p></div></a>
       </div>
     </section>
 
@@ -75,8 +74,9 @@
     </section>
   </main>
 
-  <footer class="site-footer"><span>KEO preference pack</span></footer>
+  <footer class="site-footer"><span id="home-next">Sign in to continue the unfinished pack.</span></footer>
   <script src="auth.js"></script>
+  <script src="home.js"></script>
   <script src="login.js"></script>
 </body>
 </html>

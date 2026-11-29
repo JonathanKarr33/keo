@@ -1,0 +1,29 @@
+{
+  "system": "graphrag",
+  "package": "graphrag",
+  "package_version": "3.3.0",
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_questions": 60,
+  "context_budget": "program default, not the 1800-character cap",
+  "answer_model": "gpt-5.6-luna",
+  "embedding_model": "text-embedding-3-small",
+  "note": "Official package. Not the homemade chunk neighborhood or theme split.",
+  "rouge_l": {
+    "basic": {
+      "n": 60,
+      "errors": 0,
+      "rouge_l": 0.27107533183233284
+    },
+    "local": {
+      "n": 60,
+      "errors": 0,
+      "rouge_l": 0.23922066998478836
+    },
+    "global": {
+      "n": 60,
+      "errors": 0,
+      "rouge_l": 0.17683720021820168
+    }
+  }
+}

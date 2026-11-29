@@ -516,8 +516,6 @@ def generate_ablation_answers(
                 qid = ans.get("question_id", "")
                 if qid in by_id:
                     by_id[qid][method_field] = ans
-                    if method == "keo":
-                        by_id[qid]["graphrag_answer"] = ans
             all_results = list(by_id.values())
             _write_arm_outputs(
                 output_file=output_file,
@@ -546,8 +544,6 @@ def generate_ablation_answers(
             qid = ans.get("question_id", "")
             if qid in by_id:
                 by_id[qid][field] = ans
-                if m == "keo":
-                    by_id[qid]["graphrag_answer"] = ans
 
     def _checkpoint(m: str, answers_so_far: List[Dict], *, partial: bool) -> None:
         _apply_method_answers(m, answers_so_far)

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "Medical-bcfc4592",
+    "question": "What surveillance methods are recommended after complete remission of Stage III anal cancer, and how does the frequency of these methods vary?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "After complete remission, surveillance may include a digital rectal examination, anoscopy (including high-resolution anoscopy when appropriate), clinical/physical examination of regional lymph nodes, and imaging to detect persistent disease, local recurrence, progression, or metastases [Data: Reports (49, 107, 410, 447, +more)]. The documented schedule is an initial digital rectal examination and/or anoscopy about 8\u201312 weeks after chemoradiation; digital rectal and, in a described lymph-node pathway, inguinal examinations may then occur every 3\u20136 months for five years, while anoscopy may be repeated every 6\u201312 months for three years when feasible [Data: Reports (46, 82, 374, 375, 574)]. Imaging is described as annually for three years, using CT of the chest, abdomen, and pelvis or contrast-enhanced abdominal/pelvic MRI combined with chest CT [Data: Reports (57, 178, 612)]. However, the records do not establish a single, fully Stage III-specific protocol, and some methods or intervals\u2014particularly after the initial assessment\u2014remain unspecified.",
+    "gold_answer": "DRE and inguinal lymph node exams every 3-6 months for 5 years, anoscopy every 6-12 months for 3 years, and imaging yearly for 3 years are recommended.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-7c1c087a",
+    "question": "How does the presence of serosa impact the potential for cancer to spread outside the gallbladder or bile duct?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "The provided data do not establish how the presence or invasion of the serosa affects the likelihood that gallbladder or bile-duct cancer will spread beyond the organ, nor do they link serosal involvement to a specific T category, stage, prognosis, or risk of extra-organ spread. Cancer staging generally considers the primary tumor\u2019s local extent, regional lymph nodes, and distant metastasis\u2014using examination, imaging, biopsy, pathology, and surgical findings\u2014but disease-specific serosa criteria are not included. [Data: Reports (126, 11, 584, 586)]",
+    "gold_answer": "The serosa acts as the last anatomical barrier before cancer can spread to structures outside the organ.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-c2ead218",
+    "question": "Which abnormal blood counts and genetic findings together support a diagnosis of CML?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "CML is supported by leukocytosis\u2014especially increased granulocytes or excessive myeloid-cell production\u2014along with abnormal platelet counts, which may be high or low. The defining genetic finding is the **BCR::ABL1 fusion gene**, created by exchange between chromosomes 9 and 22 and associated with the shortened **Philadelphia chromosome**; its continuously active signaling drives abnormal blood-cell growth. The provided data do not give patient-specific results or exact diagnostic thresholds. [Data: Reports (119, 484, 474, 115, 234, +more)]",
+    "gold_answer": "Increased white blood cells and abnormal platelet counts, along with the Philadelphia chromosome or BCR::ABL1 gene, support CML diagnosis.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-1ab31cd8",
+    "question": "What combination of findings would support a diagnosis of blastic plasmacytoid dendritic cell neoplasm (BPDCN)?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Findings supporting consideration of blastic plasmacytoid dendritic cell neoplasm (BPDCN) would include an aggressive hematologic malignancy involving the blood or bone marrow together with lymph nodes and/or skin; a biopsy of a suspicious skin lesion may provide additional diagnostic tissue. However, the available information does not establish a definitive BPDCN-specific immunophenotypic marker combination or confirmatory criteria, so diagnosis would require integrated blood, bone-marrow, pathological, cellular, genetic, and immunophenotypic evaluation to distinguish BPDCN from acute myeloid leukemia (AML) and related neoplasms [Data: Reports (465, 113)].",
+    "gold_answer": "BPDCN diagnosis is supported by its aggressive nature, involvement of blood, bone marrow, lymph nodes, and skin, and its classification as an AML subtype.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-6624a28a",
+    "question": "How is clinical stage of throat cancer determined prior to treatment?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Before treatment, the clinical stage of throat cancer is estimated by combining the history and physical head-and-neck examination\u2014including inspection or palpation of the neck\u2014with endoscopy or laryngoscopy, biopsy and pathology, and imaging such as CT, MRI, or, when clinically indicated, PET/CT. These assessments evaluate the primary tumor\u2019s size and local invasion (**T**), regional lymph-node involvement (**N**), and possible distant metastasis (**M**); the findings are combined under the TNM framework into an overall numbered stage, generally 0\u20134, to guide treatment planning and prognosis. Biomarkers such as p16/HPV status may support tumor classification and staging in relevant oropharyngeal cancers, but the supplied data do not provide the precise throat-cancer-specific TNM thresholds, required test sequence, or stage-grouping rules, so an exact stage cannot be determined from these records alone. [Data: Reports (586, 197, 249, 169, 643, +more)]",
+    "gold_answer": "Clinical stage is determined by physical exam, imaging, and biopsy before treatment.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-68ea8206",
+    "question": "What is the relationship between Pap smear screening and the detection of cervical dysplasia and cancer?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "A Pap smear screens cervical cells for abnormal or precancerous changes, including cervical dysplasia and cellular changes that may develop into cervical cancer; it therefore serves as an initial detection step within broader screening that may also include HPV testing and visual examination [Data: Reports (52, 299, 55, 293)]. An abnormal result does not by itself confirm dysplasia or cancer\u2014follow-up procedures such as colposcopy, cervical biopsy, or cone biopsy with microscopic pathologic review may be required for diagnosis [Data: Reports (55, 300)]. Detecting dysplasia, including high-grade lesions that may precede invasive cancer, can enable evaluation and treatment before cancer develops or progresses, and Pap smear use has been associated with substantially lower cervical cancer rates in the United States [Data: Reports (299, 52)].",
+    "gold_answer": "Pap smear is used for cervical cancer screening and can detect cervical dysplasia, which may progress to cancer if untreated.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-e54f3250",
+    "question": "What are the roles of immunotherapy agents in systemic therapy for advanced bladder cancer?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Immunotherapy agents serve as systemic treatment options for advanced or metastatic bladder cancer, addressing disease that has spread beyond the bladder rather than only the primary tumor. The available records identify immune checkpoint inhibitors\u2014including pembrolizumab (Keytruda), nivolumab (Opdivo), avelumab (Bavencio), and atezolizumab (Tecentriq)\u2014as bladder-cancer immunotherapies [Data: Reports (5, 74, 77, 337, 346)]. They are distinct from intravesical BCG, which is delivered locally and is mainly used for high-grade, non-muscle-invasive disease [Data: Reports (5, 70, 324, 326)]. However, the data do not establish agent-specific indications, treatment sequencing, combination or biomarker requirements, comparative effectiveness, or outcomes for advanced bladder cancer; treatment selection may depend on disease characteristics and individual clinical circumstances [Data: Reports (5, 74, 78, 337, 450)].",
+    "gold_answer": "Immunotherapy agents like pembrolizumab, nivolumab, avelumab, and atezolizumab are used as systemic therapy for advanced bladder cancer.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-2045d4e4",
+    "question": "Which diagnostic approach is shared among all adrenal tumor types and why is it important?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Testing\u2014particularly a combination of imaging and biochemical evaluation\u2014is the shared diagnostic approach across adrenal tumor types. Imaging, especially CT, can detect and characterize tumors and assess possible malignancy or extent, while blood, urine, or saliva tests can determine whether the tumor is producing clinically significant hormones; together, these findings help distinguish functional from nonfunctional and potentially benign from malignant tumors, supporting diagnosis and treatment planning [Data: Reports (164, 593, 575, 576, 172, +more)].",
+    "gold_answer": "CT scan and MRI scan are shared diagnostic methods among all adrenal tumor types because they are essential for detecting and characterizing adrenal masses.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-2a5688d0",
+    "question": "What are the main imaging modalities used in the diagnosis and surveillance of bladder cancer?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "The supplied data do not establish a definitive bladder-cancer-specific imaging protocol or surveillance schedule. The main bladder-focused visualization procedure identified is cystoscopy\u2014typically white-light, with blue-light and narrow-band imaging as adjuncts\u2014which can detect tumors and permit biopsy; rigid cystoscopy may also remove small tumors [Data: Reports (93, 126, 510, 128)]. For urinary-tract and disease-extent assessment, urograms using contrast-enhanced CT or MRI, renal ultrasound, and pyelography may be used to evaluate the kidneys, ureters, bladder, abnormalities, obstruction, and possible spread [Data: Reports (75, 344)]. CT and MRI are broadly described for staging, treatment planning, recurrence monitoring, and surveillance, while PET/CT may support assessment of metabolic activity, lymph nodes, distant disease, or treatment response, but the records do not show that it is routine for bladder-cancer follow-up [Data: Reports (410, 17, 608, 74)].",
+    "gold_answer": "CT scan, MRI, PET/CT, ultrasound, pyelogram, and urogram are main imaging modalities used.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-8b16a7bd",
+    "question": "What is the rationale for targeting BCR::ABL1 protein activity in CML treatment?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Targeting BCR::ABL1 protein activity is rational because BCR::ABL1 is the fusion gene produced by the Philadelphia chromosome\u2014formed through exchange of genetic material between chromosomes 9 and 22\u2014and is the defining molecular abnormality of chronic myeloid leukemia (CML). Its continuously active signaling drives uncontrolled production and growth of abnormal blood-forming cells, including granulocyte-lineage white blood cells, so inhibiting it directly addresses a central disease mechanism and may help control CML rather than merely its downstream effects [Data: Reports (115, 474, 484)]. Genetic and biomarker testing can identify BCR::ABL1 and support this targeted treatment approach; however, the supplied data do not specify particular inhibitors, treatment regimens, efficacy, or the detailed mechanism by which protein inhibition improves blood-count abnormalities [Data: Reports (440, 119)].",
+    "gold_answer": "Since CML is caused by the BCR::ABL1 fusion gene, inhibiting its protein product addresses the underlying cause.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-c69c2732",
+    "question": "What follow-up strategy is recommended for a patient treated for BCC on the neck, and why?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "The records do not establish a neck-specific follow-up schedule for treated basal cell carcinoma (BCC), so a definitive individualized strategy cannot be determined. The supported general approach is ongoing dermatologic surveillance with regular examinations\u2014specifically an annual full-skin examination\u2014to check the original site for local recurrence and identify new skin cancers; the patient should also promptly report any new, changing, bleeding, unusual, or nonhealing lesion. This is recommended because BCC can recur locally and new skin cancers may develop, although it is generally slow-growing, highly treatable, and rarely metastasizes [Data: Reports (129, 516, 11, 268, 257)].",
+    "gold_answer": "Annual full skin exams are recommended to monitor for recurrence or new lesions.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-04e9f25b",
+    "question": "Which imaging modalities are used both for staging and surveillance in cervical cancer management?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "The records do not provide a fully consistent, definitive list. **Contrast-enhanced CT**\u2014potentially of the chest, abdomen, and pelvis\u2014is the clearest modality documented for both cervical-cancer staging and surveillance or recurrence assessment [Data: Reports (178, 612, 17, 608)]. **MRI** and **PET/CT** may also serve both purposes in some contexts, but the records do not consistently establish this specifically for cervical cancer; MRI is clearly used for surveillance after fertility-sparing treatment, while FDG-PET/CT may be used after radiation or chemoradiation to assess response and detect persistent or recurrent disease [Data: Reports (55, 163, 298, 173, 174)].",
+    "gold_answer": "CT scan, MRI, PET/CT, and transvaginal ultrasound are used for staging and can be used for surveillance imaging as indicated.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-0be2176d",
+    "question": "Why might a patient with FR\u03b1-positive platinum-resistant ovarian cancer be treated with mirvetuximab soravtansine-gynx?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "A patient with FR\u03b1-positive platinum-resistant ovarian cancer **may be considered** for mirvetuximab soravtansine-gynx because FR\u03b1 expression can guide selection of biomarker-directed treatment, and the drug is described as an antibody\u2013drug conjugate that targets cells expressing the relevant protein and delivers a cytotoxic agent [Data: Reports (77, 345, 59, 311)]. Platinum-resistant disease may be unsuitable for further platinum therapy and may prompt consideration of non-platinum treatment, but the supplied records do not specifically establish mirvetuximab soravtansine-gynx as the appropriate treatment, its eligibility criteria, effectiveness, approval status, or patient-specific rationale [Data: Reports (361, 67, 311, 345, +more)].",
+    "gold_answer": "Mirvetuximab soravtansine-gynx is a targeted therapy specifically indicated for FR\u03b1-positive platinum-resistant ovarian cancer.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-a660735d",
+    "question": "Why might a patient with pediatric-type follicular lymphoma present differently from an adult with classic FL?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "Pediatric-type follicular lymphoma may present differently primarily because it occurs in a different age group and often has a different disease distribution: it commonly appears in children as a single, localized enlarged lymph node in the head or neck and may cause no symptoms, whereas classic adult FL is generally a slow-growing disease\u2014usually involving grades 1\u20132 and sometimes grade 3A\u2014that more often forms tumors in lymph nodes, may involve multiple lymphatic or extranodal sites such as bone marrow, and can be associated with swollen lymph nodes or B symptoms such as fever, night sweats, and weight loss [Data: Reports (678, 224)]. However, the supplied data do not establish a separate adult-specific symptom pattern or confirm that every pediatric-type case follows the localized, asymptomatic presentation.",
+    "gold_answer": "PTFL usually presents with a single enlarged lymph node and minimal symptoms, unlike classic FL which may have widespread lymphadenopathy and B symptoms.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-1e1b5f1d",
+    "question": "What diagnostic procedures are necessary to confirm follicular lymphoma and why are multiple methods required?",
+    "question_type": "Complex Reasoning",
+    "generated_answer": "The available records do not establish a definitive, follicular-lymphoma-specific set or sequence of mandatory tests. They support a multimodal evaluation in which a biopsy\u2014typically of involved tissue or a lymph node\u2014provides material for microscopic histopathologic examination and grading, while immunophenotyping/flow cytometry and, when indicated, genetic or biomarker testing further characterize the abnormal B cells; blood tests, imaging (CT, MRI, or PET/CT), and possibly bone-marrow evaluation may assess disease distribution, staging, or treatment planning rather than independently confirm the lymphoma [Data: Reports (224, 232, 403, 502, +more)]. Multiple methods may be needed because no single procedure supplies all relevant information: pathology identifies and classifies the disease, cellular and molecular tests distinguish related lymphoma types and grades, and imaging or marrow assessment evaluates extent and possible extranodal involvement. PET/CT and physical examination are not sufficient alone because uptake or enlarged nodes may also reflect inflammation, infection, or other conditions [Data: Reports (24, 169, 173, 595, +more)].",
+    "gold_answer": "Diagnosis requires blood tests, bone marrow aspirate and biopsy, imaging studies, and immunophenotyping to fully characterize the disease.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-0cba5d0a",
+    "question": "What are the main risk factors and considerations for breast cancer prevention and patient counseling?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The records do not provide enough patient-specific information to establish an individualized breast-cancer prevention risk profile or definitive screening, lifestyle, or preventive-medication plan; important factors that should be assessed include age, family history and relatives\u2019 cancer diagnoses/ages/ancestry, inherited mutations such as **BRCA1/2** and other germline alterations, reproductive and hormonal history, lifestyle exposures, prior breast disease or radiation, and breast density [Data: Reports (20, 82, 129, 577, +more)]. Hereditary-risk assessment may support genetic counseling or testing, with counseling about implications for biological relatives and the distinction between inherited germline testing and tumor-only testing [Data: Reports (105, 0, 29, 440, +more)]. Routine screening\u2014principally mammography\u2014may detect cancer before symptoms, but screening intervals and modality must be individualized; new lumps, nipple discharge or thickening, breast-shape changes, redness, swelling, warmth, skin thickening or peau d\u2019orange warrant clinical evaluation and are not diagnostic by themselves [Data: Reports (230, 26, 0, 31, +more)]. Counseling should use shared decision-making and incorporate medical and family history, examination, imaging, pathology, patient preferences, reproductive goals, emotional well-being, and medication or supplement safety; the supplied data do not establish any particular patient\u2019s risk, diagnosis, or recommended intervention [Data: Reports (458, 233, 191, 455, +more)].",
+    "gold_answer": "Major risk factors for breast cancer include family history, BRCA1/2 mutations, and being assigned female at birth; fertility preservation and performance status are important considerations in patient counseling before treatment.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-31dd8ffb",
+    "question": "What are the main diagnostic methods used for primary bone cancer and what types of tests are included in the diagnostic process?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The records do not establish a complete, primary-bone-cancer-specific diagnostic pathway or which tests are routinely required. They do support a diagnostic process that may include clinical assessment and general health or blood tests; imaging such as X-ray, CT, MRI, bone scan, FDG-PET/CT, or sodium-fluoride PET/CT to locate and characterize a lesion and assess extent or spread; and, most importantly, biopsy\u2014often core-needle or surgical sampling\u2014followed by microscopic pathology to confirm malignancy and determine tumor type and grade. Additional laboratory, biomarker, genetic, or tumor-mutation testing may help classify the cancer, estimate prognosis, and guide treatment, while staging combines examination, imaging, biopsy, and other findings to assess the primary tumor, lymph nodes, and distant metastases. Imaging or blood-test abnormalities alone are not diagnostic, and PET uptake or markers such as alkaline phosphatase may also reflect noncancerous conditions. [Data: Reports (514, 90, 127, 169, 175, +more)]",
+    "gold_answer": "Primary bone cancer is diagnosed using imaging tests such as X-ray, bone scan, CT scan, MRI, and PET scan, along with biopsy, blood tests, bone marrow tests, genetic cancer risk testing, and biomarker testing.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-ee0d07fe",
+    "question": "How do primary and secondary bone cancers differ in origin and classification?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Primary bone cancer originates in bone or related tissues such as cartilage, and is classified according to the bone tissue or cell type involved; examples include osteosarcoma, chondrosarcoma, and Ewing sarcoma. Even if it later spreads elsewhere, it remains classified by its bone origin. Secondary bone cancer, or bone metastasis, begins in another organ\u2014such as the breast, lung, kidney, or prostate\u2014and spreads to bone, so it remains classified according to the original cancer rather than as a primary bone cancer [Data: Reports (515, 127, 514, 210, 605, +more)]. In staging, bone involvement from a cancer that began elsewhere represents metastatic disease, while primary bone cancer is assessed using its tumor characteristics, grade, lymph-node involvement, and distant spread [Data: Reports (513, 514, 11)].",
+    "gold_answer": "Primary bone cancer arises from bone or cartilage, most commonly as sarcomas, whereas secondary bone malignancies are cancers that have metastasized to bone from other organs such as breast, lung, or kidney.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-17444c2c",
+    "question": "What are the major risk factors and genetic syndromes associated with cutaneous squamous cell carcinoma (CSCC)?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Major CSCC risk factors include cumulative ultraviolet exposure and repeated sunburns, actinic keratoses, chronic skin damage or inflammation, scars, burns, ulcers, and chronic nonhealing wounds (including Marjolin ulcers); exposure to tobacco smoke, vehicle exhaust, arsenic, and other toxins may also contribute [Data: Reports (21, 2, 257, 42, +more)]. Weakened immunity is another major risk pathway, including HIV/AIDS, chronic lymphocytic leukemia, autoimmune disease or its treatment, long-term corticosteroids, and immunosuppressive medicines used after organ transplantation; this may increase both CSCC development and recurrence risk [Data: Reports (50, 287, 535, 500, 291, +more)]. The specifically documented inherited syndromes are **xeroderma pigmentosum**, whose defective repair of UV-induced DNA damage causes extreme sun sensitivity and markedly raises skin-cancer risk, and **recessive dystrophic epidermolysis bullosa**, whose fragile, repeatedly injured skin predisposes to CSCC [Data: Reports (290, 286, 50)]. Other syndromes mentioned in the records\u2014including basal cell nevus syndrome, Lynch syndrome, and BRCA1/2-related conditions\u2014are not specifically established as CSCC-associated and should not be assumed to be risk syndromes for CSCC [Data: Reports (81, 410, 21, 565, +more)].",
+    "gold_answer": "Major risk factors for CSCC include chronic sun exposure, indoor tanning, environmental toxins, actinic keratoses, genetic syndromes such as xeroderma pigmentosum and RDEB, immunosuppression, and chronic wounds or scars.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-904ab164",
+    "question": "What fertility preservation options are available to patients undergoing rectal cancer treatment?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Patients undergoing rectal cancer treatment may discuss fertility preservation with their oncology and reproductive-care teams before treatment, with referral to a fertility specialist for individualized assessment and planning. Options described in the available data include sperm banking (semen cryopreservation), egg freezing, embryo freezing, and ovarian-tissue banking; for selected premenopausal patients who will receive pelvic radiation, ovarian transposition (oophoropexy) may reposition the ovaries away from the radiation field to reduce exposure and help preserve ovarian function, although it does not guarantee fertility or pregnancy [Data: Reports (112, 9, 386, 463, 461)]. The records do not establish which option is appropriate for a particular rectal cancer patient, or provide comparative success rates, timing, or rectal-cancer-specific recommendations.",
+    "gold_answer": "Fertility preservation options for rectal cancer patients include sperm banking, egg freezing, ovarian tissue banking, and ovarian transposition, which can be considered prior to treatment.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-b1ec8b7e",
+    "question": "What diagnostic methods and histopathological features are essential for identifying mediastinal gray zone lymphoma (MGZL)?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Identifying mediastinal gray zone lymphoma (MGZL) requires a tissue biopsy with laboratory processing, microscopic examination, and expert hematopathology review; the disease should be centered in the mediastinum, often presenting as a large mediastinal mass, although imaging alone is insufficient. Histopathology must establish an intermediate or overlapping pattern combining features of primary mediastinal B-cell lymphoma (PMBCL) and classical Hodgkin lymphoma (CHL), rather than fitting cleanly into either entity. Imaging may assess location and extent and guide biopsy, while immunophenotyping, flow cytometry, molecular or cytogenetic testing, and other biomarker studies may support classification, but the available records do not specify an essential MGZL-specific marker panel, genetic abnormality, biopsy type, cellular morphology, or architectural criterion. [Data: Reports (24, 220, 226, 674, 90, +more)]",
+    "gold_answer": "Diagnosis of MGZL requires expert hematopathologist review and is based on identifying a large mediastinal mass and Reed-Sternberg cells as key histopathological features.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-3c58f2c2",
+    "question": "What are the key differences in presentation and management between B-cell ALL and T-cell ALL in children?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The available data do not support a reliable, comprehensive comparison of pediatric B-cell ALL (B-ALL) and T-cell ALL (T-ALL). Both arise from immature lymphocytes\u2014B cells in B-ALL and T cells in T-ALL\u2014and T-ALL may be associated with thymic enlargement that can compress the airway or nearby blood vessels, causing chest pressure or breathing problems; however, the records do not establish distinct symptoms, blood counts, disease distribution, or other presentation differences for the two subtypes. [Data: Reports (119, 123, 485, 488, +more)] Management generally includes bone-marrow evaluation, genetic/biomarker testing, steroids, and multiagent chemotherapy in pediatric cancer centers, but lineage-specific regimens and outcomes are not provided. For B-ALL, treatment selection may depend on risk group and molecular findings: BCR::ABL1-positive disease is generally treated with intensive systemic therapy, while clinical trials are preferred for BCR::ABL1-negative or BCR::ABL1-like disease when available; the records provide no comparable T-ALL treatment strategy, prognosis, or evidence that one subtype receives superior or fundamentally different management. [Data: Reports (13, 138, 485, 498, +more)]",
+    "gold_answer": "B-cell ALL is more common and defined by B-cell biomarkers, while T-cell ALL often presents with an enlarged thymus and breathing problems, with both subtypes managed using steroids, multiagent chemotherapy, systemic therapy, and clinical trials.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-97d64c1f",
+    "question": "What is the clinical significance of tumor grade in breast cancer, and how is it assessed?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Tumor grade is a pathological measure of how closely breast-cancer cells resemble normal cells and generally indicates how aggressively the tumor may grow or spread: lower-grade tumors tend to look more normal and behave less aggressively, while higher-grade tumors tend to be more abnormal and may grow or spread faster [Data: Reports (266, 209)]. It contributes to **prognostic staging**\u2014alongside anatomic TNM findings, HER2, estrogen-receptor and progesterone-receptor status, and expected treatment benefit\u2014to estimate disease outlook and support treatment planning; it is not used alone [Data: Reports (126, 250, 11)]. Grade is assessed from tissue obtained by biopsy or surgery, which a pathologist examines microscopically for cellular appearance, differentiation, and the types and proportions of cells present, with the findings recorded in a pathology report [Data: Reports (90, 27, 232)]. The supplied records describe categories GX (undetermined), G1 (low), G2 (intermediate), and G3 (high), but do not establish a breast-cancer-specific scoring system or provide an individual patient\u2019s grade [Data: Reports (44, 266, 237)].",
+    "gold_answer": "Tumor grade in breast cancer, described as GX, G1, G2, or G3, reflects how abnormal the tumor cells appear microscopically and helps predict disease aggressiveness and guide management.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-e0e8fd6d",
+    "question": "What are the major risk factors and disease locations associated with primary CNS lymphoma?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Primary CNS lymphoma most often arises in the central nervous system, particularly deep brain tissue, but may also involve multiple CNS sites, including the spinal cord and cerebrospinal fluid, as well as the eyes\u2014where it is termed vitreoretinal lymphoma; it generally remains confined to the nervous system rather than spreading throughout the body [Data: Reports (150, 534, 145, 14, +more)]. Major documented risk associations include impaired immune function\u2014especially HIV infection, immunodeficiency disorders, and long-term immunosuppressive medication after organ transplantation [Data: Reports (50, 597, 535, 291)], autoimmune or connective-tissue diseases such as lupus [Data: Reports (367, 81)], and carrying Epstein\u2013Barr virus [Data: Reports (196)]. Genetic abnormalities may contribute to uncontrolled lymphocyte growth, but the records do not establish that they are hereditary or present in every case [Data: Reports (543, 145)]; the data do not quantify these risks or establish that any one factor directly causes the disease.",
+    "gold_answer": "Primary CNS lymphoma most commonly affects the brain, spinal cord, cerebrospinal fluid, and eyes, with risk factors including immunodeficiency disorders, HIV infection, Epstein-Barr virus, autoimmune diseases such as lupus, organ transplant, and older age.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-cd32265c",
+    "question": "How does the presentation and clinical course of pediatric-type follicular lymphoma (PTFL) differ from classic FL?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "PTFL typically affects children (though adults may also develop it) and often presents as a solitary, enlarged lymph node in the head or neck, sometimes without symptoms, whereas classic follicular lymphoma (FL) is generally a slow-growing disease involving lymph nodes and sometimes extranodal sites such as bone marrow; classic FL may cause swollen nodes, fever, night sweats, or weight loss. Classic FL is usually indolent but may transform into a more aggressive lymphoma, most commonly diffuse large B-cell lymphoma, before, during, or after treatment. The available data do not provide comparable progression, transformation, relapse, or outcome information for PTFL, so a definitive clinical-course comparison cannot be made. [Data: Reports (224, 678, 24)]",
+    "gold_answer": "Pediatric-type FL usually presents with a single enlarged lymph node in the head and neck and minimal symptoms, whereas classic FL can involve multiple sites and more systemic symptoms.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-83b86188",
+    "question": "What risk factors and inherited conditions are associated with increased colon cancer risk?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The provided data identify **Lynch syndrome**\u2014caused by inherited mismatch-repair gene mutations, especially **MSH2, MSH6, MLH1, and PMS2**\u2014and **familial adenomatous polyposis (FAP)** as inherited conditions associated with increased colorectal-cancer risk; FAP produces hundreds to thousands of adenomatous polyps that may progress to invasive cancer if untreated, while attenuated FAP is a milder form [Data: Reports (15, 162, 565, 571)]. A personal or family history of colorectal/intestinal cancer and inherited germline mutations may indicate elevated familial risk and may support genetic counseling or testing [Data: Reports (29, 157, 551, 666)]. **Adenomatous polyps or adenomas** are important non-inherited precursors because some may become cancerous over time, and detection and removal may reduce risk [Data: Reports (553, 561, 562, 157, 160)]. Tumor findings such as **dMMR or MSI-H** may prompt evaluation for Lynch syndrome but do not, by themselves, prove an inherited condition [Data: Reports (15, 161, 566, 567)]. The supplied records do not reliably establish additional lifestyle, environmental, age-related, inflammatory-bowel-disease, or other hereditary risk factors.",
+    "gold_answer": "Risk factors for colon cancer include a first-degree relative with colorectal cancer and inherited syndromes such as Lynch syndrome and FAP, including its attenuated form.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-a9f73379",
+    "question": "How does stomach cancer typically spread within and beyond the stomach?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "Stomach-cancer-specific evidence in the provided records is limited, but the described pattern is progression from the mucosal lining into deeper layers of the stomach wall, followed by possible invasion of nearby tissues or organs and regional lymph nodes (locoregional disease); it may then spread through lymphatic or blood vessels to distant sites, including the liver, peritoneum, distant lymph nodes, lungs, or bones (metastatic disease) [Data: Reports (247, 32)]. Diffuse-type gastric adenocarcinoma may involve scattered, noncohesive cells across a wide area that is not easily visible on the stomach surface [Data: Reports (245)]. The extent of spread is generally assessed using the TNM framework\u2014primary-tumor invasion, regional nodes, and distant metastasis\u2014supported by imaging and biopsy, although the records do not establish a typical sequence or confirm spread in any particular patient [Data: Reports (249, 17, 94)].",
+    "gold_answer": "Stomach cancer spreads locally through the stomach wall layers and regional lymph nodes, and distantly to organs such as the liver, peritoneum, distant lymph nodes, pancreas, and spleen.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-84c1024b",
+    "question": "What are the main risk factors and biomarkers associated with anal cancer?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The main documented risk factors are persistent high-risk human papillomavirus (HPV) infection\u2014particularly HPV16\u2014and a history of anal precancer, including high-grade anal intraepithelial neoplasia (AIN) or anal dysplasia, which may progress to invasive cancer [Data: Reports (293, 292, 294, 307, 58, +more)]. HIV/AIDS and other forms of immune suppression, including long-term immunosuppressant use, organ transplantation, certain autoimmune disorders, lymphoma, and chronic lymphocytic leukemia, may increase risk partly by impairing clearance of HPV [Data: Reports (50, 291, 289, 3, 543, +more)]. A current or past sexually transmitted infection is also associated with increased risk [Data: Reports (49)]. The supplied records do **not** establish a validated anal-cancer-specific molecular, blood, tissue, or prognostic biomarker panel; HPV/HPV16 are the principal infection-related markers or etiologic indicators, while p16, MSI/dMMR, PD-L1, TMB-H, and related markers are discussed for other cancers or generally and should not be assumed to apply specifically to anal cancer [Data: Reports (275, 52, 20, 161, 83, +more)].",
+    "gold_answer": "Anal cancer is strongly linked to risk factors such as HPV infection (especially HPV16), HIV infection, immunosuppressant use, smoking, and a history of gynecologic cancers or precancers, with HPV and HPV16 also serving as key biomarkers.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-34be9c71",
+    "question": "What are the common symptoms and risk factors associated with ALL?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The provided data do not establish a comprehensive list of common symptoms or risk factors for acute lymphoblastic leukemia (ALL). They indicate that abnormal lymphoblasts may crowd out healthy blood-cell production, potentially causing complications related to anemia, bleeding, and impaired immune function; blood tests may show reduced healthy cells, abnormal white cells, or circulating blasts [Data: Reports (501, 498, 123, 485, 118)]. In T-cell ALL, thymus enlargement may compress the windpipe or nearby blood vessels, possibly causing chest pressure or breathing problems, while involvement of fluid around the brain or spinal cord may be associated with neck pain, light sensitivity, or headaches; these are possible manifestations, not symptoms in every case [Data: Reports (488, 119, 118, 536)]. The records do not confirm general ALL risk factors; hereditary cancer or leukemia-predisposition syndromes may increase leukemia risk, but no specific syndromes or ALL-specific risk estimates are provided. Age groups, including infancy, and ALL subtypes are described as clinical categories rather than proven risk factors [Data: Reports (118, 439, 501, 498, +more)].",
+    "gold_answer": "ALL commonly presents with symptoms such as anemia, infections, bleeding, enlarged lymph nodes, and organ involvement, and its risk factors include certain genetic syndromes and family history.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-25d7185d",
+    "question": "How are breast cancer subtypes defined and what are their distinguishing clinical and pathological features?",
+    "question_type": "Contextual Summarize",
+    "generated_answer": "The available records are insufficient for a complete classification of breast cancer subtypes or a comprehensive comparison of their clinical and pathological features; they indicate that tumors are characterized mainly by tissue of origin, invasion, disease extent, and biomarkers such as estrogen/progesterone receptors, HER2, tumor grade, and sometimes genetic alterations, with testing performed on biopsy or tumor tissue using methods such as immunohistochemistry and, when needed, in situ hybridization [Data: Reports (181, 622, 107, 237, +more)]. Supported distinctions include ductal carcinoma, arising from milk-duct cells, versus lobular carcinoma, arising from milk-producing lobules [Data: Reports (240)]; ductal carcinoma in situ (DCIS), a noninvasive stage 0 lesion confined to ducts, versus invasive cancer, which extends into surrounding tissue and may reach regional lymph nodes or distant sites [Data: Reports (239, 30)]; hormone-receptor-positive disease, defined by estrogen and/or progesterone receptors and potentially responsive to endocrine therapy, versus hormone-receptor-negative disease [Data: Reports (36, 1, 235)]; HER2-positive disease, marked by HER2 overexpression, gene amplification, or another HER2 alteration, versus HER2-negative disease [Data: Reports (28, 235, 317)]; and HR-positive/HER2-negative disease, a treatment-relevant combination [Data: Reports (38, 1)]. Inflammatory breast cancer is a rare, aggressive clinical form characterized by lymphatic obstruction, rapid redness, warmth, swelling, skin thickening or peau d\u2019orange, sometimes without a palpable lump, and classified as T4d [Data: Reports (0, 231, 31)]; metastatic disease is defined by spread beyond regional nodes to distant sites and generally corresponds to M1/stage 4 [Data: Reports (241, 0)]. PIK3CA mutations and hereditary BRCA1/2 alterations may further guide treatment but are not presented as complete standalone pathological subtypes [Data: Reports (314, 441, 317)]. The records do not adequately define or compare named molecular groups such as luminal A, luminal B, HER2-enriched, or triple-negative breast cancer, nor do they provide sufficient subtype-specific morphology, prognosis, or clinical behavior [Data: Reports (110, 179, 267, +more)].",
+    "gold_answer": "Breast cancer subtypes include ductal carcinoma in situ (DCIS), invasive ductal carcinoma, lobular carcinoma, inflammatory breast cancer (IBC), and metastatic breast cancer (MBC), each defined by site of origin, invasiveness, stage, unique symptoms, and specific diagnostic or treatment considerations.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-5b2ade97",
+    "question": "You are a medical oncologist asked to summarize the evidence-based first-line treatment options for metastatic (Stage 4) colon cancer, including biomarker-driven therapy, surgical considerations, and palliative care integration.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The supplied records are insufficient to provide a complete evidence-based first-line treatment algorithm for metastatic (Stage 4) colon cancer: they support systemic therapy as the central framework, with treatment selection based on TNM staging, imaging, pathology, disease extent, overall health, performance status, treatment goals, and biomarkers, but they do not establish preferred chemotherapy combinations, dosing, sequencing, comparative outcomes, or patient-specific recommendations [Data: Reports (607, 514, 410, 126, 90, 457, +more)]. Biomarker testing\u2014particularly mismatch-repair/microsatellite-instability assessment\u2014may identify dMMR/MSI-H tumors for which checkpoint-inhibitor therapy such as pembrolizumab, or nivolumab-based therapy in selected cases, may be relevant; however, eligibility, regimen, dosing, and outcomes are not specified, and TMB-H is only described as a potential additional immunotherapy biomarker [Data: Reports (382, 127, 83, 567, 126)]. FOLFOX and CAPEOX are mentioned, but the records primarily support their use in selected stage 2 or stage 3 disease and do not establish them as universal first-line regimens for stage 4 disease [Data: Reports (162, 570)]. Surgery or local treatment may be considered for resectable primary or metastatic disease, including selected liver or lung lesions, or for complications such as obstruction, but criteria for resection, metastasectomy, ablation, sequencing, and curative versus palliative intent are not provided [Data: Reports (305, 378, 518, 203, +more)]. Palliative and supportive care may be integrated alongside anticancer treatment to address symptoms, adverse effects, nutrition, psychosocial needs, quality of life, and advance-care planning, but the records do not define colon-cancer-specific referral timing, symptom protocols, hospice criteria, or a complete treatment pathway [Data: Reports (376, 9, 624, 88, 191)].",
+    "gold_answer": "For Stage 4 (metastatic) colon cancer, initial management involves confirming distant metastases with contrast-enhanced CT imaging. All tumors must be tested for mismatch repair deficiency (dMMR)/microsatellite instability-high (MSI-H), as immunotherapy with checkpoint inhibitors (e.g., pembrolizumab, nivolumab) is preferred for dMMR/MSI-H cancers. For pMMR/MSS tumors, systemic chemotherapy regimens such as FOLFOX or CAPEOX are recommended. Surgical resection of the primary tumor or metastases may be considered for select patients with limited disease. Palliative care should be integrated early to address symptoms and improve quality of life. Surveillance with imaging and CEA testing is essential for monitoring treatment response.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-9210668e",
+    "question": "Transform the clinical facts on metastatic breast cancer (MBC) into a structured SOAP (Subjective, Objective, Assessment, Plan) progress note for a follow-up visit. Include relevant symptoms, diagnostics, biomarkers, and ongoing management.",
+    "question_type": "Creative Generation",
+    "generated_answer": "**SOAP Follow-up Note:** **Subjective:** Patient-specific symptoms, interval history, pain, dyspnea, fatigue, neurologic complaints, functional status, treatment tolerance, adverse effects, goals of care, and medication/supplement use are not provided and must be obtained at follow-up. **Objective:** No vital signs, examination findings, laboratory results, imaging, biopsy/pathology, metastatic sites, TNM stage, or response measurements are available; MBC generally denotes distant spread (M1/stage IV), but this patient\u2019s metastatic disease is not confirmed. ER/PR, HER2, BRCA and other genomic or molecular results are also unavailable. **Assessment:** A patient-specific diagnosis, disease burden, progression status, prognosis, biomarker subtype, and treatment response cannot be established from the supplied records. **Plan:** Obtain/review current symptoms and examination, CBC/chemistry and clinically indicated imaging, pathology confirmation when appropriate, ER/PR/HER2 and relevant genomic testing, metastatic sites, prior/current systemic therapy, toxicities, performance status, and goals of care; continue individualized oncology follow-up, with systemic, endocrine, HER2-directed, targeted, immunotherapy, radiation, supportive, or palliative treatment selected only by the treating oncology team according to confirmed disease characteristics and applicable guidance. [Data: Reports (90, 126, 457, 499, 131, +more)]",
+    "gold_answer": "SOAP Progress Note\n\nSubjective: Patient reports persistent bone pain and intermittent shortness of breath. No new neurological symptoms or liver dysfunction.\n\nObjective: Imaging tests (PET scan) confirm metastases to bone and lung. Blood tests within normal limits. Biopsy confirms metastatic breast cancer. Biomarker analysis reveals hormone receptor positivity (ER/PR+) and HER2 negativity. Performance status remains stable.\n\nAssessment: Stage IV metastatic breast cancer with bone and pulmonary involvement, hormone receptor-positive, HER2-negative.\n\nPlan: Continue systemic therapy with endocrine therapy and CDK4/6 inhibitor. Monitor for disease progression with regular imaging and physical exams. Manage bone metastases with bisphosphonates. Provide supportive care for symptom control. Discuss ongoing eligibility for targeted therapies.\n",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-9e9cc51b",
+    "question": "You are an oncology nurse tasked with drafting a patient-friendly discharge summary for a person with regional CSCC (lymph node involvement) who has completed surgery and adjuvant radiation. Use the guideline to summarize their diagnosis, treatment, risk factors, and follow-up plan.",
+    "question_type": "Creative Generation",
+    "generated_answer": "You were treated for **regional cutaneous squamous cell carcinoma (CSCC)**\u2014a skin cancer that spread from its original site to nearby lymph nodes; this represents higher-risk disease, but the available information does not establish spread to distant organs or provide your exact stage, tumor size, number of involved nodes, margins, or final pathology [Data: Reports (2, 42, 259, 286, 511, +more)]. Your treatment included surgery to remove the cancer and involved regional disease, followed by **adjuvant radiation** intended to reduce the risk of cancer remaining or returning in the treated area; the operation details, radiation dose and dates, treatment response, and medication list are not available [Data: Reports (43, 81, 257, 385, 523, +more)]. Recurrence risk may be influenced by lymph-node involvement, deeper invasion, aggressive tumor features, perineural or lymphovascular invasion, involved margins, immune suppression, chronic sun damage, and prior skin cancers; your individual risk cannot be estimated without the final pathology report [Data: Reports (43, 44, 47, 148, 265, +more)]. Continue follow-up with your surgical, radiation-oncology, medical-oncology, and dermatology teams; surveillance should include examination of the treated skin and nearby lymph-node areas, with imaging or other testing when clinically indicated, but the exact schedule is not provided and must be confirmed with your treating team. Promptly report a new or changing skin lesion, nonhealing wound, lump or swelling, persistent or worsening pain, bleeding, drainage, or other new concerns; protect your skin from further sun damage [Data: Reports (42, 46, 59, 107, 286, +more)].",
+    "gold_answer": "Discharge Summary for Regional Cutaneous Squamous Cell Carcinoma (CSCC)\n\nDiagnosis: You were diagnosed with cutaneous squamous cell carcinoma (CSCC) that had spread to a nearby lymph node. Major risk factors included chronic sun exposure and a weakened immune system.\n\nTreatment: You underwent surgery to remove the skin tumor and the affected lymph node, followed by radiation therapy to reduce the risk of recurrence. No evidence of further spread was found on imaging.\n\nFollow-up Plan: Follow-up will include skin and lymph node checks every 2\u20133 months in the first year, then every 2\u20134 months in the second year, and less frequently after that. Imaging will be used for ongoing surveillance. Please continue sun protection and report any new skin changes promptly.\n\nThank you for your cooperation.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-ec347ef8",
+    "question": "Rewrite the core recommendations from the liver cancer guideline as a public health advisory targeted at patients with cirrhosis or chronic hepatitis B. Ensure to include screening frequency, methods, and rationale using evidence from the guideline.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The available records do not contain enough verified information to reliably reproduce the liver-cancer guideline\u2019s complete recommendations for patients with cirrhosis or chronic hepatitis B, including eligibility criteria, screening frequency, the full testing protocol, follow-up thresholds, and actions after abnormal results [Data: Reports (470, 407, 499, 188, 614, +more)]. They do support advising people with either condition to discuss enrollment in an ongoing liver-cancer surveillance program\u2014even without symptoms\u2014because these conditions increase liver-cancer risk [Data: Reports (186, 19, 615, 613)]. Some records identify ultrasound, potentially combined with an alpha-fetoprotein (AFP) blood test, and state a six-month interval, while other records explicitly say the interval and complete method are not provided; therefore, these details should be confirmed with a qualified healthcare professional rather than presented as definitive guideline requirements [Data: Reports (91, 186, 19, 615, +more)]. Surveillance aims to detect cancer or suspicious nodules early; abnormal ultrasound or AFP results may require further evaluation but do not by themselves prove cancer [Data: Reports (91, 407)].",
+    "gold_answer": "**Public Health Advisory: Liver Cancer Screening for At-Risk Individuals**\n\nIf you have cirrhosis or chronic hepatitis B, you are at increased risk for developing liver cancer. Early detection improves treatment options and outcomes. We strongly recommend that all individuals with cirrhosis or chronic hepatitis B undergo liver cancer screening with ultrasound and alpha-fetoprotein (AFP) blood tests every 6 months. These tests can identify liver cancer at a stage when it is more treatable. Please speak with your healthcare provider about arranging regular screening.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-3f2e8930",
+    "question": "Transform the clinical practice guideline information into a discharge summary for an adult patient with T-cell ALL who has completed induction chemotherapy. Include the diagnosis, diagnostic work-up, treatment course, complications, and follow-up recommendations.",
+    "question_type": "Creative Generation",
+    "generated_answer": "A patient-specific discharge summary cannot be safely completed from the supplied clinical-practice information: although the requested scenario identifies an adult with T-cell acute lymphoblastic leukemia (T-ALL) who completed induction chemotherapy, the records do not confirm the diagnosis or provide immunophenotype, bone-marrow findings, cytogenetic/molecular results, CNS evaluation, risk category, measurable residual disease or remission status, induction agents/doses/dates, intrathecal therapy, transfusion or antimicrobial support, complications, discharge examination, laboratory results, medications, or disposition [Data: Reports (116, 126, 500, 171, 586, +more)]. General guidance indicates that ALL evaluation may include blood counts, bone-marrow examination, flow cytometry, genetic testing, and CNS assessment, and that treatment commonly involves multiagent chemotherapy with steroids; however, these details must not be inferred for this patient [Data: Reports (119, 123, 498)]. No patient-specific infections, cytopenias, tumor lysis syndrome, bleeding, organ toxicity, or other adverse events are documented. Follow-up shall be individualized by the treating hematology/oncology team and should address response/MRD assessment, laboratory monitoring, medication and prophylaxis reconciliation, supportive care, and planning of subsequent ALL therapy; appointment timing, treatment phases, precautions, and urgent-return instructions are not provided and require the clinical record and applicable T-ALL protocol [Data: Reports (622, 499, 190, 121, +more)].",
+    "gold_answer": "Discharge Summary\n\nPatient: [Adult Name], Age: 35\nDiagnosis: T-cell Acute Lymphoblastic Leukemia (T-ALL)\n\nSummary:\nThe patient was diagnosed with T-cell acute lymphoblastic leukemia following evaluation for anemia and recurrent infections. The diagnosis was established through blood tests, bone marrow aspirate and biopsy, and flow cytometry, which confirmed T-cell lymphoid lineage. Imaging studies and lumbar puncture were performed to assess for organ and CNS involvement.\n\nThe patient underwent induction chemotherapy with a multiagent regimen including steroids. No targeted therapy was indicated as no actionable genetic alterations were detected. The treatment course was complicated by transient neutropenic infections, which resolved with supportive care.\n\nAt discharge, the patient is in hematologic remission. The patient has been counseled regarding fertility preservation options for future therapy. Ongoing follow-up will consist of regular blood tests and surveillance for relapse.\n\nRecommendations:\n- Continue follow-up as an outpatient with hematology\n- Monitor for relapse with regular blood counts\n- Consider participation in clinical trials for further therapy if indicated\n",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-8feee92a",
+    "question": "Imagine you are a neuro-oncology fellow preparing a referral note to a radiation oncologist for a patient with a newly diagnosed high-grade oligodendroglioma. Summarize the diagnostic findings, molecular profile, and rationale for radiation therapy.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The available records are insufficient to complete a patient-specific referral note: they do not provide confirming biopsy or resection pathology, WHO grade, tumor location or size, MRI findings, extent of resection/residual disease, neurologic examination, postoperative status, or performance status [Data: Reports (90, 0, 608, 81, 453, +more)]. No oligodendroglioma-specific molecular profile is reported, including IDH mutation, 1p/19q codeletion, TERT promoter, ATRX, TP53, CDKN2A/B, or MGMT promoter methylation status; therefore, an integrated molecular diagnosis and prognostic interpretation cannot be made [Data: Reports (90, 126, 211, 540, 121, +more)]. Radiation therapy may be considered as part of multimodal management for high-grade glioma because of its potentially aggressive, infiltrative, and recurrent biology, but the records do not establish an individualized indication, target volume, dose, fractionation, timing, concurrent systemic therapy, or expected benefit [Data: Reports (537, 147, 384, 366, 14, +more)]. The referral should request review of the final integrated neuropathology and molecular reports, diagnostic and postoperative MRI, operative details, residual disease status, clinical and functional assessment, prior or planned systemic therapy, and the multidisciplinary treatment objective before a definitive radiation recommendation is made [Data: Reports (95, 207, 602, 540, 608, +more)].",
+    "gold_answer": "Referral Note to Radiation Oncology:\n\nPatient: 52-year-old male with new-onset seizures\n\nDiagnostic Findings: MRI revealed a left frontal lobe mass. Neurological exam showed mild expressive aphasia. Stereotactic biopsy confirmed high-grade oligodendroglioma (grade 3) with positive IDH mutation. Molecular testing supports the diagnosis.\n\nRationale for Radiation Therapy: Following maximal safe resection, high-grade gliomas require adjuvant radiation therapy to reduce recurrence risk. The patient\u2019s performance status is adequate for combined modality treatment. Please evaluate for initiation of radiation therapy in conjunction with chemotherapy as per current guidelines.\n\nThank you for your collaboration.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-d446abb7",
+    "question": "You are a head and neck oncology specialist receiving a referral for a 57-year-old patient with a suspicious ulcer on the lateral tongue. Construct a detailed diagnostic and initial staging workflow for this patient, integrating guideline-recommended assessments and justifying each step.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The available records do not contain a complete tongue-specific or oral-cavity guideline, so an exact guideline-concordant workflow, preferred biopsy technique, imaging sequence, or TNM thresholds cannot be established [Data: Reports (5, 97, 239, 95, 645, +more)]. The supported approach is expedited head-and-neck specialist assessment: document the ulcer\u2019s site, size, depth, duration, progression, induration, fixation, bleeding, pain, functional effects, and associated symptoms; examine the entire oral cavity and oropharynx; and palpate the cervical, submental, and submandibular regions for suspicious nodes [Data: Reports (586, 584, 447, 539, 448)]. Obtain a prompt, representative biopsy rather than relying on appearance or imaging; the specimen shall undergo formal histopathologic examination to confirm or exclude malignancy and characterize tumor type, grade, and other treatment-relevant features, although the records do not establish whether incisional or excisional biopsy, particular depth, margins, or ancillary testing is preferred [Data: Reports (403, 413, 50, 562, 264, +more)]. If malignancy is confirmed, appropriate local, regional, and distant assessment\u2014including imaging selected by the treating team\u2014shall be integrated with pathology and examination; suspicious cervical nodes may require tissue sampling, but the supplied data do not specify the preferred modality or nodal protocol [Data: Reports (251, 382, 127, 174, 192)]. Initial clinical TNM staging shall then assess the primary tumor (T), regional nodes (N), and distant metastasis (M), followed by multidisciplinary review and treatment planning; no diagnosis or stage can be assigned now because patient-specific examination, pathology, nodal, and imaging findings are absent [Data: Reports (643, 169, 34, 123, 448)].",
+    "gold_answer": "As a head and neck oncology specialist, my diagnostic and staging approach would include: (1) Performing a thorough clinical examination of the oral cavity and neck, with special attention to the lateral tongue and regional lymph nodes. (2) Ordering imaging studies, including MRI for local tumor extent and depth of invasion (DOI), and a CT scan or PET/CT to assess for regional lymph node involvement and distant metastasis. (3) Arranging a biopsy of the lesion to confirm squamous cell carcinoma histology. (4) If lymphadenopathy is present, recommending fine-needle aspiration (FNA) or core needle biopsy (CNB) of the lymph node to evaluate for metastasis and extranodal extension. (5) Conducting biomarker testing for PD-L1, MSI-H/dMMR, and tumor mutational burden (TMB) to inform potential therapeutic strategies. (6) Assessing the patient's performance status (ECOG) to guide treatment selection. (7) Coordinating dental, speech and swallowing, and nutrition assessments as mouth cancer and its treatment can impact these domains.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-42f6bec1",
+    "question": "Transform the clinical facts for recurrent platinum-resistant epithelial ovarian cancer into a formal oncology referral letter, highlighting diagnostic findings, prior treatments, and rationale for advanced therapies or clinical trial consideration.",
+    "question_type": "Creative Generation",
+    "generated_answer": "Dear Gynecologic Oncology Team, I am referring this patient for assessment of reported recurrent platinum-resistant epithelial ovarian cancer and consideration of advanced systemic therapy or clinical-trial participation; however, the supplied records do not independently confirm the epithelial histology, recurrence, platinum resistance, stage, imaging or current disease burden, pathology, molecular/biomarker results, prior platinum or non-platinum treatments, treatment dates and responses, performance status, comorbidities, organ function, symptoms, or treatment goals [Data: Reports (90, 62, 301, 61, 569, +more)]. Please obtain and review the complete pathology and imaging, platinum-free interval and treatment history, toxicity and progression records, laboratory and performance-status assessments, and germline/somatic testing including BRCA/HRD and other clinically relevant biomarkers. Specialist review may then determine whether non-platinum therapy, biomarker-directed treatment, supportive care, or a suitable clinical trial is appropriate; no specific regimen, prognosis, or trial eligibility can be recommended from the available information [Data: Reports (361, 79, 311, 140, +more)].",
+    "gold_answer": "Dear Colleague,\n\nI am referring Ms. Jane Doe, a 62-year-old woman with a history of epithelial ovarian cancer, initially diagnosed as Stage IIIB high-grade serous carcinoma. She underwent primary debulking surgery (hysterectomy and bilateral salpingo-oophorectomy) followed by adjuvant paclitaxel and carboplatin chemotherapy. After an initial remission, she developed symptomatic recurrence within six months of completing platinum therapy, consistent with platinum-resistant disease. Recent imaging (CT and PET scan) confirms multifocal peritoneal disease. Tumor biomarker analysis reveals FR\u03b1 positivity, and BRCA testing is negative. Given her platinum-resistant status, I am seeking your input regarding non-platinum chemotherapy options, consideration for bevacizumab, and the potential for targeted therapy with mirvetuximab soravtansine-gynx. Enrollment in a clinical trial is also under consideration.\n\nSincerely,\nDr. Smith",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-048eef0e",
+    "question": "You are a colorectal surgeon receiving a referral for a 45-year-old patient newly diagnosed with Stage 3 colon adenocarcinoma. Based on the clinical practice guideline, draft a surgical and perioperative management plan, including diagnostic confirmation, surgical intervention, adjuvant therapy, biomarker testing, and postoperative surveillance.",
+    "question_type": "Creative Generation",
+    "generated_answer": "A complete guideline-concordant, patient-specific plan cannot be safely drafted from the supplied records because they lack the tumor location, complete pathology/TNM details, imaging, comorbidities, functional status, and current colon-cancer guideline; however, diagnosis and stage should be confirmed by colonoscopy/biopsy pathology review, examination, baseline CEA and chemistry/organ-function testing, and imaging for regional and distant disease, particularly liver and lung involvement [Data: Reports (570, 448, 15, 162, 17)]. If resectable and nonmetastatic, the patient should undergo multidisciplinary colorectal-surgical assessment and curative-intent oncologic colectomy with regional lymph-node assessment and pathologic staging; the precise resection, margins, lymph-node target, operative approach, anastomosis/diversion, bowel preparation, antibiotics, thromboprophylaxis, and enhanced-recovery measures require tumor-specific and institutional guidance [Data: Reports (11, 574, 133, 157, 551, +more)]. Tumor testing should include mismatch-repair/microsatellite-instability status (MLH1, PMS2, MSH2, and MSH6), with genetics referral or germline evaluation when findings or personal/family history suggest Lynch syndrome; broader profiling may be considered, but no complete panel is specified [Data: Reports (161, 551, 567, 570, 566)]. After recovery and final pathology, medical oncology should determine adjuvant therapy; FOLFOX and CAPEOX are identified as preferred stage III options in the supplied material, but regimen, duration, timing, and suitability shall be individualized according to pathologic risk, biomarkers, organ function, performance status, toxicity and fertility considerations, and patient preference [Data: Reports (570, 162, 80, 15)]. Postoperative surveillance should be arranged through the multidisciplinary team and may include clinical review, CEA, colonoscopy, and cross-sectional imaging, but the specific intervals are not provided and must be taken from the current colorectal-cancer guideline [Data: Reports (349, 89, 570, 448, 162)].",
+    "gold_answer": "Upon referral of the patient with Stage 3 colon adenocarcinoma, I would first confirm the diagnosis and staging with a colonoscopy and biopsy, supplemented by CT scan with contrast to assess for nodal involvement and distant metastases. Preoperative blood tests, including CBC, chemistry profile, and CEA, would be obtained for baseline assessment. All colon cancers should undergo testing for mismatch repair deficiency (dMMR) or microsatellite instability-high (MSI-H) to guide postoperative therapy. The primary surgical approach would be a colectomy to remove the cancerous segment of the colon, with en bloc resection of adjacent lymph nodes. Intraoperatively, if primary anastomosis is not possible, a colostomy may be required. After recovery, adjuvant chemotherapy\u2014typically FOLFOX or CAPEOX\u2014should be initiated. Postoperative surveillance will include regular colonoscopy, CEA testing, and CT scans. The patient should also be counseled on genetic risk factors and offered referral to genetic counseling if appropriate.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-0255e97b",
+    "question": "Transform the core clinical practice facts into a public health advisory warning about stomach cancer, emphasizing risk factors, early detection, and the importance of diagnostic evaluation for at-risk populations.",
+    "question_type": "Creative Generation",
+    "generated_answer": "**Public health advisory:** The supplied records do not contain enough stomach-cancer-specific evidence to identify validated risk factors, warning symptoms, high-risk populations, screening intervals, prevention measures, or a defined diagnostic pathway; information about other cancers must not be extrapolated to stomach cancer [Data: Reports (403, 413, 95, 290, 645, +more)]. People with persistent or concerning symptoms, abnormal imaging or clinical findings, suspected stomach lesions, or a clinician-identified cancer risk should seek timely professional evaluation rather than rely on self-diagnosis or a single blood test [Data: Reports (90, 126, 470, 584, 586, +more)]. Depending on the individual circumstances, clinicians may use history and examination, laboratory tests, imaging, endoscopy, biopsy, pathology, and biomarker assessment to determine whether cancer is present, characterize it, assess spread, and guide care; these tests do not constitute a universal stomach-cancer screening protocol [Data: Reports (17, 94, 247, 539, +more)]. A history of current or prior *H. pylori* infection may be relevant and should be discussed with a healthcare professional, but it does not establish cancer [Data: Reports (246, 32)]. Authoritative stomach-cancer-specific clinical guidance is required before issuing population-specific screening or prevention recommendations.",
+    "gold_answer": "**Public Health Advisory: Stomach Cancer Awareness and Early Detection**\n\nStomach cancer is a serious disease arising from the lining of the stomach, with most cases being adenocarcinomas. Individuals with a family history of stomach cancer or infection with H. pylori are at increased risk. Early-stage stomach cancer may not cause symptoms or may present as an ulcer or mass. Early detection is critical, as cancer confined to the stomach\u2019s mucosa is more treatable. We urge individuals with risk factors or persistent stomach symptoms to seek medical evaluation, which may include endoscopy, imaging, and biopsy. Genetic risk testing and biomarker analysis may be recommended for those with a family history. Public health efforts should focus on awareness of risk factors, timely diagnosis, and appropriate follow-up.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-9d9b1ed1",
+    "question": "Imagine you are a gastroenterologist evaluating a patient newly diagnosed with esophageal cancer. Write a comprehensive case summary that includes cancer subtype differentiation, staging considerations, diagnostic workup, and initial factors for treatment planning, referencing the relevant clinical practice guidelines.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The patient has a new diagnosis of esophageal cancer, but the supplied records contain no patient-specific symptoms, endoscopic or biopsy findings, tumor location, histologic grade or subtype, biomarkers, imaging, TNM categories, metastatic assessment, comorbidities, nutritional or performance status, or treatment preferences; therefore, a definitive case summary, prognosis, stage, or treatment recommendation cannot be assigned [Data: Reports (90, 126, 457, 20, 82, +more)]. Subtype differentiation shall rely on endoscopic tissue biopsy with formal pathology review, potentially including immunohistochemical or molecular testing; the records do not establish squamous cell carcinoma, adenocarcinoma, or another histology [Data: Reports (90, 93, 420, 123, 570)]. Diagnostic evaluation should confirm the primary lesion and characterize extent through clinical assessment, upper endoscopy with biopsy, appropriate cross-sectional or metabolic imaging, and assessment of regional and distant disease; PET/CT may assist staging but is not independently diagnostic [Data: Reports (400, 592, 131, 539, 595)]. Staging shall use the TNM framework\u2014T for local tumor invasion, N for regional nodes, and M for distant metastases\u2014and no patient-specific stage can be determined [Data: Reports (126, 244, 511, 32, +more)]. Initial management should be multidisciplinary and depend on confirmed pathology, tumor location and extent, resectability, stage, biomarkers, nutritional and functional status, comorbidities, treatment goals, and preferences; surgery, endoscopic therapy, chemotherapy, radiation or chemoradiation, systemic, targeted, immunotherapy, supportive care, or clinical trials may be considered, but the records do not identify the appropriate modality or sequence [Data: Reports (499, 244, 539, 94, 17)]. Although NCCN is identified as an evidence-based source for cancer diagnosis, staging, treatment, follow-up, supportive care, and trials, no esophageal-cancer-specific NCCN or other specialty guideline recommendations are included in the supplied data, so current applicable guidelines must be consulted before making a patient-specific plan [Data: Reports (20, 499, 11, 233, 458)].",
+    "gold_answer": "The patient presents with a new diagnosis of esophageal cancer. The first step is to determine the histological subtype, distinguishing between esophageal squamous cell carcinoma, which originates from the squamous cells of the upper and middle esophagus, and esophageal adenocarcinoma, arising from the mucus-secreting cells typically found in the lower esophagus, often associated with Barrett esophagus. Staging is crucial: early-stage disease remains confined to the esophagus without lymph node involvement, while locoregional disease involves invasion of the esophageal wall and/or spread to regional lymph nodes or adjacent organs. Metastatic disease is defined by distant spread, particularly to the liver, lung, bone, or brain. The diagnostic workup includes blood tests, imaging (such as CT or PET scans), endoscopic evaluation with biopsy for histopathological confirmation, biomarker testing, and assessment of genetic risk factors. For tumors at the esophagogastric junction, Siewert classification assists in accurate staging. Treatment planning will be based on cancer type, anatomical location, and stage, with additional consideration of the patient's nutritional status and performance.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-900e7337",
+    "question": "Draft a public health advisory summarizing key risk factors, warning symptoms, and early diagnostic recommendations for thyroid cancer based on the guideline.",
+    "question_type": "Creative Generation",
+    "generated_answer": "**Public health advisory:** The available guideline evidence is limited and does not establish a complete list of thyroid-cancer risk factors, warning symptoms, or population-screening recommendations. Documented risk contexts include prior head or neck radiation\u2014particularly during childhood\u2014and inherited syndromes such as multiple endocrine neoplasia, Cowden syndrome/PTEN hamartoma tumor syndrome, Carney complex, and familial adenomatous polyposis; these histories should be discussed with a healthcare professional, although individualized risk estimates and screening intervals are not provided [Data: Reports (424, 98, 103, 576, 571)]. A thyroid nodule or abnormal growth\u2014and, where present, persistent neck swelling, voice change, or breathing difficulty\u2014should prompt clinical assessment, but these findings are not specific for cancer and most nodules are benign [Data: Reports (409, 96, 98)]. For a known or suspected nodule, evaluation may include TSH blood testing to assess thyroid function, neck ultrasound to characterize size and suspicious features, and ultrasound-guided fine-needle aspiration when appropriate; definitive diagnosis and classification may require pathology from biopsy or surgery, with molecular testing used selectively as a complementary tool [Data: Reports (409, 91, 408, 100, +more)].",
+    "gold_answer": "**Public Health Advisory: Awareness and Early Detection of Thyroid Cancer**\n\nThyroid cancer incidence is rising, particularly among individuals with prior head or neck radiation exposure and those with a family history of thyroid disease or inherited syndromes (such as FAP, Carney complex, Cowden syndrome, and MEN). Early warning signs include a visible neck lump, neck pain, changes in voice, difficulty breathing, and swallowing problems. While most thyroid nodules are benign, prompt evaluation is crucial. Recommended initial diagnostics include a TSH blood test and neck ultrasound for any suspicious thyroid nodule. Fine-needle aspiration biopsy should be performed for nodules with concerning features. Early diagnosis enables timely treatment, which may include surgery and, for certain subtypes, radioactive iodine therapy. Public awareness of risk factors and symptoms is essential for early intervention.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-e89fa155",
+    "question": "You are an oncology fellow tasked with constructing an initial treatment plan for a patient newly diagnosed with localized mediastinal gray zone lymphoma (MGZL). Integrate the guideline\u2019s recommendations regarding therapeutic modalities and patient characteristics.",
+    "question_type": "Creative Generation",
+    "generated_answer": "An evidence-supported, definitive initial treatment plan cannot be constructed from the supplied records because they lack a complete MGZL-specific guideline, chemotherapy backbone, cycle number, sequencing, radiation dose/field, response criteria, or consolidation recommendations. First, confirm the diagnosis through expert hematopathology review, since MGZL overlaps biologically with primary mediastinal B-cell lymphoma and classical Hodgkin lymphoma, and complete staging with biopsy/pathology, laboratory evaluation, and imaging to verify localization and disease burden [Data: Reports (24, 149, 226, 440, 591)]. Management should then be individualized by a multidisciplinary team\u2014including hematopathology, medical oncology, radiation oncology, and supportive-care specialists\u2014using age, performance status, comorbidities, organ function, symptoms or mediastinal compromise, tumor bulk, immunophenotype/biomarkers, fertility goals, and patient preferences, none of which are provided here [Data: Reports (453, 674, 675, 676, +more)]. The available MGZL-related information identifies systemic immunotherapy-based treatment, possible rituximab when tumor cells meet relevant criteria, and involved-site radiation therapy (ISRT) as modalities to evaluate for localized disease; however, it does not establish whether these should be combined, their timing or intensity, or a preferred systemic regimen [Data: Reports (24, 226)]. Accordingly, treatment should remain pending confirmation of current disease-specific guidance and multidisciplinary review rather than extrapolating PMBL, Hodgkin lymphoma, or other lymphoma regimens to MGZL [Data: Reports (499, 675)].",
+    "gold_answer": "Initial Treatment Plan:\n\nFor this patient with newly diagnosed, localized mediastinal gray zone lymphoma (MGZL), I recommend initiation of chemotherapy as the foundation of treatment. Rituximab may be added to create a chemoimmunotherapy regimen, in line with current evidence for improved outcomes. Given the localized nature of the disease, involved-site radiation therapy (ISRT) should also be considered as an adjunct to systemic therapy. The patient's age (within the typical 20\u201340 year range) and mediastinal involvement support this treatment approach. Multidisciplinary collaboration with radiation oncology and regular assessment of treatment response will be crucial.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-5242d398",
+    "question": "You are an oncologist tasked with drafting an initial treatment plan for a patient newly diagnosed with non-clear cell RCC (papillary subtype) confined to the kidney, with no evidence of metastasis. Outline your diagnostic confirmation, staging, and treatment strategy.",
+    "question_type": "Creative Generation",
+    "generated_answer": "The available records are insufficient to draft a definitive papillary non-clear cell RCC treatment plan. The diagnosis should first be confirmed through expert renal-tumor pathology, documenting malignancy, papillary subtype, grade, and other relevant histologic or molecular features; biopsy may be used when clinically appropriate, although the records do not establish that it is mandatory or specify an RCC-specific testing panel [Data: Reports (90, 208, 514, 22, 267)]. Staging should integrate pathology, clinical assessment, laboratory testing, and appropriate cross-sectional imaging to characterize tumor size, location, local invasion, regional lymph nodes, and distant disease using the TNM framework; the case is described as apparently kidney-confined and nonmetastatic, but the available information does not establish the T, N, or overall stage [Data: Reports (126, 209, 178, 250, 34, +more)]. After confirmation and formal staging, management should be reviewed by a multidisciplinary urologic-oncology team and individualized according to resectability, tumor anatomy, renal function, comorbidities, operative fitness, hereditary-risk features, and patient preferences. Definitive local treatment may be appropriate for a resectable localized tumor, but these records do not establish whether partial nephrectomy, radical nephrectomy, ablation, active surveillance, adjuvant therapy, systemic therapy, or a particular follow-up schedule should be selected; current RCC-specific guidelines and patient-level findings are required [Data: Reports (508, 514, 586, 108, 143, 213, +more)].",
+    "gold_answer": "For this patient with a new diagnosis of papillary renal cell carcinoma (PRCC) confined to the kidney, I would first confirm the diagnosis using imaging tests (such as CT or MRI), blood and urine tests, and a percutaneous biopsy for histologic subtyping. Biomarker and genetic risk testing would be performed to identify any actionable alterations. Staging would ensure there is no local spread to surrounding fat, blood vessels, lymph nodes, or distant metastasis. Given the localized nature and non-clear cell histology, surgical resection (partial or radical nephrectomy depending on tumor size and location) is the mainstay of treatment. Further management would be determined by final pathology and risk assessment.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-a7cdc968",
+    "question": "You are a clinical trial coordinator drafting an eligibility summary for a new trial in BCR::ABL1-negative B-ALL. List the diagnostic criteria, relevant subtyping, standard therapies, and follow-up requirements for candidate participants, referencing current guidelines.",
+    "question_type": "Creative Generation",
+    "generated_answer": "A guideline-concordant eligibility summary cannot be reliably drafted from the supplied records because current WHO/ICC, NCCN, ESMO/ELN, or trial-protocol criteria are not included. The data support only that ALL generally involves \u226520% bone-marrow lymphoblasts and that B-ALL arises from immature B cells; BCR::ABL1-negative disease is broadly characterized by absence of the BCR::ABL1 rearrangement, but the required morphology, B-lineage immunophenotype, assay and sensitivity thresholds, cytogenetic/molecular exclusions or subgroups, age and performance-status limits, organ-function criteria, prior-therapy restrictions, CNS status, and measurable residual disease requirements are unspecified [Data: Reports (119, 123, 138, 440, 501, +more)]. No definitive standard regimen for BCR::ABL1-negative B-ALL is provided; the records mention only general ALL treatment with steroids and multiagent chemotherapy and indicate that clinical trials may be preferred for BCR::ABL1-negative or BCR::ABL1-like disease, without specifying induction, consolidation, CNS-directed therapy, maintenance, immunotherapy, or transplant criteria [Data: Reports (13, 123, 138, 501, +more)]. Likewise, response assessments, measurable-residual-disease monitoring, marrow or molecular reassessment, toxicity and relapse surveillance, CNS evaluation, and follow-up intervals are not defined [Data: Reports (119, 138, 482, 501, 527, +more)]. These elements shall be confirmed against the current applicable guidelines and the approved trial protocol before enrollment.",
+    "gold_answer": "Eligibility Summary for BCR::ABL1-negative B-ALL Clinical Trial\n\nEligible participants must have a confirmed diagnosis of B-cell acute lymphoblastic leukemia (B-ALL) with absence of the BCR::ABL1 fusion gene, as determined by bone marrow aspirate/biopsy, flow cytometry, immunophenotyping, and genetic testing. Subtyping confirms B-cell lineage and BCR::ABL1-negative status. Standard therapy involves initial treatment with steroids and multiagent chemotherapy. Fertility preservation strategies should be discussed prior to therapy initiation. Participants must agree to regular follow-up, including periodic blood tests and surveillance for relapse, consistent with current ALL management guidelines.\n",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-c0ac21ce",
+    "question": "Which immunotherapy agent may be added to chemotherapy for MGZL?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Rituximab may be added to chemotherapy for mediastinal gray zone lymphoma (MGZL) as part of chemoimmunotherapy, when tumor cells meet relevant treatment criteria [Data: Reports (226, 24)].",
+    "gold_answer": "Rituximab may be added to chemotherapy for chemoimmunotherapy.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-b1056b54",
+    "question": "Which management strategy is recommended for low-risk, early-stage prostate cancer?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Active surveillance\u2014regular PSA testing, examinations, imaging, and sometimes confirmatory biopsy\u2014is recommended for selected patients with low- or very-low-risk, early-stage prostate cancer, allowing treatment to be deferred unless meaningful progression occurs. The decision should be individualized based on tumor characteristics, PSA and biopsy findings, overall health, and patient preferences. [Data: Reports (21, 202, 199, 143, 655, +more)]",
+    "gold_answer": "Active surveillance is a management option for low-risk, early-stage prostate cancer.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-48502550",
+    "question": "Which subtype of gray zone lymphoma is characterized by a large mediastinal mass?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Mediastinal gray zone lymphoma (MGZL) is the subtype characterized by a large mediastinal mass and has overlapping features of primary mediastinal B-cell lymphoma and classical Hodgkin lymphoma [Data: Reports (226, 220, 24, 674)].",
+    "gold_answer": "Mediastinal gray zone lymphoma (MGZL) is characterized by a large mediastinal mass.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-5c1d4e51",
+    "question": "What are common side effects of bladder cancer treatment?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "The available data do not establish a complete, bladder-cancer-specific list or frequency ranking of common side effects; effects vary by treatment. Intravesical chemotherapy or BCG and TURBT may cause burning or painful urination, urgency, frequent urination, bladder inflammation, blood in the urine, infection, and occasionally chills [Data: Reports (5, 70, 324, 327, 342)]. Surgery, including bladder removal, may cause urinary leakage or incontinence, pain, infection, bowel problems, sexual dysfunction, kidney problems, and blood clots; urinary diversion may require an ostomy bag or catheterization [Data: Reports (5, 72, 73, 330, 389, +more)]. Chemotherapy may cause nausea, vomiting, fatigue, diarrhea, rash, mouth sores, hair loss, infection or easy bleeding from reduced blood counts, kidney damage, hearing problems, neuropathy, and\u2014less commonly\u2014hypersensitivity or fertility effects [Data: Reports (6, 78, 79, 146, 348, +more)]. Pelvic radiation may cause urinary and bowel problems, fatigue, skin irritation, sexual or fertility effects, and weakened pelvic bones [Data: Reports (81, 337, 366)]. These are possible effects, not outcomes that every patient will experience, and the supplied data do not show how often they occur.",
+    "gold_answer": "Common side effects include bleeding, infection, sexual dysfunction, urinary incontinence, fatigue, nausea, and diarrhea.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-6580dc7a",
+    "question": "What are the main subtypes of bone sarcoma?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "The main bone sarcoma subtypes identified are **osteosarcoma**, which arises from bone-forming cells; **chondrosarcoma**, which arises from cartilage-forming cells; and **Ewing sarcoma**, a primary malignant bone cancer. [Data: Reports (210, 22)] Metastatic bone cancer is cancer that has spread to bone from another site, rather than a primary sarcoma subtype; chordoma is mentioned as a rare bone tumor but is not explicitly classified among the main sarcoma subtypes. [Data: Reports (11, 132)]",
+    "gold_answer": "Bone sarcomas include osteosarcoma, Ewing sarcoma, chondrosarcoma, chordoma, and giant cell tumor of bone.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-3e18a314",
+    "question": "What treatments are available for BCC besides surgery?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "The provided records do not establish any treatments for basal cell carcinoma (BCC) besides surgery, so a BCC-specific list of nonsurgical options cannot be determined. Radiation, chemotherapy, targeted therapy, immunotherapy, and cryotherapy are mentioned for other cancers or skin conditions, but the records do not confirm that they apply to BCC [Data: Reports (457, 623, 129, 252, 11, +more)].",
+    "gold_answer": "Radiation therapy and systemic therapy are treatments for BCC besides surgery.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-d9c6b363",
+    "question": "Which lymphoma subtype can transform into another lymphoma, and what is the resulting disease?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Follicular lymphoma can transform into the aggressive, fast-growing diffuse large B-cell lymphoma (DLBCL) [Data: Reports (224, 678, 24, 223)]. Similarly, chronic lymphocytic leukemia/small lymphocytic lymphoma (CLL/SLL) may undergo Richter transformation into DLBCL [Data: Reports (124, 504)]; nodular lymphocyte-predominant Hodgkin lymphoma can also transform into a fast-growing cancer, although the resulting disease is not specified [Data: Reports (92)].",
+    "gold_answer": "NLPHL can transform into diffuse large B-cell lymphoma (DLBCL).",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-b80836d6",
+    "question": "Which lymphocyte subtype gives rise to cutaneous T-cell lymphoma?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Cutaneous T-cell lymphoma arises from abnormal **T lymphocytes (T cells)** in the skin [Data: Reports (227)].",
+    "gold_answer": "T lymphocytes give rise to cutaneous T-cell lymphoma.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-f8d40959",
+    "question": "What is the primary method for detecting recurrence in thyroid cancer?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "The data do not identify one universally primary method; surveillance typically combines **neck ultrasound**\u2014often about 6\u201312 months after surgery and periodically thereafter\u2014with **thyroglobulin and anti-thyroglobulin antibody blood tests**. After total thyroidectomy, thyroglobulin testing is particularly useful for detecting residual or recurrent disease, while whole-body radioactive-iodine imaging may be used for iodine-avid cancer; after lobectomy, physical examination, TSH testing, and ultrasound may be more informative because remaining thyroid tissue can produce thyroglobulin. [Data: Reports (424, 98, 100, 432, 8, +more)]",
+    "gold_answer": "Detection of recurrence is primarily by rising thyroglobulin, neck ultrasound, and imaging (CT, MRI).",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-1fc1a85d",
+    "question": "Which diagnostic method is used to test for genetic risk in kidney cancer?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Genetic-risk testing for kidney cancer assesses inherited mutations\u2014often using a blood, saliva, or cheek-swab sample\u2014and may help identify hereditary conditions such as von Hippel\u2013Lindau syndrome [Data: Reports (16, 29, 105, 121, 673)]. Molecular testing may additionally evaluate mutations, gene expression, and protein levels to support classification, prognosis, treatment selection, and clinical-trial eligibility [Data: Reports (22)].",
+    "gold_answer": "Genetic risk testing is used for diagnosis.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-63709f72",
+    "question": "Which thyroid cancer subtype is the rarest and most aggressive?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Anaplastic thyroid cancer is identified in the available data as the rarest and most aggressive thyroid cancer subtype; it progresses rapidly and most often affects older adults [Data: Reports (424, 98, 8)].",
+    "gold_answer": "Anaplastic thyroid cancer is the most aggressive and rarest subtype.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-b1ab4938",
+    "question": "What follow-up schedule is recommended for high-risk local CSCC after treatment?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "The available data do not specify an exact follow-up interval or duration for high-risk local cutaneous squamous cell carcinoma (CSCC) after treatment. They recommend ongoing, risk-adapted surveillance with regular examinations of the entire skin and nearby lymph nodes, with specialist follow-up and clinically appropriate imaging when indicated; the schedule should be tailored to recurrence risk, disease extent, treatment history, and individual circumstances [Data: Reports (107, 257, 268, 42, 46, +more)]. An 8\u201312-week visit mentioned in the data applies to a broader chemoradiation context and should not be treated as the recommended schedule for high-risk local CSCC [Data: Reports (269, 46)].",
+    "gold_answer": "Skin and lymph node exams every 3-6 months for 2 years, then every 6 months for 3 years, then every 6-12 months are recommended.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-5b005bba",
+    "question": "Which system is used to stage colon cancer?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Colon cancer is staged using the **TNM system**, specifically the **American Joint Committee on Cancer (AJCC) TNM system**. It evaluates the primary tumor (**T**), regional lymph-node involvement (**N**), and distant metastasis (**M**) to assign an overall stage. [Data: Reports (126, 511, 643, 34, 203, +more)]",
+    "gold_answer": "AJCC TNM system is used to stage colon cancer.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-2e96fdbb",
+    "question": "What is the standard medication for thyroid hormone replacement?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Levothyroxine is the standard and most commonly used medication for thyroid hormone replacement. It is generally taken daily, with the dose adjusted based on thyroid-stimulating hormone (TSH) blood-test results and clinical needs; Levoxyl and Synthroid are brand names for levothyroxine. [Data: Reports (99, 424, 430, 426, 8, +more)]",
+    "gold_answer": "Levothyroxine is the standard thyroid hormone replacement.",
+    "mode": "global",
+    "system": "graphrag"
+  },
+  {
+    "id": "Medical-ea9eb2d8",
+    "question": "What is the main difference in treatment for mature B-cell ALL compared to B-ALL?",
+    "question_type": "Fact Retrieval",
+    "generated_answer": "Mature B-cell ALL (Burkitt leukemia) is classified and treated differently from conventional B-ALL, but the provided information does not specify the exact treatment regimens or the main therapeutic components that differ. [Data: Reports (222)]",
+    "gold_answer": "Mature B-cell ALL (Burkitt leukemia) is treated differently from B-ALL.",
+    "mode": "global",
+    "system": "graphrag"
+  }
+]

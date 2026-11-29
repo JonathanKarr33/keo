@@ -1,33 +1,31 @@
 # KEO - Knowledge Extraction for Operations
 
-**KEO** (Knowledge Extraction for Operations) is a comprehensive framework for extracting, processing, and analyzing knowledge from operations and maintenance data, particularly focused on aviation maintenance incidents. This project provides tools for Named Entity Recognition (NER), Coreference Resolution (CR), Named Entity Linking (NEL), Relation Extraction (RE), and advanced knowledge graph construction using Large Language Models (LLMs).
+**KEO** extracts and answers from aviation maintenance records. The current paper is a controlled comparison of a local knowledge graph with text chunks under a matched context budget. It is not a claim that the graph wins.
 
-## 🚀 Quick Start
+## Revision environments
 
-### Prerequisites
-- Python 3.10+
-- OpenAI API Key (for LLM-based components)
-- CUDA-compatible GPU (recommended for local LLM inference)
+Install from the repository root. These are three separate Pythons. Do not combine them.
 
-### Installation
+| Environment | Python | Install | Used for |
+| --- | --- | --- | --- |
+| `.venv` | 3.9 | `pip install -r keo/sensemaking_QA/requirements.txt` | Paper evaluation, answer generation, homemade benchmarks |
+| `.venv-official` | 3.12 | `pip install -r keo/sensemaking_QA/requirements-official.txt` | Official LightRAG 1.5.8 and GraphRAG 3.3.0 |
+| `.venv-mlx` | 3.12 | already present | Local Phi-4 answer server |
 
-1. **Install dependencies:**
-   ```bash
-   pip install -e .
-   ```
+`pyproject.toml` is the older notebook package (Python 3.10). It is not the revision environment. Put `OPENAI_API_KEY` in a gitignored `.env` at the repo root. Do not commit it.
 
-2. **Set up OpenAI API key:**
-   ```bash
-   export OPENAI_API_KEY="your-openai-api-key-here"
-   ```
+Paper source is `papers/latex/acl_latex.tex`. The human site is below. Current task status is `todo.md`.
 
-3. **For knowledge graph generation (optional):**
-   ```bash
-   cd keo/kg
-   pip install -r requirements.txt
-   ```
+## Human annotation
 
-## 📁 Project Structure
+```bash
+cd keo/sensemaking_QA/human_validation/pref_site
+python3 serve.py
+```
+
+Open http://127.0.0.1:8765/. The sign-in page says what is still needed. Annotator 2 still has to label the 100 severity triples. Passwords are in that directory's README.
+
+## Repository map
 
 ```
 keo/

@@ -210,7 +210,7 @@
         });
       } else {
         el.mode.textContent =
-          "Risk / severity triples · lexicon prior hidden";
+          "Needed now · 100 triples · catastrophic, hazardous, major, minor, or none · no prior class is shown";
         queue = items.slice();
         // resume at first unrated
         const firstOpen = queue.findIndex(

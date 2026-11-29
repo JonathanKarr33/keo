@@ -1,0 +1,28 @@
+{
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_chunks": 1349,
+  "n_questions": 60,
+  "budget_chars": 1800,
+  "answer_model": "gpt-5.6-luna",
+  "style": "lightrag",
+  "note": "Specific chunks, the nearest theme, and both together, with the theme reassigned. Not the LightRAG codebase.",
+  "rouge_l": {
+    "low": {
+      "n": 60.0,
+      "rouge_l": 0.2586344423750018
+    },
+    "high": {
+      "n": 60.0,
+      "rouge_l": 0.24162829920318252
+    },
+    "hybrid": {
+      "n": 60.0,
+      "rouge_l": 0.2648610587090003
+    },
+    "hybrid_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.24562493140579664
+    }
+  }
+}

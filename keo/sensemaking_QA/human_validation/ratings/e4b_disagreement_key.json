@@ -1,0 +1,199 @@
+{
+  "batch_id": "e4b_disagreement_key",
+  "role": "scoring_key_not_for_annotators",
+  "generator": "gemma-4-e4b",
+  "rubric": "anchored holistic mean of five criteria",
+  "contrast": "keo versus chunk_tok",
+  "rule": "included when Haiku and Sonnet prefer opposite arms; ties excluded",
+  "note": "Do not show this file to annotators.",
+  "n": 17,
+  "items": [
+    {
+      "item_id": "root_cause_analysis_002",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.8,
+      "haiku_chunk_tok": 3.4,
+      "sonnet_keo": 3.0,
+      "sonnet_chunk_tok": 2.2,
+      "haiku_chunk_minus_keo": 0.6000000000000001,
+      "sonnet_chunk_minus_keo": -0.7999999999999998
+    },
+    {
+      "item_id": "comparative_analysis_005",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.2,
+      "haiku_chunk_tok": 3.2,
+      "sonnet_keo": 2.0,
+      "sonnet_chunk_tok": 1.6,
+      "haiku_chunk_minus_keo": 1.0,
+      "sonnet_chunk_minus_keo": -0.3999999999999999
+    },
+    {
+      "item_id": "comparative_analysis_007",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.4,
+      "haiku_chunk_tok": 2.8,
+      "sonnet_keo": 2.0,
+      "sonnet_chunk_tok": 1.6,
+      "haiku_chunk_minus_keo": 0.3999999999999999,
+      "sonnet_chunk_minus_keo": -0.3999999999999999
+    },
+    {
+      "item_id": "maintenance_narratives_010",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.6,
+      "haiku_chunk_tok": 3.2,
+      "sonnet_keo": 2.6,
+      "sonnet_chunk_tok": 2.2,
+      "haiku_chunk_minus_keo": 0.6000000000000001,
+      "sonnet_chunk_minus_keo": -0.3999999999999999
+    },
+    {
+      "item_id": "safety_recommendations_003",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 2.4,
+      "haiku_chunk_tok": 1.6,
+      "sonnet_keo": 2.0,
+      "sonnet_chunk_tok": 2.4,
+      "haiku_chunk_minus_keo": -0.7999999999999998,
+      "sonnet_chunk_minus_keo": 0.3999999999999999
+    },
+    {
+      "item_id": "aircraft_problems_actions_006",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.0,
+      "haiku_chunk_tok": 2.2,
+      "sonnet_keo": 2.2,
+      "sonnet_chunk_tok": 1.6,
+      "haiku_chunk_minus_keo": 0.20000000000000018,
+      "sonnet_chunk_minus_keo": -0.6000000000000001
+    },
+    {
+      "item_id": "global_008",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 2.0,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 1.6,
+      "sonnet_chunk_tok": 1.4,
+      "haiku_chunk_minus_keo": 0.3999999999999999,
+      "sonnet_chunk_minus_keo": -0.20000000000000018
+    },
+    {
+      "item_id": "maintenance_narratives_002",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 2.0,
+      "haiku_chunk_tok": 2.2,
+      "sonnet_keo": 1.8,
+      "sonnet_chunk_tok": 1.4,
+      "haiku_chunk_minus_keo": 0.20000000000000018,
+      "sonnet_chunk_minus_keo": -0.40000000000000013
+    },
+    {
+      "item_id": "safety_recommendations_007",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 2.0,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 2.2,
+      "sonnet_chunk_tok": 2.0,
+      "haiku_chunk_minus_keo": 0.3999999999999999,
+      "sonnet_chunk_minus_keo": -0.20000000000000018
+    },
+    {
+      "item_id": "predictive_maintenance_007",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 1.8,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 1.8,
+      "sonnet_chunk_tok": 1.6,
+      "haiku_chunk_minus_keo": 0.5999999999999999,
+      "sonnet_chunk_minus_keo": -0.19999999999999996
+    },
+    {
+      "item_id": "safety_recommendations_002",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 1.4,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 1.8,
+      "sonnet_chunk_tok": 1.6,
+      "haiku_chunk_minus_keo": 1.0,
+      "sonnet_chunk_minus_keo": -0.19999999999999996
+    },
+    {
+      "item_id": "trend_analysis_008",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.6,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 1.6,
+      "sonnet_chunk_tok": 1.8,
+      "haiku_chunk_minus_keo": -0.20000000000000018,
+      "sonnet_chunk_minus_keo": 0.19999999999999996
+    },
+    {
+      "item_id": "aircraft_problems_actions_010",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.2,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 2.0,
+      "sonnet_chunk_tok": 1.4,
+      "haiku_chunk_minus_keo": 0.19999999999999973,
+      "sonnet_chunk_minus_keo": -0.6000000000000001
+    },
+    {
+      "item_id": "global_004",
+      "left_system": "chunk_tok",
+      "right_system": "keo",
+      "haiku_keo": 2.2,
+      "haiku_chunk_tok": 2.4,
+      "sonnet_keo": 2.2,
+      "sonnet_chunk_tok": 2.0,
+      "haiku_chunk_minus_keo": 0.19999999999999973,
+      "sonnet_chunk_minus_keo": -0.20000000000000018
+    },
+    {
+      "item_id": "global_012",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 3.2,
+      "haiku_chunk_tok": 3.6,
+      "sonnet_keo": 2.4,
+      "sonnet_chunk_tok": 2.2,
+      "haiku_chunk_minus_keo": 0.3999999999999999,
+      "sonnet_chunk_minus_keo": -0.19999999999999973
+    },
+    {
+      "item_id": "global_014",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 3.2,
+      "haiku_chunk_tok": 3.4,
+      "sonnet_keo": 3.4,
+      "sonnet_chunk_tok": 2.2,
+      "haiku_chunk_minus_keo": 0.19999999999999973,
+      "sonnet_chunk_minus_keo": -1.1999999999999997
+    },
+    {
+      "item_id": "maintenance_narratives_001",
+      "left_system": "keo",
+      "right_system": "chunk_tok",
+      "haiku_keo": 2.4,
+      "haiku_chunk_tok": 2.2,
+      "sonnet_keo": 1.6,
+      "sonnet_chunk_tok": 2.0,
+      "haiku_chunk_minus_keo": -0.19999999999999973,
+      "sonnet_chunk_minus_keo": 0.3999999999999999
+    }
+  ]
+}

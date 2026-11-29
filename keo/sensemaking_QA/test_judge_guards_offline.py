@@ -28,6 +28,7 @@ from run_evaluation import (
     CHUNK_FAMILY,
     GRAPH_FAMILY,
     METHOD_FIELDS,
+    drop_identical_arms,
     load_method_answers,
 )
 
@@ -311,6 +312,33 @@ def test_partial_failure_reports_the_reduced_n():
     print(f"  1 of 2 scored, failed ids recorded: {result['failed_question_ids']}")
 
 
+def test_identical_keo_and_graphrag_are_one_arm():
+    """The ablation writer copies keo into graphrag_answer. That copy is not a second method."""
+    data = [{
+        "question_id": "global_001",
+        "keo_answer": good("global_001", "Same briefing."),
+        "graphrag_answer": good("global_001", "Same briefing."),
+        "chunk_tok_answer": good("global_001", "Different briefing."),
+    }]
+    answers, _failures = load_method_answers(data)
+    answers, aliases = drop_identical_arms(answers)
+    assert aliases == {"graphrag": "keo"}
+    assert answers["graphrag"] == []
+    assert len(answers["keo"]) == 1
+    assert len(answers["chunk_tok"]) == 1
+
+    partial = [{
+        "question_id": "q1",
+        "keo_answer": good("q1", "A"),
+        "graphrag_answer": good("q1", "B"),
+    }]
+    answers, _failures = load_method_answers(partial)
+    answers, aliases = drop_identical_arms(answers)
+    assert aliases == {}
+    assert len(answers["graphrag"]) == 1
+    print("  identical graphrag copy dropped; a different string is kept")
+
+
 def main():
     tests = [
         ("all failed → arm empty", test_all_failed_leaves_arm_empty),
@@ -327,6 +355,7 @@ def main():
         ("failed arm not scored 0", test_fully_failed_arm_does_not_score_zero),
         ("parse refusal aborts", test_parse_refusal_is_not_swallowed_per_item),
         ("partial failure reports n", test_partial_failure_reports_the_reduced_n),
+        ("identical arms judged once", test_identical_keo_and_graphrag_are_one_arm),
     ]
     run_suite("judge guard", tests)
 

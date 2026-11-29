@@ -17,7 +17,12 @@ def test_answer_sheet_is_blind_and_balanced():
     assert "keo_answer" not in blind["items"][0]
     left_keo = sum(1 for row in key["items"] if row["left_system"] == "keo")
     assert 10 < left_keo < 30
-    assert all(row["annotator_a"]["overall"] is None for row in blind["items"])
+    assert all(
+        row["annotator_a_overall_left"] is None
+        and row["annotator_a_overall_right"] is None
+        and row["annotator_a_preference"] is None
+        for row in blind["items"]
+    )
 
 
 def test_severity_sheet_hides_the_prior():

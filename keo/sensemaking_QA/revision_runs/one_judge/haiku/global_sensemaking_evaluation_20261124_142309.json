@@ -1,0 +1,249 @@
+{
+  "timestamp": "20261124_142309",
+  "by_method": {
+    "keo": {
+      "judge_style": "holistic",
+      "judge_style_names": [
+        "Holistic",
+        "Sensemaking"
+      ],
+      "global_questions_evaluated": 1,
+      "global_metrics": {
+        "global_perspective": 2.0,
+        "theme_identification": 3.0,
+        "synthesis_quality": 2.0,
+        "strategic_value": 3.0,
+        "pattern_recognition": 3.0,
+        "total_evaluated": 1
+      },
+      "individual_evaluations": [
+        {
+          "question_id": "global_001",
+          "global_metrics": {
+            "global_perspective": 2.0,
+            "theme_identification": 3.0,
+            "synthesis_quality": 2.0,
+            "strategic_value": 3.0,
+            "pattern_recognition": 3.0
+          },
+          "evaluation_text": "Global Perspective: 2 - The answer states patterns (operational stress, deferred maintenance, cascading failures) that claim dataset-wide scope, but provides no specific record counts, failure frequencies, or named exceptions. References to \"the provided context\" and \"the data points toward\" lack concrete evidence. The patterns appear theoretical rather than empirically grounded in this dataset's boundaries.\n\nTheme Identification: 3 - Three themes are named and listed (systemic vulnerabilities, deferred maintenance impact, interconnected failures), and they are distinguished from each other structurally. However, the support is abstract. No specific maintenance records are cited to anchor each theme, so it cannot verify these are the dominant themes in the dataset versus one analyst's conceptual framework.\n\nSynthesis Quality: 2 - The answer presents logical chains (fuel contamination \u2192 engine failure \u2192 secondary failures) but does not synthesize across actual sources. It references \"provided context\" and \"knowledge graph structure\" without citing specific records or cross-referencing distinct data sources. No conflicts between records are flagged or resolved, and the work of synthesis is not visible\u2014only its implied result.\n\nStrategic Value: 3 - Recommendations (predictive maintenance, enhanced RCA, prioritize system interfaces) are relevant to aviation maintenance but weakly anchored to the failures cited. The connection between \"leakage and engine issues\" and \"strengthen predictive protocols\" is implied but not explicitly traced. The answer does not prioritize which gaps would be unsafe to skip or rank actions by impact on the cited problems.\n\nPattern Recognition: 3 - One relationship is identified and supported: deferred maintenance \u2192 latent defects \u2192 escalation. Cascading failure modes are described. However, the dependencies are stated without linking evidence (e.g., no cross-referenced failure sequences from actual records). The answer does not distinguish between causal and associative links; all relationships are presented as direct chains. The claim of \"interconnectedness\" is asserted, not demonstrated.\n\nGlobal Sensemaking Assessment: This answer does not successfully demonstrate global sensemaking capability. While it adopts the language and structure of sophisticated analysis (knowledge graph synthesis, systemic pattern recognition, root cause framing), it lacks the empirical grounding required to prove dataset-wide understanding. It reads as a plausible framework applied to aviation maintenance rather than analysis of *this* dataset's specific patterns. True global sensemaking would require naming specific failure records, quantifying pattern prevalence, resolving conflicts between data sources, and distinguishing which insights are dataset-specific versus generic.",
+          "evaluator_model": "claude-haiku-4-5-20251001",
+          "evaluator_model_exact": "claude-haiku-4-5-20251001"
+        }
+      ],
+      "failed_question_ids": [],
+      "incomplete": false,
+      "expected_n": 1
+    },
+    "graphrag": {
+      "alias_of": "keo",
+      "note": "Same answer text as keo. The second judge call was discarded.",
+      "individual_evaluations": [
+        {
+          "question_id": "global_001",
+          "global_metrics": {
+            "global_perspective": 2.0,
+            "theme_identification": 3.0,
+            "synthesis_quality": 2.0,
+            "strategic_value": 3.0,
+            "pattern_recognition": 3.0
+          },
+          "evaluation_text": "Global Perspective: 2 - The answer states patterns (operational stress, deferred maintenance, cascading failures) that claim dataset-wide scope, but provides no specific record counts, failure frequencies, or named exceptions. References to \"the provided context\" and \"the data points toward\" lack concrete evidence. The patterns appear theoretical rather than empirically grounded in this dataset's boundaries.\n\nTheme Identification: 3 - Three themes are named and listed (systemic vulnerabilities, deferred maintenance impact, interconnected failures), and they are distinguished from each other structurally. However, the support is abstract. No specific maintenance records are cited to anchor each theme, so it cannot verify these are the dominant themes in the dataset versus one analyst's conceptual framework.\n\nSynthesis Quality: 2 - The answer presents logical chains (fuel contamination \u2192 engine failure \u2192 secondary failures) but does not synthesize across actual sources. It references \"provided context\" and \"knowledge graph structure\" without citing specific records or cross-referencing distinct data sources. No conflicts between records are flagged or resolved, and the work of synthesis is not visible\u2014only its implied result.\n\nStrategic Value: 3 - Recommendations (predictive maintenance, enhanced RCA, prioritize system interfaces) are relevant to aviation maintenance but weakly anchored to the failures cited. The connection between \"leakage and engine issues\" and \"strengthen predictive protocols\" is implied but not explicitly traced. The answer does not prioritize which gaps would be unsafe to skip or rank actions by impact on the cited problems.\n\nPattern Recognition: 3 - One relationship is identified and supported: deferred maintenance \u2192 latent defects \u2192 escalation. Cascading failure modes are described. However, the dependencies are stated without linking evidence (e.g., no cross-referenced failure sequences from actual records). The answer does not distinguish between causal and associative links; all relationships are presented as direct chains. The claim of \"interconnectedness\" is asserted, not demonstrated.\n\nGlobal Sensemaking Assessment: This answer does not successfully demonstrate global sensemaking capability. While it adopts the language and structure of sophisticated analysis (knowledge graph synthesis, systemic pattern recognition, root cause framing), it lacks the empirical grounding required to prove dataset-wide understanding. It reads as a plausible framework applied to aviation maintenance rather than analysis of *this* dataset's specific patterns. True global sensemaking would require naming specific failure records, quantifying pattern prevalence, resolving conflicts between data sources, and distinguishing which insights are dataset-specific versus generic.",
+          "evaluator_model": "claude-haiku-4-5-20251001",
+          "evaluator_model_exact": "claude-haiku-4-5-20251001"
+        }
+      ],
+      "global_metrics": {
+        "global_perspective": 2.0,
+        "theme_identification": 3.0,
+        "synthesis_quality": 2.0,
+        "strategic_value": 3.0,
+        "pattern_recognition": 3.0,
+        "total_evaluated": 1
+      }
+    }
+  },
+  "keo_global": {
+    "judge_style": "holistic",
+    "judge_style_names": [
+      "Holistic",
+      "Sensemaking"
+    ],
+    "global_questions_evaluated": 1,
+    "global_metrics": {
+      "global_perspective": 2.0,
+      "theme_identification": 3.0,
+      "synthesis_quality": 2.0,
+      "strategic_value": 3.0,
+      "pattern_recognition": 3.0,
+      "total_evaluated": 1
+    },
+    "individual_evaluations": [
+      {
+        "question_id": "global_001",
+        "global_metrics": {
+          "global_perspective": 2.0,
+          "theme_identification": 3.0,
+          "synthesis_quality": 2.0,
+          "strategic_value": 3.0,
+          "pattern_recognition": 3.0
+        },
+        "evaluation_text": "Global Perspective: 2 - The answer states patterns (operational stress, deferred maintenance, cascading failures) that claim dataset-wide scope, but provides no specific record counts, failure frequencies, or named exceptions. References to \"the provided context\" and \"the data points toward\" lack concrete evidence. The patterns appear theoretical rather than empirically grounded in this dataset's boundaries.\n\nTheme Identification: 3 - Three themes are named and listed (systemic vulnerabilities, deferred maintenance impact, interconnected failures), and they are distinguished from each other structurally. However, the support is abstract. No specific maintenance records are cited to anchor each theme, so it cannot verify these are the dominant themes in the dataset versus one analyst's conceptual framework.\n\nSynthesis Quality: 2 - The answer presents logical chains (fuel contamination \u2192 engine failure \u2192 secondary failures) but does not synthesize across actual sources. It references \"provided context\" and \"knowledge graph structure\" without citing specific records or cross-referencing distinct data sources. No conflicts between records are flagged or resolved, and the work of synthesis is not visible\u2014only its implied result.\n\nStrategic Value: 3 - Recommendations (predictive maintenance, enhanced RCA, prioritize system interfaces) are relevant to aviation maintenance but weakly anchored to the failures cited. The connection between \"leakage and engine issues\" and \"strengthen predictive protocols\" is implied but not explicitly traced. The answer does not prioritize which gaps would be unsafe to skip or rank actions by impact on the cited problems.\n\nPattern Recognition: 3 - One relationship is identified and supported: deferred maintenance \u2192 latent defects \u2192 escalation. Cascading failure modes are described. However, the dependencies are stated without linking evidence (e.g., no cross-referenced failure sequences from actual records). The answer does not distinguish between causal and associative links; all relationships are presented as direct chains. The claim of \"interconnectedness\" is asserted, not demonstrated.\n\nGlobal Sensemaking Assessment: This answer does not successfully demonstrate global sensemaking capability. While it adopts the language and structure of sophisticated analysis (knowledge graph synthesis, systemic pattern recognition, root cause framing), it lacks the empirical grounding required to prove dataset-wide understanding. It reads as a plausible framework applied to aviation maintenance rather than analysis of *this* dataset's specific patterns. True global sensemaking would require naming specific failure records, quantifying pattern prevalence, resolving conflicts between data sources, and distinguishing which insights are dataset-specific versus generic.",
+        "evaluator_model": "claude-haiku-4-5-20251001",
+        "evaluator_model_exact": "claude-haiku-4-5-20251001"
+      }
+    ],
+    "failed_question_ids": [],
+    "incomplete": false,
+    "expected_n": 1
+  },
+  "graphrag_global": {
+    "alias_of": "keo",
+    "note": "Same answer text as keo. The second judge call was discarded.",
+    "individual_evaluations": [
+      {
+        "question_id": "global_001",
+        "global_metrics": {
+          "global_perspective": 2.0,
+          "theme_identification": 3.0,
+          "synthesis_quality": 2.0,
+          "strategic_value": 3.0,
+          "pattern_recognition": 3.0
+        },
+        "evaluation_text": "Global Perspective: 2 - The answer states patterns (operational stress, deferred maintenance, cascading failures) that claim dataset-wide scope, but provides no specific record counts, failure frequencies, or named exceptions. References to \"the provided context\" and \"the data points toward\" lack concrete evidence. The patterns appear theoretical rather than empirically grounded in this dataset's boundaries.\n\nTheme Identification: 3 - Three themes are named and listed (systemic vulnerabilities, deferred maintenance impact, interconnected failures), and they are distinguished from each other structurally. However, the support is abstract. No specific maintenance records are cited to anchor each theme, so it cannot verify these are the dominant themes in the dataset versus one analyst's conceptual framework.\n\nSynthesis Quality: 2 - The answer presents logical chains (fuel contamination \u2192 engine failure \u2192 secondary failures) but does not synthesize across actual sources. It references \"provided context\" and \"knowledge graph structure\" without citing specific records or cross-referencing distinct data sources. No conflicts between records are flagged or resolved, and the work of synthesis is not visible\u2014only its implied result.\n\nStrategic Value: 3 - Recommendations (predictive maintenance, enhanced RCA, prioritize system interfaces) are relevant to aviation maintenance but weakly anchored to the failures cited. The connection between \"leakage and engine issues\" and \"strengthen predictive protocols\" is implied but not explicitly traced. The answer does not prioritize which gaps would be unsafe to skip or rank actions by impact on the cited problems.\n\nPattern Recognition: 3 - One relationship is identified and supported: deferred maintenance \u2192 latent defects \u2192 escalation. Cascading failure modes are described. However, the dependencies are stated without linking evidence (e.g., no cross-referenced failure sequences from actual records). The answer does not distinguish between causal and associative links; all relationships are presented as direct chains. The claim of \"interconnectedness\" is asserted, not demonstrated.\n\nGlobal Sensemaking Assessment: This answer does not successfully demonstrate global sensemaking capability. While it adopts the language and structure of sophisticated analysis (knowledge graph synthesis, systemic pattern recognition, root cause framing), it lacks the empirical grounding required to prove dataset-wide understanding. It reads as a plausible framework applied to aviation maintenance rather than analysis of *this* dataset's specific patterns. True global sensemaking would require naming specific failure records, quantifying pattern prevalence, resolving conflicts between data sources, and distinguishing which insights are dataset-specific versus generic.",
+        "evaluator_model": "claude-haiku-4-5-20251001",
+        "evaluator_model_exact": "claude-haiku-4-5-20251001"
+      }
+    ],
+    "global_metrics": {
+      "global_perspective": 2.0,
+      "theme_identification": 3.0,
+      "synthesis_quality": 2.0,
+      "strategic_value": 3.0,
+      "pattern_recognition": 3.0,
+      "total_evaluated": 1
+    }
+  },
+  "partial": false,
+  "complete": true,
+  "model_provenance": {
+    "role": "judge",
+    "timestamp_utc": "2026-11-24T19:23:58.828538+00:00",
+    "llm": {
+      "requested_id": "claude-haiku-4-5-20251001",
+      "resolved_id": "claude-haiku-4-5-20251001",
+      "exact_id": "claude-haiku-4-5-20251001",
+      "provider": "claude_cli",
+      "billing": "claude_pro_max_subscription",
+      "claude_code_version": "2.1.78 (Claude Code)",
+      "protocol": {
+        "tools": "",
+        "effort": "low",
+        "output_format": "json",
+        "permission_mode": "dontAsk",
+        "pinned_snapshot": true
+      },
+      "note": "Claude Code with pinned snapshot + JSON envelope \u2014 subscription billing; protocol aligned with Messages API judging",
+      "observed_ids": [
+        "claude-haiku-4-5-20251001"
+      ]
+    },
+    "packages": {
+      "python": "3.9.6",
+      "platform": "macOS-15.7.4-arm64-arm-64bit",
+      "openai": "2.48.0",
+      "anthropic": "0.125.0",
+      "huggingface_hub": "0.36.2",
+      "sentence_transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "torch": "2.8.0",
+      "networkx": "3.2.1"
+    },
+    "judge": {
+      "judge_grade": "paper",
+      "reportable_for_paper": true,
+      "provider": "claude_cli",
+      "requested_model": "claude-haiku-4-5-20251001",
+      "policy": "Claude Code + pinned snapshot + JSON envelope (Pro/Max) \u2014 paper-parity with Messages API protocol; subscription billing",
+      "parity": {
+        "pinned_model": true,
+        "tools_disabled": true,
+        "temperature_0": false,
+        "effort_low": true,
+        "json_envelope": true
+      }
+    },
+    "nlp_metrics": {
+      "available": true,
+      "missing": null,
+      "allow_missing_override": false
+    },
+    "judge_parse": {
+      "refuses_imputation": true,
+      "allow_imputation_override": false,
+      "comparison_rubrics": [
+        "action",
+        "answer",
+        "global"
+      ],
+      "alarm_threshold": 0.1,
+      "scale": [
+        1.0,
+        5.0
+      ],
+      "judge_workers": 6,
+      "by_rubric": {
+        "global": {
+          "responses": 2,
+          "criteria_expected": 10,
+          "criteria_parsed": 10,
+          "imputation_rate": 0.0,
+          "imputed_by_criterion": {},
+          "no_number_by_criterion": {},
+          "out_of_range": []
+        }
+      },
+      "imputation_rate": 0.0,
+      "exceeds_alarm": false
+    },
+    "last_call": {
+      "attempt": 0,
+      "requested_model": "claude-haiku-4-5-20251001",
+      "claude_code_version": "2.1.78 (Claude Code)",
+      "billing": "claude_pro_max_subscription",
+      "tools": "",
+      "effort": "low",
+      "permission_mode": "dontAsk",
+      "output_format": "json",
+      "session_id": "897cc5dd-0455-4f2b-ab99-7a4696af19ed",
+      "duration_ms": 22533,
+      "duration_api_ms": 22522,
+      "num_turns": 1,
+      "total_cost_usd": 0.014327300000000001,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 22423,
+        "output_tokens": 2415,
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "",
+        "iterations": [],
+        "speed": "standard"
+      },
+      "observed_model": "claude-haiku-4-5-20251001"
+    }
+  },
+  "evaluator_model": "claude-haiku-4-5-20251001",
+  "evaluator_model_exact": "claude-haiku-4-5-20251001",
+  "answer_aliases": {
+    "graphrag": "keo"
+  }
+}

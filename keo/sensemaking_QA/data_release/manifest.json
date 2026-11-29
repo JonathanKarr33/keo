@@ -1,0 +1,760 @@
+{
+  "files": [
+    {
+      "path": "questions/sensemaking_83.json",
+      "role": "83 sensemaking questions used for every anchored rescore",
+      "bytes": 29499,
+      "sha256": "09d85c293e4d2f4a61cd073913e1e6f065253b7739eae4f56e48687363cd9090"
+    },
+    {
+      "path": "graphs/control_labeled.gml",
+      "role": "100-record control graph with restored relation labels. 160 nodes, 128 edges.",
+      "bytes": 18154,
+      "sha256": "2b59f9845d2589185822bc7c0b830f32612ebbd7582d8a9077d7082c096bf7d9"
+    },
+    {
+      "path": "graphs/control_labels_removed.gml",
+      "role": "Same endpoints and weights, every relation replaced by related_to.",
+      "bytes": 18265,
+      "sha256": "3c8f6742077fce3158f7856c8c8a97feedad48ed313a37252faad34efda70417"
+    },
+    {
+      "path": "graphs/control_supported.gml",
+      "role": "37 edges whose endpoints both occur in the source record.",
+      "bytes": 4383,
+      "sha256": "7d999ac7ca035d600a2795896d71510436fa04fedaf12a10410953fb7f45a72d"
+    },
+    {
+      "path": "graphs/edge_support.json",
+      "role": "Per-edge support of the control graph against the source records.",
+      "bytes": 33152,
+      "sha256": "944e9b1a9302c766bcbe2fc54cd1386a0524db8e22995eca72285404730a49b1"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Anatomy_nodes.json",
+      "role": "GRBench healthcare graph, node type Anatomy_nodes (402 nodes).",
+      "bytes": 5707753,
+      "sha256": "74c4445206368ddd1cf7a01e64458023c1c005ceb9a31138fecf5ab0638f8886"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Biological_Process_nodes.json",
+      "role": "GRBench healthcare graph, node type Biological_Process_nodes (11381 nodes).",
+      "bytes": 6576566,
+      "sha256": "81f897d274dc42adf789f11b00101f8310fefe918eee2687d10af604a2fac7a9"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Cellular_Component_nodes.json",
+      "role": "GRBench healthcare graph, node type Cellular_Component_nodes (1391 nodes).",
+      "bytes": 830072,
+      "sha256": "cb8ce75e6f449354a94c371d2b15ce2af990a1880689bbb927863ac41210ffa2"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Compound_nodes.json",
+      "role": "GRBench healthcare graph, node type Compound_nodes (1552 nodes).",
+      "bytes": 2785540,
+      "sha256": "bd5e5bebc8652f3520f736dd7a915285594a67c0c29b31eb8a6e228451116f84"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Disease_nodes.json",
+      "role": "GRBench healthcare graph, node type Disease_nodes (137 nodes).",
+      "bytes": 367522,
+      "sha256": "da518dc4fde52eee153e8da57d08ffb9bc3ee94e48ab7821b53382160658d42e"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Gene_nodes.json",
+      "role": "GRBench healthcare graph, node type Gene_nodes (20945 nodes).",
+      "bytes": 37453112,
+      "sha256": "2f02ac42d6c155636dc6f2775ab17a49d5846b6d58df42cd51248ec1cb70e1bc"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Molecular_Function_nodes.json",
+      "role": "GRBench healthcare graph, node type Molecular_Function_nodes (2884 nodes).",
+      "bytes": 1344977,
+      "sha256": "0fe832d1b43fbcfd38665abceec0e1d28072d1c5a96c07934595a983e60486d6"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Pathway_nodes.json",
+      "role": "GRBench healthcare graph, node type Pathway_nodes (1822 nodes).",
+      "bytes": 878363,
+      "sha256": "720e74dd76aa3b05886afa9bdbdf9541a801033d19c820cc05d4983829153437"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Pharmacologic_Class_nodes.json",
+      "role": "GRBench healthcare graph, node type Pharmacologic_Class_nodes (345 nodes).",
+      "bytes": 97216,
+      "sha256": "d5a55e7116e684a6e0fcb56f878308ee13c023a4c43666c2910fa1072ef86b1e"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Side_Effect_nodes.json",
+      "role": "GRBench healthcare graph, node type Side_Effect_nodes (5734 nodes).",
+      "bytes": 2373812,
+      "sha256": "163a07ecf7ab872ac4d01b4751b3bb1ca1aecb2898a81e5096549aa50c0e1ec8"
+    },
+    {
+      "path": "graphs/grbench_healthcare/Symptom_nodes.json",
+      "role": "GRBench healthcare graph, node type Symptom_nodes (438 nodes).",
+      "bytes": 110661,
+      "sha256": "5e4a6c384938e8542bf13a631c534bb96ea4d1620a23bb3946f591af0122342d"
+    },
+    {
+      "path": "graphs/grbench_healthcare/index.json",
+      "role": "GRBench healthcare graph, 47,031 nodes, split by node type. The other nine GRBench graphs were not used.",
+      "bytes": 505,
+      "sha256": "ba242a3eff6d49b82625970cb68a08a5f05f10d1b5fdb8a47a4b275fec3e3648"
+    },
+    {
+      "path": "questions/grbench_healthcare.json",
+      "role": "60 GRBench healthcare questions. Gold answers are neighbor lists.",
+      "bytes": 44895,
+      "sha256": "919cd2b17a7eaee83874b7bf7bc211f083257af5e92d6ff5742ccfde8a9546f2"
+    },
+    {
+      "path": "benchmarks/medical_corpus.json",
+      "role": "GraphRAG-Bench medical document used by the homemade runs and the official programs.",
+      "bytes": 1055158,
+      "sha256": "12eff34c994dcf101f83968c832bce15dab3c19176da855706f8c9b5cc208758"
+    },
+    {
+      "path": "benchmarks/medical_questions.json",
+      "role": "GraphRAG-Bench medical questions. Official runs use the same 60 ids as the homemade low split.",
+      "bytes": 2210142,
+      "sha256": "9af76a619e24d84f5509ba10274fbba465e901140a34c4429821f68686f0277b"
+    },
+    {
+      "path": "judges/anchored/e4b_haiku.json",
+      "role": "Complete anchored judge file for e4b_haiku. Does not replace the pre-anchor tables.",
+      "bytes": 4160507,
+      "sha256": "c3a7e7593af65f3e891a8abf9cfecff73ea8e8e4c7a31d027c6a77d30fdb02e2"
+    },
+    {
+      "path": "answers/anchored/e4b.json",
+      "role": "Published answer file rescored for e4b.",
+      "bytes": 4466951,
+      "sha256": "eda8548e77458971e88e42290e183475475a4c754273cbd23bee98e455121e05"
+    },
+    {
+      "path": "judges/anchored/e4b_sonnet.json",
+      "role": "Complete anchored judge file for e4b_sonnet. Does not replace the pre-anchor tables.",
+      "bytes": 3978660,
+      "sha256": "712a71975563099b1fd335f4d1ebcb35d39aaeee79dbcce3d19d27c3056c014f"
+    },
+    {
+      "path": "judges/anchored/e4b_gpt.json",
+      "role": "Complete anchored judge file for e4b_gpt. Does not replace the pre-anchor tables.",
+      "bytes": 3662589,
+      "sha256": "547a74a0d6957ea6a5de5b6fa251e4e771d44afbc34158bd2e9b3e20395a882a"
+    },
+    {
+      "path": "judges/anchored/phi4_haiku.json",
+      "role": "Complete anchored judge file for phi4_haiku. Does not replace the pre-anchor tables.",
+      "bytes": 4311655,
+      "sha256": "daea3ceaf0d1118a92c35de5bbe92e8b9a86876a00488de9282b55cf1c19ba70"
+    },
+    {
+      "path": "answers/anchored/phi4.json",
+      "role": "Published answer file rescored for phi4.",
+      "bytes": 4709566,
+      "sha256": "367f7818234dfa179d3040c2f14c19a090818684ffdfe41096491c056f189490"
+    },
+    {
+      "path": "judges/anchored/phi4_sonnet.json",
+      "role": "Complete anchored judge file for phi4_sonnet. Does not replace the pre-anchor tables.",
+      "bytes": 4158563,
+      "sha256": "7c1cb68e09c6590e928c3d7663338ba2e9e79b430d0a36418e0fa40eb2621ec3"
+    },
+    {
+      "path": "judges/anchored/g31b_haiku.json",
+      "role": "Complete anchored judge file for g31b_haiku. Does not replace the pre-anchor tables.",
+      "bytes": 4420188,
+      "sha256": "40baf91423454ba7224fd87b24e830a0a0bbf6ea0fe973e5e5fe61e707c6c682"
+    },
+    {
+      "path": "answers/anchored/g31b.json",
+      "role": "Published answer file rescored for g31b.",
+      "bytes": 5088752,
+      "sha256": "063e796a7addedddb4d1bfaca7073f0cafeec30c17db9a10c9d5bd42e8f957ca"
+    },
+    {
+      "path": "judges/anchored/g31b_sonnet.json",
+      "role": "Complete anchored Gemma-4 31B Sonnet file. Does not replace the pre-anchor tables.",
+      "bytes": 4316638,
+      "sha256": "ad5be00ae186340d36c58a1170a2538b795f040760a80c7a93e3a744fcc3792a"
+    },
+    {
+      "path": "official/graphrag/summary.json",
+      "role": "GraphRAG 3.3.0. Its own retrieval, not the 1,800-character cap.",
+      "bytes": 689,
+      "sha256": "e7729b5be05c4437e54d1a55f6edc166b99256da56cff4c62c5f7eebbded3b99"
+    },
+    {
+      "path": "official/graphrag/answers/basic.json",
+      "role": "Official graphrag basic answers, 60 questions.",
+      "bytes": 77393,
+      "sha256": "091eca2f4759345ac2e5114ef46b4b3c3b7b80ba71a2c88c228603a3ec44af25"
+    },
+    {
+      "path": "official/graphrag/answers/local.json",
+      "role": "Official graphrag local answers, 60 questions.",
+      "bytes": 83027,
+      "sha256": "0454332253593f127fd5467065c06cd23d6d41c565109aa6e734b7f2ccb15f14"
+    },
+    {
+      "path": "official/graphrag/answers/global.json",
+      "role": "Official graphrag global answers, 60 questions.",
+      "bytes": 99505,
+      "sha256": "6c7cdd99d4e9db04ed18fc99ba3e5948510374be40243d7e2edf745017637eb6"
+    },
+    {
+      "path": "official/lightrag/summary.json",
+      "role": "LightRAG 1.5.8. Its own retrieval, not the 1,800-character cap. Not the homemade theme split.",
+      "bytes": 785,
+      "sha256": "8b49cce8e3f307a7d79f29315279d436fb21977c9299c63efb8fb2ddf3c02c31"
+    },
+    {
+      "path": "official/lightrag/answers/naive.json",
+      "role": "Official lightrag naive answers, 60 questions.",
+      "bytes": 89201,
+      "sha256": "40a62eb24764ca27036e3f6c5ba95fc9ba43776887fedd9dfa5ecb92c7783fa6"
+    },
+    {
+      "path": "official/lightrag/answers/local.json",
+      "role": "Official lightrag local answers, 60 questions.",
+      "bytes": 86029,
+      "sha256": "6ba5bb8ea8241d6a373ab3f75ea5c7c173462dc72e0919251f6f89216e12c568"
+    },
+    {
+      "path": "official/lightrag/answers/global.json",
+      "role": "Official lightrag global answers, 60 questions.",
+      "bytes": 80551,
+      "sha256": "631de8f6ee400fdfbe47537ca4b69ed642cb2f724fc6ffa7e11999267f77d1fa"
+    },
+    {
+      "path": "official/lightrag/answers/hybrid.json",
+      "role": "Official lightrag hybrid answers, 60 questions.",
+      "bytes": 89588,
+      "sha256": "ca27f2415e2b2af2b14ce04fff332d43eba871460780e8049c14e38e6bce1650"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gpt-5.6-luna/summary.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 590,
+      "sha256": "8632f6af2eab3c543aa757db88cd6135a8af488fd38232b4fdd91f430c3c0400"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gpt-5.6-luna/text.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 53966,
+      "sha256": "b32b2fd0c4f4a457666c1f72403b56e38c8bc2d806c5dbdcaf806a635d52cab4"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gpt-5.6-luna/graph.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 52334,
+      "sha256": "ac8b4f5b206b8f190f35a35b2c35bf122ee7575a5b191fb278b6a9605acf7048"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gpt-5.6-luna/graph_shuffled.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 51684,
+      "sha256": "49591f60e21d26d4a3b5b68e453d961e1d839a0f42acbec739adf09cd1c0415c"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/phi4/summary.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 604,
+      "sha256": "c995bfa6a7c69924c546eca2a85829376c5e7da132387e2f492354fc2052d9eb"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/phi4/text.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 68193,
+      "sha256": "eb0a7d5f9b36444c6312ddb8cc15826286155ef3c7f2b9e4423b53150b9981d7"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/phi4/graph.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 67712,
+      "sha256": "24a7dfd5223992529e137adf3eb6f3ecc86df6665be8a24915248a63c985d9c4"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/phi4/graph_shuffled.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 61752,
+      "sha256": "823f15e2db8b30aa915a512c409ce8b709b982470b8643759dad5973f1dadeed"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gemma4_31b/summary.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 602,
+      "sha256": "d0405160a2e3da70320c8ffc78919ea8216d35d726eec4377a5182770c5e5e13"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gemma4_31b/text.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 53487,
+      "sha256": "082d43350182c6f9db8008cc91be7fb212e5f0abd723ac66eae68544bf66136a"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gemma4_31b/graph.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 54166,
+      "sha256": "331c60c07fc43608635e422bca8551158296c692bf089d49f41bab8483e8a077"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_280/gemma4_31b/graph_shuffled.json",
+      "role": "This paper's retrieval, 280-character chunks, 1,800-character budget. A neighbor fits. Not the GraphRAG program.",
+      "bytes": 49974,
+      "sha256": "403290b934a8db1aafc2a33472d9048f10948fe49d648d47c16ce29338eb5416"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/summary.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 527,
+      "sha256": "a1c152266816d259b0e88aaf9e8e7b9669cef3b50ed0833c1e3c477c282aaaa8"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/text.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 53146,
+      "sha256": "7f824a5f447869f931c998c4a2b8521e57413e5535d9f7571205024489ed8b53"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/graph.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 54272,
+      "sha256": "2d9b13c93c8e1f6cda2fca2f91ca2fea37cfd20c1d33ea807c610be165e6856e"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/gpt-5.6-luna/graph_shuffled.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 52752,
+      "sha256": "5f364906f765ca505c46bbe8fc6d64ef10f2ba1338c3546db26eedecb65e6fc2"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/summary.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 561,
+      "sha256": "e5f4762313237673bdf9cb36aa448618f67c9bfa1c13dfddaabe37aac7a681a3"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/text.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 66339,
+      "sha256": "200030467a785e89df5176424961fe0991ab22f2b7510fe797d41db227db4077"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/graph.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 66339,
+      "sha256": "200030467a785e89df5176424961fe0991ab22f2b7510fe797d41db227db4077"
+    },
+    {
+      "path": "benchmarks/graphrag_bench_900_not_a_graph_test/phi4/graph_shuffled.json",
+      "role": "900-character chunks fill the 1,800-character budget before any neighbor is added. Not a graph test. Do not cite these as the graph comparison.",
+      "bytes": 66339,
+      "sha256": "200030467a785e89df5176424961fe0991ab22f2b7510fe797d41db227db4077"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gpt-5.6-luna/summary.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 631,
+      "sha256": "371e9b9770fe8991ab15e863dde188c06185ddb81523427a337167dabe4457eb"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gpt-5.6-luna/low.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 55100,
+      "sha256": "cdd3b6e6cb1c990d0d9faca16de200a6ed6bc091f039736110f5476e662e2afc"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gpt-5.6-luna/high.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 51966,
+      "sha256": "f8e68df11b8970f2281e658eb50aa627666d2ef411d27bb005ac5377f31e51cd"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gpt-5.6-luna/hybrid.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 54468,
+      "sha256": "eb38ab0fa4d160531ca4c65a1195c4464cac5c6838166694cc9ab3e0ce0cf66e"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gpt-5.6-luna/hybrid_shuffled.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 54015,
+      "sha256": "2451f687f9e7902b7322eef510447dda519a2e97bd2401d1b63be707e713daa3"
+    },
+    {
+      "path": "benchmarks/lightrag_style/phi4/summary.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 688,
+      "sha256": "ad6ba4a7f5960b8850543ec92dff9f423e8b5bd20616a62c4ed2cff9c3478823"
+    },
+    {
+      "path": "benchmarks/lightrag_style/phi4/low.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 66339,
+      "sha256": "200030467a785e89df5176424961fe0991ab22f2b7510fe797d41db227db4077"
+    },
+    {
+      "path": "benchmarks/lightrag_style/phi4/high.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 61799,
+      "sha256": "f95b2e77c05ba2ac36e1dd3ab88ac754ecbbfc7015bcde66d90fd39fd99940b0"
+    },
+    {
+      "path": "benchmarks/lightrag_style/phi4/hybrid.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 66402,
+      "sha256": "fa93ad67b94aa7324ee27d9addef6c29309a32905e5f1d6c7f33661453d8ba3d"
+    },
+    {
+      "path": "benchmarks/lightrag_style/phi4/hybrid_shuffled.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 65815,
+      "sha256": "892f1e0d9a5696f148722806f52313f922e26c974bcfbf0aaa773e9e213a4b80"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gemma4_31b/summary.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 686,
+      "sha256": "e6f57a70fc857a590916739dc086e6c8d76a02a21240219aefa056c4d4d0dfba"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gemma4_31b/low.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 56769,
+      "sha256": "e29b2ad9b5c795d4411cb7a0dc11d44a05133c6d0e6b43ba66ae1b14b521e9cc"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gemma4_31b/high.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 50553,
+      "sha256": "80d0324ed9aeb7cebccefcb83e137f2538d57de634c50d76a06076ba9246b60a"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gemma4_31b/hybrid.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 52398,
+      "sha256": "91830624b66958fcefe4f9efa32505508acc5e0ae53bef2dff0771e1b6ee4cd0"
+    },
+    {
+      "path": "benchmarks/lightrag_style/gemma4_31b/hybrid_shuffled.json",
+      "role": "Specific chunks, nearest theme, both, and the theme reassigned. Not the LightRAG program.",
+      "bytes": 53388,
+      "sha256": "58336fac20521dc5c9d7d3987b92f75462e88694ccd47365780003c69a0dd644"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gpt-5.6-luna/summary.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 608,
+      "sha256": "839582c55c4a0f0297da96e436240314d1ef7df4a3dace765313b68a6137e270"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gpt-5.6-luna/text.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 22069,
+      "sha256": "f2284f43242477adcf027ed7fc83082ab787f41d2d4d77dbf8e0298e98d5f398"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gpt-5.6-luna/graph.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 22305,
+      "sha256": "d3e96cfdb331b49e86ae2cfb36c96c39f72f07cd5ea72300c3458843a60feccc"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gpt-5.6-luna/graph_shuffled.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 23080,
+      "sha256": "72dcdba194f32ebf504cb91aa73960ce34233b579b020da2fe41858413feab85"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/phi4/summary.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 619,
+      "sha256": "4f1fe917b48d8510db9507771aaffe03605489eb463980989dc016d1ef3d942b"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/phi4/text.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 26830,
+      "sha256": "13240f51cbf142b3abe245d3e2ae245292b790dee12d25e560172a75d826eea3"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/phi4/graph.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 25996,
+      "sha256": "52cb3b013c74dbd7f19e2ed56d8ed53ac53f12c267a39cde7048dff0b9ffcb22"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/phi4/graph_shuffled.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 24908,
+      "sha256": "788b21bbab5d848aef4cbe62f387a6639e1c4afc47bb80491053523717a95c6a"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gemma4_31b/summary.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 617,
+      "sha256": "ccce410c1b88bb07ec31f493472a347ad0a1d5c0ce15e91a5389ffb7ca878dd6"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gemma4_31b/text.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 24373,
+      "sha256": "7da7887b8d924d2bbf67454ec1843e83e3251c08df41214b5cc2161afcf1f249"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gemma4_31b/graph.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 23061,
+      "sha256": "601e934aaa6075f5d74a932a198b55afe7f578058f29929f70e0360c0ff113b1"
+    },
+    {
+      "path": "benchmarks/grbench_healthcare/gemma4_31b/graph_shuffled.json",
+      "role": "Node names, real edges, rewired edges. Gold is the neighbor list. Not Graph-CoT.",
+      "bytes": 23603,
+      "sha256": "d37cb512a48f7e866f49ce7fa00ffa88917756e0f265eb60e12194768ac3cdf9"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_labeled.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 760814,
+      "sha256": "41a10c76e98606d09032efc97b099a301fb20f6455bad22f92f1b7eb5c919fcc"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_labeled__haiku.json",
+      "role": "Complete judge file for phi4_labeled under haiku.",
+      "bytes": 806087,
+      "sha256": "bd62aa6a8758a42e8b17fe93fee31d6e91f46d853a82a70f3abd993cc16ae802"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_labeled__sonnet.json",
+      "role": "Complete judge file for phi4_labeled under sonnet.",
+      "bytes": 762944,
+      "sha256": "6f5a48fbb5be859de7ae29bd31383b4ede4e2039c6b56ac3ae2f8767a1589dbb"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_labeled__gpt.json",
+      "role": "Complete judge file for phi4_labeled under gpt.",
+      "bytes": 699036,
+      "sha256": "4f8eb6506219b3284745440b2a51fe6e4c951eb631052d3b979d6a9fce6194cf"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_stripped.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 755740,
+      "sha256": "57cba0834521056392733d689f627d0d8a56954c6f92e616d72b1b10e124ea15"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_stripped__haiku.json",
+      "role": "Complete judge file for phi4_stripped under haiku.",
+      "bytes": 807248,
+      "sha256": "2abc244460d175b83f98deeb2950d7a7349916f17c960d7ddb53a19de0cefb7a"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_stripped__sonnet.json",
+      "role": "Complete judge file for phi4_stripped under sonnet.",
+      "bytes": 771958,
+      "sha256": "6156435b9878cdff843d391b2d6414f001b74494fd72b712195b9853aef46bf0"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_stripped__gpt.json",
+      "role": "Complete judge file for phi4_stripped under gpt.",
+      "bytes": 704478,
+      "sha256": "e8d86b2a56eeb118f44bcba24cd9e5c11399638c0c54c4b4b0a6a2b9cfcfa7a1"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_shuffled.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 1102968,
+      "sha256": "287cbdcec6110aa3e523bf509f421e2d98bcbe57b80be1ea2233542889d81a3d"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_shuffled__haiku.json",
+      "role": "Complete judge file for phi4_shuffled under haiku.",
+      "bytes": 807322,
+      "sha256": "27f751c1fa990531ec809a258ac0123b3835b19ba6acabd66bf60358b5f67064"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_shuffled__sonnet.json",
+      "role": "Complete judge file for phi4_shuffled under sonnet.",
+      "bytes": 761825,
+      "sha256": "0f4b3ecaa9bcff3e2f2f8723431c0ccd86086d9dec3e82f1dbd46446449e2e69"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_closed_book.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 321305,
+      "sha256": "fa3a49b8bd3214f000f3f1d5fe4c1572a7ee4157a59bf0a5219f9d6ca8fcbf20"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_closed_book__haiku.json",
+      "role": "Complete judge file for phi4_closed_book under haiku.",
+      "bytes": 506853,
+      "sha256": "01c9eb23f329cfbe2a5ea29f4e26643a2dece8fb0bbb39b9a464c459a8338980"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_closed_book__sonnet.json",
+      "role": "Complete judge file for phi4_closed_book under sonnet.",
+      "bytes": 472478,
+      "sha256": "2c71501caf4375534b145b826dbbdca077106884cacac157d29090db3438254a"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_supported.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 766224,
+      "sha256": "a57c1d4a26f6585572136a41a24697a1aff24aa6a079ff30de920e3fe4c17612"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_supported__haiku.json",
+      "role": "Complete judge file for phi4_supported under haiku.",
+      "bytes": 798455,
+      "sha256": "322cb5c4034bea99b631f764dd7015a5783a1727ebda10de25efd38d9e0f1242"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_supported__sonnet.json",
+      "role": "Complete judge file for phi4_supported under sonnet.",
+      "bytes": 773243,
+      "sha256": "900acbdf34c1a560eedf54408dcdf8e9df7a6cf6ebdfe5dd2855e1bce3f73aeb"
+    },
+    {
+      "path": "answers/phi4_followup/phi4_supported_shuffle.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 954180,
+      "sha256": "ff9986c848f27bcc37c58c854b8e9659dc22e2ace203ed2a2cbaef67d912cc93"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_supported_shuffle__haiku.json",
+      "role": "Complete judge file for phi4_supported_shuffle under haiku.",
+      "bytes": 798130,
+      "sha256": "dce1af1f0c24f964b8e5ffc9ebcca1bdce1b2f58744703f9d290b3cfd1fc6f61"
+    },
+    {
+      "path": "judges/phi4_followup/phi4_supported_shuffle__sonnet.json",
+      "role": "Complete judge file for phi4_supported_shuffle under sonnet.",
+      "bytes": 764141,
+      "sha256": "795ed94bcf9116fa7e6df8a8fb2e025481f898642da5577f2d6066c9df53f559"
+    },
+    {
+      "path": "answers/phi4_followup/main_graph__phi4_labeled.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 754552,
+      "sha256": "3973bd2003850f34474cbb6d3ea8b34917e852a9c0fab698f9197403f1945717"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled__haiku.json",
+      "role": "Complete judge file for main_graph/phi4_labeled under haiku.",
+      "bytes": 800029,
+      "sha256": "8fbef093dded274e44ac564d4f1725e75c4b294e9ee41f80aebb0b4aad925a8a"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled__sonnet.json",
+      "role": "Complete judge file for main_graph/phi4_labeled under sonnet.",
+      "bytes": 769435,
+      "sha256": "527b1bf8811fdfb4a71293d428c93f70ebb6470e4b521d7beb9ece7f68a88c56"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled__gpt.json",
+      "role": "Complete judge file for main_graph/phi4_labeled under gpt.",
+      "bytes": 701151,
+      "sha256": "cb119701b0cfa78654a954e2f4645f56df68f01c8421d9bac0f15a6742239751"
+    },
+    {
+      "path": "answers/phi4_followup/main_graph__phi4_stripped.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 757305,
+      "sha256": "2106097b70f53ebda9a54cae6597ca5e60afa23709f48c897fb863e6687f8141"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_stripped__haiku.json",
+      "role": "Complete judge file for main_graph/phi4_stripped under haiku.",
+      "bytes": 809761,
+      "sha256": "7f4ec420a3b250270dce8c17fb97a20c14a504028725ed06b9dfb1a58702b2b5"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_stripped__sonnet.json",
+      "role": "Complete judge file for main_graph/phi4_stripped under sonnet.",
+      "bytes": 763310,
+      "sha256": "9e8a1b19cabdc5d64b726540aad89addc068f7b8801e4787a15287d4ce3bbd90"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_stripped__gpt.json",
+      "role": "Complete judge file for main_graph/phi4_stripped under gpt.",
+      "bytes": 704799,
+      "sha256": "a4b3ea67422d7ee864d6e2407d430b16667314a7782d1eda487522f5a0a35d56"
+    },
+    {
+      "path": "answers/phi4_followup/main_graph__phi4_labeled_shuffle.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 1075735,
+      "sha256": "c1533b5df067ae9e54748bf7db29f7af3c8307dae760edc86ce4d268b3288e72"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle__haiku.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle under haiku.",
+      "bytes": 796061,
+      "sha256": "e3e9e4eeca2a38f006d2a44ffd0bba96d7c2ab27e631190bac27418c74502137"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle__sonnet.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle under sonnet.",
+      "bytes": 764429,
+      "sha256": "5cf11968123173eb910be53c27d62bf7ee91c508b40cf94847fd934fa5984926"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle__gpt.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle under gpt.",
+      "bytes": 688906,
+      "sha256": "36d8dc03b03e6f860a1601de02340d79ee96e5baa44de00a9fc409502c23386d"
+    },
+    {
+      "path": "answers/phi4_followup/main_graph__phi4_labeled_shuffle_s29.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 1065471,
+      "sha256": "bd1f4830082f1328fa27141e0ff5fcca12709b1e76db6c4d7b2c858750cbeb78"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s29__haiku.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s29 under haiku.",
+      "bytes": 796586,
+      "sha256": "c6958d8bd5361535e59893619a1a89114fa4fd297167ef28ac1480fcbc4ea3b8"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s29__sonnet.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s29 under sonnet.",
+      "bytes": 752530,
+      "sha256": "93da83e08701cec7ef45c72a5a085e35e9ab4972360ec7a871fc0cc6848b19b5"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s29__gpt.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s29 under gpt.",
+      "bytes": 690550,
+      "sha256": "24a58bd7f194b018120a182022de215992517fdb7dc381d56cf04343631b80f9"
+    },
+    {
+      "path": "answers/phi4_followup/main_graph__phi4_labeled_shuffle_s47.json",
+      "role": "Phi-4 answers for a follow-up graph condition.",
+      "bytes": 1086605,
+      "sha256": "d9532070e4ca6a6172caa1eb4afaffc5902bfd8868cf54b1be3472fb74c553d3"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s47__haiku.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s47 under haiku.",
+      "bytes": 792305,
+      "sha256": "0aa5acbc19ff12b70085540198f4ac940cc8688b1b4009838885a880dad407ec"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s47__sonnet.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s47 under sonnet.",
+      "bytes": 747668,
+      "sha256": "ef1437c07c70a0af034861f4d1ed9bcc94eb0aa039e1015c1bcfe0fe09245a21"
+    },
+    {
+      "path": "judges/phi4_followup/main_graph__phi4_labeled_shuffle_s47__gpt.json",
+      "role": "Complete judge file for main_graph/phi4_labeled_shuffle_s47 under gpt.",
+      "bytes": 691369,
+      "sha256": "67aba70fbc574b1b7aa93ebe3e983bc7433ebd25db63052901bcb25a90ad6bf2"
+    }
+  ]
+}

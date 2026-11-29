@@ -158,4 +158,4 @@ if __name__ == "__main__":
     test_entity_yield_is_the_retrieval_surplus()
     test_partial_spearman_removes_a_shared_confound()
     test_signflip_refuses_a_tiny_sample()
-    print("prior residual offline: 9 checks passed")
+    print("OK: 9 prior residual checks passed")

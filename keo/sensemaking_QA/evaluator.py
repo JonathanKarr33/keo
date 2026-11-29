@@ -33,6 +33,7 @@ from claude_cli import (
     claude_code_version_text,
     ensure_logged_in,
 )
+from revision_protocol import holistic_anchor_block
 from judge_policy import (
     GRADE_PAPER,
     PAPER_PROVIDER,
@@ -170,6 +171,22 @@ def _normalize_criterion_line(line: str) -> str:
     return line.translate(_MARKDOWN_NOISE).strip().lstrip("-•> ").strip()
 
 
+def _criterion_prefix_len(lowered_line: str, criterion: str) -> Optional[int]:
+    """Length of the criterion label that opens this line, if any.
+
+    Rubric keys use underscores (`human_enfranchisement`) while the prompt asks
+    the judge to write the words (`Human Enfranchisement`). Both are the same label.
+    """
+    prefixes = [criterion.lower()]
+    spaced = criterion.lower().replace("_", " ")
+    if spaced not in prefixes:
+        prefixes.append(spaced)
+    for prefix in prefixes:
+        if lowered_line.startswith(prefix):
+            return len(prefix)
+    return None
+
+
 def parse_criterion_scores(evaluation_text: str, criteria: List[str]) -> Tuple[Dict, Dict]:
     """
     Read one score per criterion out of free-form judge text.
@@ -190,9 +207,10 @@ def parse_criterion_scores(evaluation_text: str, criteria: List[str]) -> Tuple[D
         line = _normalize_criterion_line(raw_line)
         lowered = line.lower()
         for criterion in criteria:
-            if not lowered.startswith(criterion.lower()):
+            prefix_len = _criterion_prefix_len(lowered, criterion)
+            if prefix_len is None:
                 continue
-            remainder = line[len(criterion):]
+            remainder = line[prefix_len:]
             # Require a real delimiter. A bare space would let prose score itself —
             # "Strategic Value in 2 areas was weak" would read as a 2 — which the original
             # colon-based split could never do.
@@ -665,6 +683,10 @@ class SensemakingEvaluator:
             Comparative evaluation results
         """
         print(f"Comparing {method1_name} vs {method2_name} answers...")
+        wanted = {q.get("id", "") for q in questions}
+        method1_answers = [row for row in method1_answers if row.get("question_id") in wanted]
+        method2_answers = [row for row in method2_answers if row.get("question_id") in wanted]
+        print(f"  restricted to {len(method1_answers)} and {len(method2_answers)} answers for the requested questions")
         
         # Evaluate both sets of answers
         method1_evaluations = self.evaluate_answers(method1_answers, questions)
@@ -991,13 +1013,15 @@ Answer: {answer_data.get('answer', '')}
 
 Global sensemaking questions require synthesis across entire datasets to identify overarching themes and patterns.
 
-Rate this answer on these specialized criteria (1-5 scale):
+Rate this answer on these specialized criteria (1-5 scale). Use the anchors below. A fluent answer that does not meet an anchor does not get that score.
 
 1. GLOBAL PERSPECTIVE: Does the answer demonstrate understanding of dataset-wide patterns?
 2. THEME IDENTIFICATION: Are major themes and patterns clearly identified?
 3. SYNTHESIS QUALITY: How well does it synthesize information across multiple sources?
 4. STRATEGIC VALUE: Does it provide insights useful for high-level decision making?
 5. PATTERN RECOGNITION: Are complex relationships and dependencies identified?
+
+{holistic_anchor_block()}
 
 For each criterion, provide score and explanation.
 

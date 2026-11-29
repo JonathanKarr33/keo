@@ -1,8 +1,13 @@
-# KEO sensemaking QA — pipeline dependencies
-# Lower bounds are the versions the revision runs were verified against
-# (Python 3.9; pyproject targets 3.10, either works for this directory).
+# KEO sensemaking QA — the paper-evaluation environment.
+# Python 3.9. Install from the repo root:
 #
-#   python -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+#   python3.9 -m venv .venv
+#   .venv/bin/python -m pip install -r keo/sensemaking_QA/requirements.txt
+#
+# Lower bounds are the versions the revision runs were verified against.
+# Do not install requirements-official.txt into this environment: current
+# GraphRAG needs Python 3.12. The root pyproject.toml is the older notebook
+# package and is not this environment.
 
 # --- core: graph, data, plotting, stats ---
 pandas>=2.2.2
@@ -32,5 +37,5 @@ rouge-score>=0.1.2
 # transformers>=4.57.6
 # accelerate
 
-# Note: paper-grade judging needs no Python client — it shells out to the
-# Claude Code CLI (`claude auth login`). See papers/COST_SHEET.md.
+# Paper-grade judging needs no Python client. It shells out to the Claude
+# Code CLI (`claude auth login`).

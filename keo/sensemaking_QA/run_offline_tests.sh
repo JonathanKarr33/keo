@@ -47,6 +47,16 @@ ALL_SUITES=(
   test_dispersion_offline.py
   test_pick_kg_annotation.py
   test_annotator_sheets_offline.py
+  test_external_bench_offline.py
+  test_graphrag_bench_protocol_offline.py
+  test_grbench_protocol_offline.py
+  test_grounded_judge_offline.py
+  test_jev_judge_offline.py
+  test_official_baselines_offline.py
+  test_prepare_revision_runs_offline.py
+  test_prior_residual_offline.py
+  test_revision_protocol_offline.py
+  test_score_revision_judges_offline.py
 )
 
 # Named suites run just those (handy while iterating); no arguments runs everything.

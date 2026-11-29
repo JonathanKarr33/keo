@@ -1,0 +1,25 @@
+{
+  "benchmark": "GRBench",
+  "domain": "healthcare",
+  "n_nodes": 47031,
+  "dangling_edges": 0,
+  "n_questions": 60,
+  "per_level": 30,
+  "budget_chars": 1800,
+  "answer_model": "google/gemma-4-31b-it",
+  "note": "Node names versus the real healthcare edges versus those edges rewired. Not the Graph-CoT agent. The other GRBench graphs were not downloaded.",
+  "rouge_l": {
+    "text": {
+      "n": 60.0,
+      "rouge_l": 0.007824675324675325
+    },
+    "graph": {
+      "n": 60.0,
+      "rouge_l": 0.1281831267619019
+    },
+    "graph_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.0074611135990446335
+    }
+  }
+}

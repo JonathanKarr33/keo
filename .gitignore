@@ -173,11 +173,15 @@ cython_debug/
 nbs/.last_checked
 nbs_prev/
 
-# # Ignore text chunk cache
-# text_chunk_cache/
+# Local lookup caches. Already-tracked copies stay in history; new files are not added.
+**/kg_cache/
+**/text_chunk_cache/
 
-# # Ignore graph_cache directory
-# kg_cache/
+# Official LightRAG / GraphRAG rebuild artifacts. Answers and summaries stay.
+keo/sensemaking_QA/revision_runs/official/**/cache/
+keo/sensemaking_QA/revision_runs/official/**/lancedb/
+keo/sensemaking_QA/revision_runs/official/**/kv_store_llm_response_cache.json
+keo/sensemaking_QA/revision_runs/official/**/vdb_*.json
 
 # LLM completion disk cache (cost saver for re-runs)
 **/completion_cache/

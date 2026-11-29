@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import os
 import sys
+import threading
 
 import networkx as nx
 
@@ -58,6 +59,7 @@ def make_generator(selector="risk", **kwargs) -> SensemakingAnswerGenerator:
     gen.embedder = EmbeddingBackend(backend="hash")
     gen.embedding_client = gen.embedder
     gen._risk_selection_stats = []
+    gen._tls = threading.local()
     gen._last_evidence = {}
     gen.knowledge_graph = kwargs.get("knowledge_graph")
     gen.graph_retriever = kwargs.get("graph_retriever")

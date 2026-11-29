@@ -14,9 +14,10 @@
     <a class="brand" href="index.html">KEO</a>
     <nav>
       <a href="index.html">Sign in</a>
-      <a href="rate.html">Prefs</a>
+      <a href="rate.html">Pairs</a>
+      <a href="e4b.html">E4B</a>
       <a href="severity.html">Severity</a>
-      <a href="adjudicate.html">Adjudicate</a>
+      <a href="adjudicate.html">Conflicts</a>
       <a href="status.html" aria-current="page">Status</a>
     </nav>
     <div class="header-right">
@@ -27,12 +28,30 @@
   <main class="status-main">
     <p class="eyebrow">Live from disk</p>
     <h1>Annotation status</h1>
-    <p class="lede">Progress for answer preferences and severity / risk triples.</p>
+    <p class="lede">Three packs, each with Annotator 1, Annotator 2, and the adjudicator. Pairs are the finished 40. E4B is the 17 disagreements. Severity is the 100 triples.</p>
     <h2 class="status-h2">Answer preferences</h2>
     <div id="summary" class="status-cards"></div>
     <div id="agree" class="agree-box" hidden></div>
     <div class="table-wrap">
       <table id="labels-table">
+        <thead>
+          <tr>
+            <th>Ann.</th>
+            <th>#</th>
+            <th>Item</th>
+            <th>A/B</th>
+            <th>System</th>
+            <th>When</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h2 class="status-h2">E4B disagreements</h2>
+    <div id="e4b-summary" class="status-cards"></div>
+    <div id="e4b-agree" class="agree-box" hidden></div>
+    <div class="table-wrap">
+      <table id="e4b-table">
         <thead>
           <tr>
             <th>Ann.</th>

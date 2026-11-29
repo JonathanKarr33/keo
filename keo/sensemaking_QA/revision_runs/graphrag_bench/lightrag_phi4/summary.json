@@ -1,0 +1,30 @@
+{
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_chunks": 1349,
+  "chunk_size": 900,
+  "chunk_overlap": 120,
+  "n_questions": 60,
+  "budget_chars": 1800,
+  "answer_model": "mlx-community/phi-4-4bit",
+  "style": "lightrag",
+  "note": "Specific chunks, the nearest theme, and both together, with the theme reassigned. Not the LightRAG codebase.",
+  "rouge_l": {
+    "low": {
+      "n": 60.0,
+      "rouge_l": 0.25691246609429236
+    },
+    "high": {
+      "n": 60.0,
+      "rouge_l": 0.23253930664422598
+    },
+    "hybrid": {
+      "n": 60.0,
+      "rouge_l": 0.2527075643183538
+    },
+    "hybrid_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.2509974957570869
+    }
+  }
+}

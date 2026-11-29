@@ -1,33 +1,6 @@
-# KEO - Knowledge Extraction for Operations
+# KEO inside `keo/`
 
-**KEO** (Knowledge Extraction for Operations) is a comprehensive framework for extracting, processing, and analyzing knowledge from operations and maintenance data, particularly focused on aviation maintenance incidents. This project provides tools for Named Entity Recognition (NER), Coreference Resolution (CR), Named Entity Linking (NEL), Relation Extraction (RE), and advanced knowledge graph construction using Large Language Models (LLMs).
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Python 3.10+
-- OpenAI API Key (for LLM-based components)
-- CUDA-compatible GPU (recommended for local LLM inference)
-
-### Installation
-
-1. **Install dependencies:**
-   ```bash
-   pip install -e .
-   ```
-
-2. **Set up OpenAI API key:**
-   ```bash
-   export OPENAI_API_KEY="your-openai-api-key-here"
-   ```
-
-3. **For knowledge graph generation (optional):**
-   ```bash
-   cd keo/kg
-   pip install -r requirements.txt
-   ```
-
-## 📁 Project Structure
+The revision environments, the paper path, and the human site are in the repository README at the parent directory. This file is the component map for the package.
 
 ```
 keo/

@@ -1,0 +1,66 @@
+{
+  "$meta/storage_identity": {
+    "schema_version": 1,
+    "updated_at": "2026-11-27T22:50:13.551189+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "uuid": "d1ae1b2f-2b82-4750-bbde-e25d54913758"
+    },
+    "create_time": 1795819813,
+    "update_time": 1795819813,
+    "_id": "$meta/storage_identity"
+  },
+  "$meta/json_shard": {
+    "schema_version": 1,
+    "updated_at": "2026-11-27T22:50:13.551229+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "workspace": ""
+    },
+    "create_time": 1795819813,
+    "update_time": 1795819813,
+    "_id": "$meta/json_shard"
+  },
+  "$default/embedding/entities": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-11-27T22:50:13.560305+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-3-small",
+      "dim": 1536,
+      "origin": "empty"
+    },
+    "create_time": 1795819813,
+    "update_time": 1795819813,
+    "_id": "$default/embedding/entities"
+  },
+  "$default/embedding/relationships": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-11-27T22:50:13.561801+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-3-small",
+      "dim": 1536,
+      "origin": "empty"
+    },
+    "create_time": 1795819813,
+    "update_time": 1795819813,
+    "_id": "$default/embedding/relationships"
+  },
+  "$default/embedding/chunks": {
+    "schema_version": 1,
+    "workspace": "",
+    "updated_at": "2026-11-27T22:50:13.562669+00:00",
+    "updated_by": "lightrag.initialize_storages",
+    "value": {
+      "model": "text-embedding-3-small",
+      "dim": 1536,
+      "origin": "empty"
+    },
+    "create_time": 1795819813,
+    "update_time": 1795819813,
+    "_id": "$default/embedding/chunks"
+  }
+}

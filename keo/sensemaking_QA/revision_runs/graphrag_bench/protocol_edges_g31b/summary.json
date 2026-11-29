@@ -1,0 +1,26 @@
+{
+  "benchmark": "GraphRAG-Bench",
+  "corpus": "medical",
+  "n_chunks": 4384,
+  "chunk_size": 280,
+  "chunk_overlap": 40,
+  "n_questions": 60,
+  "budget_chars": 1800,
+  "answer_model": "google/gemma-4-31b-it",
+  "style": "graph",
+  "note": "Text chunks versus a kNN chunk graph versus that graph rewired. Not the GraphRAG or LightRAG codebases.",
+  "rouge_l": {
+    "text": {
+      "n": 60.0,
+      "rouge_l": 0.29894294375318503
+    },
+    "graph": {
+      "n": 60.0,
+      "rouge_l": 0.29052977165753757
+    },
+    "graph_shuffled": {
+      "n": 60.0,
+      "rouge_l": 0.28934862476072803
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Official LightRAG and GraphRAG. Python 3.12, separate from .venv.
+# Install from the repo root:
+#
+#   python3.12 -m venv .venv-official
+#   .venv-official/bin/pip install -r keo/sensemaking_QA/requirements-official.txt
+#
+#   .venv-official/bin/python keo/sensemaking_QA/run_official_baselines.py
+#
+# Direct dependencies only, pinned to the versions that indexed the medical
+# corpus. Pip installs their own dependencies from those releases.
+
+lightrag-hku==1.5.8
+graphrag==3.3.0

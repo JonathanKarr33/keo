@@ -202,6 +202,21 @@ def test_control_arms_are_judgeable():
     print(f"  {len(CONTROL_METHODS)} control arms registered for judging: {sorted(CONTROL_METHODS)}")
 
 
+def test_uniform_weights_prefer_the_seed_component():
+    """Weight-1 hubs must not crowd out the query seed when the graph is disconnected."""
+    g = nx.Graph()
+    g.add_edge("AIRCRAFT", "DESCENT", weight=1.0)
+    g.add_edge("AIRCRAFT", "PARKING", weight=1.0)
+    g.add_edge("BAD OIL LEAK", "FUEL CONTAMINATION", weight=1.0)
+    gen = make_generator()
+    mst = gen._find_maximum_spanning_tree(g, {"BAD OIL LEAK": 0.4, "FUEL CONTAMINATION": 0.3})
+    nodes = set(mst.nodes())
+    assert "BAD OIL LEAK" in nodes and "AIRCRAFT" not in nodes, nodes
+    narrative = gen._generate_narrative_from_mst(mst, mst, {"BAD OIL LEAK": 0.4})
+    assert narrative.lower().startswith("bad oil leak"), narrative
+    print(f"  seed component kept; narrative starts: {narrative[:48]}")
+
+
 def main():
     run_suite("mechanism control", [
         ("edge permutation (keo_shuf)", test_edge_permutation),
@@ -212,6 +227,7 @@ def main():
         ("control provenance", test_control_config_provenance),
         ("controls are judgeable", test_control_arms_are_judgeable),
         ("real KG permutation", test_real_kg_permutation),
+        ("seed tie-break", test_uniform_weights_prefer_the_seed_component),
     ])
 
 
