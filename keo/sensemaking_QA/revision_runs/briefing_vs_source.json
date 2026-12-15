@@ -1,0 +1,69 @@
+{
+  "support_source": "haiku_full_prompt",
+  "counts": {
+    "haiku_path": {
+      "graph_claims_per_answer": 6.25,
+      "chunk_claims_per_answer": 4.84,
+      "graph_supported_per_answer": 0.63,
+      "chunk_supported_per_answer": 1.84,
+      "graph_unsupported_per_answer": 5.63,
+      "chunk_unsupported_per_answer": 3,
+      "unsupported_graph_minus_chunk": {
+        "diff": 2.627,
+        "ci95": [
+          2.181,
+          3.072
+        ],
+        "n_questions": 83
+      },
+      "supported_graph_minus_chunk": {
+        "diff": -1.217,
+        "ci95": [
+          -1.675,
+          -0.771
+        ],
+        "n_questions": 83
+      }
+    },
+    "haiku_full_prompt": {
+      "graph_claims_per_answer": 5.98,
+      "chunk_claims_per_answer": 4.84,
+      "graph_supported_per_answer": 1.11,
+      "chunk_supported_per_answer": 1.84,
+      "graph_unsupported_per_answer": 4.87,
+      "chunk_unsupported_per_answer": 3,
+      "unsupported_graph_minus_chunk": {
+        "diff": 1.867,
+        "ci95": [
+          1.482,
+          2.253
+        ],
+        "n_questions": 83
+      },
+      "supported_graph_minus_chunk": {
+        "diff": -0.735,
+        "ci95": [
+          -1.12,
+          -0.361
+        ],
+        "n_questions": 83
+      }
+    }
+  },
+  "briefing_vs_source": {
+    "haiku": {
+      "n": 81,
+      "spearman": 0.232,
+      "same_sign_share": 0.75,
+      "briefing_prefers_graph": 18,
+      "source_prefers_graph": 9
+    },
+    "sonnet": {
+      "n": 81,
+      "spearman": 0.283,
+      "same_sign_share": 0.674,
+      "briefing_prefers_graph": 29,
+      "source_prefers_graph": 9
+    }
+  }
+}

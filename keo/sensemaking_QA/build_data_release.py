@@ -12,7 +12,11 @@ from __future__ import annotations
 import hashlib
 import json
 import shutil
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from paired_stats import compact_vs_reference, compare_all, load_arms
 
 ROOT = Path(__file__).resolve().parent
 RUNS = ROOT / "revision_runs"
@@ -218,6 +222,32 @@ def require_close(got: float, expected: float, label: str) -> None:
         raise SystemExit(f"{label}: file mean {got:.6f} does not round to the reported {expected:.3f}")
 
 
+def paired_vs_keo(path: Path) -> dict:
+    """Bootstrap interval and Holm test of every other arm against KEO.
+
+    The family is the six non-KEO arms in that judge file. Seed 1234 matches
+    the appendix table in the manuscript.
+    """
+    arms, _sources = load_arms([], [str(path)])
+    if "keo" not in arms:
+        raise SystemExit(f"{path} has no keo arm")
+    results = compare_all(
+        arms,
+        reference="keo",
+        metrics=("overall",),
+        n_boot=10_000,
+        n_perm=10_000,
+        seed=1234,
+    )
+    summary = compact_vs_reference(results, seed=1234)
+    if summary["n"] != 83 or summary["family_size"] != 6:
+        raise SystemExit(
+            f"{path}: expected 83 questions and a family of 6, "
+            f"got n={summary['n']} family={summary['family_size']}"
+        )
+    return summary
+
+
 def add_grbench_healthcare(manifest: list) -> None:
     """Copy the node-type files. The combined graph is over GitHub's 100 MB limit."""
     src_dir = RUNS / "grbench/healthcare_graph"
@@ -306,6 +336,7 @@ def main() -> None:
             "source": dest,
             "means": {arm: round(row["holistic_mean"], 3) for arm, row in means.items()},
             "means_full": {arm: row["holistic_mean"] for arm, row in means.items()},
+            "paired_vs_keo": paired_vs_keo(src),
         }
 
     sonnet_src = latest_complete(RUNS / "anchored_rejudge/g31b/sonnet")
@@ -319,6 +350,7 @@ def main() -> None:
             "source": dest,
             "means": {arm: round(row["holistic_mean"], 3) for arm, row in means.items()},
             "means_full": {arm: row["holistic_mean"] for arm, row in means.items()},
+            "paired_vs_keo": paired_vs_keo(sonnet_src),
         }
         scores["anchored_rescore"]["g31b_sonnet"] = {
             "reportable": True,
@@ -487,6 +519,7 @@ def main() -> None:
         "note": "This snapshot includes the finished Gemma-4 31B Sonnet rescore. The builder replaces this directory. Do not hand-edit scores.json.",
     }
     write_anchored_csv(OUT / "anchored_means.csv", scores)
+    write_anchored_paired_csv(OUT / "anchored_paired.csv", scores)
     write_json(OUT / "scores.json", scores)
     write_json(OUT / "manifest.json", {"files": manifest})
     (OUT / "README.md").write_text(readme(scores))
@@ -506,6 +539,20 @@ def write_anchored_csv(path: Path, scores: dict) -> None:
     lines = ["run," + ",".join(arms)]
     for key, run in scores["anchored_rescore"]["runs"].items():
         lines.append(key + "," + ",".join(f"{run['means'][arm]:.3f}" for arm in arms))
+    path.write_text("\n".join(lines) + "\n")
+
+
+def write_anchored_paired_csv(path: Path, scores: dict) -> None:
+    """One row per arm other than KEO. Delta is that arm minus KEO."""
+    lines = ["run,arm,mean,delta,ci_lo,ci_hi,p,p_holm,detected"]
+    for key, run in scores["anchored_rescore"]["runs"].items():
+        paired = run.get("paired_vs_keo") or {}
+        for arm, row in paired.get("arms", {}).items():
+            lo, hi = row["ci95"]
+            lines.append(
+                f"{key},{arm},{row['mean']:.3f},{row['delta']:+.3f},"
+                f"{lo:+.3f},{hi:+.3f},{row['p']:.4f},{row['p_holm']:.4f},{str(row['detected']).lower()}"
+            )
     path.write_text("\n".join(lines) + "\n")
 
 
@@ -593,7 +640,7 @@ A row in `scores.json` is reportable only when `reportable` is true. A benchmark
 - `benchmarks/graphrag_bench_900_not_a_graph_test/` used 900-character chunks. Two chunks fill the 1,800-character budget before any neighbor is added. It is kept so the failed pass is visible. It is not the graph result.
 - {sonnet_line}
 
-The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below.
+The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The only detected length-matched gap in the finished files is E4B under Haiku.
 
 ## Anchored rescore
 

@@ -1,0 +1,42 @@
+{
+  "stack": "e4b",
+  "unsupported_from": "qwen_qwen4-max",
+  "threshold": 0.5,
+  "n_closed_book_answers": 83,
+  "arms": {
+    "graph": {
+      "n_unsupported_claims": 834,
+      "in_own_closed_book": 0.385,
+      "in_other_question_closed_book": 0.161,
+      "own_minus_other": {
+        "diff": 0.224,
+        "ci95": [
+          0.173,
+          0.274
+        ],
+        "n_questions": 83
+      }
+    },
+    "chunks": {
+      "n_unsupported_claims": 389,
+      "in_own_closed_book": 0.491,
+      "in_other_question_closed_book": 0.188,
+      "own_minus_other": {
+        "diff": 0.303,
+        "ci95": [
+          0.231,
+          0.376
+        ],
+        "n_questions": 83
+      }
+    }
+  },
+  "graph_minus_chunks_in_own_closed_book": {
+    "diff": -0.106,
+    "ci95": [
+      -0.167,
+      -0.047
+    ],
+    "n_questions": 83
+  }
+}

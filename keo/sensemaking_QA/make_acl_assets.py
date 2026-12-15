@@ -212,7 +212,7 @@ def main() -> None:
     ax.set_yticks(y)
     ax.set_yticklabels([r["label"] for r in rows], fontsize=9)
     ax.set_xlabel(
-        r"Paired $\Delta$: chunk_tok $-$ KEO  (positive = chunks higher)", fontsize=9
+        "Paired difference: length-matched chunks minus KEO (positive = chunks higher)", fontsize=8
     )
     ax.set_title("Length-matched graph vs chunks across stacks", fontsize=11, pad=8)
     ax.set_xlim(-0.45, 0.45)
@@ -249,13 +249,13 @@ def main() -> None:
         flips = [dim_report[key]["chunk_tok_delta_by_dim"][k]["flips"] for k in CR]
         cols = ["#9b2226" if f else "#4a4e69" for f in flips]
         ax.barh(labs[::-1], vals[::-1], color=cols[::-1])
-        ax.set_xlabel("median |Haiku−Sonnet|")
+        ax.set_xlabel("median absolute difference, Haiku minus Sonnet")
         ax.set_title(title)
         ax.set_xlim(0, 0.8)
         ax.axvline(0.2, color="#aaa", ls=":", lw=1)
     axes[0].set_ylabel("rubric dimension")
     fig.suptitle(
-        "Where judges diverge (red = chunk_tok Δ sign flips on that dim)",
+        "Where judges diverge (red = the chunk minus graph sign flips on that dimension)",
         fontsize=10,
         y=1.02,
     )

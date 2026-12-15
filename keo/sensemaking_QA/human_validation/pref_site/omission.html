@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>KEO · Omissions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="page-severity page-omit">
+  <header class="site-header dark">
+    <a class="brand" href="home.html">KEO</a>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="index.html">Sign in</a>
+      <a href="sourcecheck.html">Claims</a>
+      <a href="omission.html" aria-current="page">Omissions</a>
+      <a href="rate.html">Pairs</a>
+      <a href="e4b.html">E4B</a>
+      <a href="severity.html">Severity</a>
+      <a href="adjudicate.html">Conflicts</a>
+      <a href="status.html">Status</a>
+    </nav>
+    <div class="header-right">
+      <span id="who-label" class="pill"></span>
+      <span id="progress-label" class="progress-text">0 / 20</span>
+      <span id="save-flash" class="flash" hidden></span>
+      <button type="button" id="btn-logout" class="ghost">Log out</button>
+    </div>
+  </header>
+  <div class="progress"><span id="progress-bar"></span></div>
+  <div id="dots" class="dots" aria-label="Progress by question"></div>
+  <main class="severity-main omit-main">
+    <div class="nav-row">
+      <button type="button" id="btn-prev" class="navbtn">← Prev</button>
+      <div class="jump-wrap">
+        <span id="item-meta" class="item-meta">Question —</span>
+        <span id="item-status" class="status-inline">unrated</span>
+      </div>
+      <button type="button" id="btn-next" class="navbtn">Next unfinished →</button>
+    </div>
+    <p class="eyebrow" id="mode-label">Does each answer say the line?</p>
+    <h1>Question <span id="item-num">—</span></h1>
+    <p id="question" class="lede"></p>
+    <details class="sev-defs">
+      <summary>How to mark a line</summary>
+      <ul>
+        <li><strong>Says this</strong> — the answer includes this line, in these words or in words a reader would take as the same event.</li>
+        <li><strong>Not in this answer</strong> — the answer does not say it. What you know about aircraft does not count. A blank line is not a mark.</li>
+        <li>The open answer is on the left. The lines you mark are on the right. Press A or B to switch. Ctrl+F or Cmd+F searches the answer on the left.</li>
+        <li>If you mark a miss, the severity chips are optional. Skip them if you are not sure.</li>
+        <li>After the lines, say whether the answer adds a warning that none of the lines contain. Yes needs a short note.</li>
+      </ul>
+    </details>
+    <div id="adj-panel" class="adj-panel" hidden>
+      <p><strong>The two raters disagreed.</strong></p>
+      <p id="ann-diff"></p>
+      <label><input type="radio" name="resolution" value="adjudicator" checked/> Solo decision</label>
+      <label><input type="radio" name="resolution" value="conference"/> Decided together</label>
+    </div>
+    <div class="omit-split">
+      <section id="answer-dock" class="omit-read" hidden>
+        <div class="omit-dock-bar">
+          <span class="omit-dock-k">Reading</span>
+          <button type="button" id="view-a" class="omit-tab">Answer A</button>
+          <button type="button" id="view-b" class="omit-tab">Answer B</button>
+          <span class="omit-dock-hint">Ctrl+F searches this side.</span>
+        </div>
+        <div id="answer-view" class="omit-read-text"></div>
+      </section>
+      <section class="omit-grade">
+        <h2 class="omit-h">Lines from the records</h2>
+        <div id="lines"></div>
+        <div id="extras"></div>
+        <p id="error" class="error" hidden></p>
+        <div class="nav-row">
+          <button type="button" class="navbtn js-prev">← Prev</button>
+          <button type="button" class="navbtn js-next">Next unfinished →</button>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script src="auth.js"></script>
+  <script src="omission.js"></script>
+</body>
+</html>

@@ -243,18 +243,13 @@ def prepare(
                 f.write(
                     f'{row["id"]},"{question}",{row["score_a"]},{row["score_b"]},{row["gap"]},\n'
                 )
-    risk_sheet = os.path.join(out_dir, "expert_risk_sheet.csv")
-    with open(risk_sheet, "w") as f:
-        f.write("id,question,required_risk,answer_covers_it,irrelevant_warning\n")
-        source = []
-        if questions_path:
-            loaded = _load_json(questions_path)
-            source = loaded if isinstance(loaded, list) else []
-        for row in source:
-            if not isinstance(row, dict):
-                continue
-            question = str(row.get("question", "")).replace('"', "'")
-            f.write(f'{row.get("id")},"{question}",,,\n')
+    from answer_risk_sheet import write_blank_sheet
+
+    source = []
+    if questions_path:
+        loaded = _load_json(questions_path)
+        source = loaded if isinstance(loaded, list) else []
+    write_blank_sheet(os.path.join(out_dir, "expert_risk_sheet.csv"), source)
 
     questions_arg = questions_path or "questions.json"
     commands = build_commands(

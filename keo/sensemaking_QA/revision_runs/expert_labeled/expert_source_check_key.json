@@ -1,0 +1,695 @@
+{
+  "seed": 13,
+  "haiku_graph_card": "full",
+  "labels": [
+    "stated",
+    "contradicted",
+    "absent"
+  ],
+  "rows": [
+    {
+      "row": 1,
+      "question_id": "comparative_analysis_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 2,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 3,
+      "question_id": "global_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 4,
+      "question_id": "global_013",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 5,
+      "question_id": "global_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 6,
+      "question_id": "system_level_understanding_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 7,
+      "question_id": "global_004",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 8,
+      "question_id": "global_013",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 9,
+      "question_id": "predictive_maintenance_001",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 10,
+      "question_id": "system_level_understanding_001",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 11,
+      "question_id": "predictive_maintenance_002",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 12,
+      "question_id": "comparative_analysis_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 13,
+      "question_id": "global_007",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 14,
+      "question_id": "predictive_maintenance_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 15,
+      "question_id": "global_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 16,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 17,
+      "question_id": "comparative_analysis_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 18,
+      "question_id": "safety_recommendations_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 19,
+      "question_id": "global_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 20,
+      "question_id": "safety_recommendations_002",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 21,
+      "question_id": "safety_recommendations_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 22,
+      "question_id": "global_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 23,
+      "question_id": "predictive_maintenance_002",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 24,
+      "question_id": "safety_recommendations_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 25,
+      "question_id": "global_007",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 26,
+      "question_id": "trend_analysis_005",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 27,
+      "question_id": "system_level_understanding_004",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 28,
+      "question_id": "predictive_maintenance_002",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 29,
+      "question_id": "predictive_maintenance_001",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 30,
+      "question_id": "global_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 31,
+      "question_id": "trend_analysis_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 32,
+      "question_id": "comparative_analysis_004",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 33,
+      "question_id": "comparative_analysis_008",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 34,
+      "question_id": "safety_recommendations_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 35,
+      "question_id": "comparative_analysis_004",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 36,
+      "question_id": "safety_recommendations_002",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 37,
+      "question_id": "system_level_understanding_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 38,
+      "question_id": "global_004",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 39,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 40,
+      "question_id": "comparative_analysis_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 41,
+      "question_id": "comparative_analysis_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 42,
+      "question_id": "system_level_understanding_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 43,
+      "question_id": "global_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 44,
+      "question_id": "safety_recommendations_005",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 45,
+      "question_id": "trend_analysis_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 46,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 47,
+      "question_id": "safety_recommendations_002",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 48,
+      "question_id": "system_level_understanding_004",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 49,
+      "question_id": "safety_recommendations_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 50,
+      "question_id": "safety_recommendations_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 51,
+      "question_id": "safety_recommendations_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 52,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 53,
+      "question_id": "system_level_understanding_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 54,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 55,
+      "question_id": "system_level_understanding_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 56,
+      "question_id": "comparative_analysis_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 57,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 58,
+      "question_id": "safety_recommendations_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 59,
+      "question_id": "global_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 60,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 61,
+      "question_id": "comparative_analysis_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 62,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 63,
+      "question_id": "global_007",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 64,
+      "question_id": "global_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 65,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 66,
+      "question_id": "system_level_understanding_001",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 67,
+      "question_id": "global_007",
+      "arm": "graph",
+      "haiku": "contradicted"
+    },
+    {
+      "row": 68,
+      "question_id": "system_level_understanding_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 69,
+      "question_id": "global_013",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 70,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 71,
+      "question_id": "comparative_analysis_006",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 72,
+      "question_id": "global_013",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 73,
+      "question_id": "comparative_analysis_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 74,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 75,
+      "question_id": "global_004",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 76,
+      "question_id": "comparative_analysis_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 77,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 78,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 79,
+      "question_id": "trend_analysis_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 80,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 81,
+      "question_id": "aircraft_problems_actions_005",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 82,
+      "question_id": "system_level_understanding_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 83,
+      "question_id": "comparative_analysis_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 84,
+      "question_id": "system_level_understanding_001",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 85,
+      "question_id": "global_007",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 86,
+      "question_id": "predictive_maintenance_001",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 87,
+      "question_id": "safety_recommendations_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 88,
+      "question_id": "safety_recommendations_002",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 89,
+      "question_id": "aircraft_problems_actions_003",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 90,
+      "question_id": "global_013",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 91,
+      "question_id": "global_013",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 92,
+      "question_id": "comparative_analysis_004",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 93,
+      "question_id": "predictive_maintenance_002",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 94,
+      "question_id": "predictive_maintenance_002",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 95,
+      "question_id": "system_level_understanding_008",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 96,
+      "question_id": "comparative_analysis_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 97,
+      "question_id": "safety_recommendations_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 98,
+      "question_id": "safety_recommendations_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 99,
+      "question_id": "global_007",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 100,
+      "question_id": "system_level_understanding_004",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 101,
+      "question_id": "predictive_maintenance_001",
+      "arm": "graph",
+      "haiku": "stated"
+    },
+    {
+      "row": 102,
+      "question_id": "system_level_understanding_001",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 103,
+      "question_id": "system_level_understanding_004",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 104,
+      "question_id": "comparative_analysis_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 105,
+      "question_id": "comparative_analysis_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 106,
+      "question_id": "safety_recommendations_006",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 107,
+      "question_id": "aircraft_problems_actions_001",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 108,
+      "question_id": "safety_recommendations_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 109,
+      "question_id": "trend_analysis_005",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 110,
+      "question_id": "predictive_maintenance_002",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 111,
+      "question_id": "system_level_understanding_008",
+      "arm": "graph",
+      "haiku": "absent"
+    },
+    {
+      "row": 112,
+      "question_id": "safety_recommendations_005",
+      "arm": "chunks",
+      "haiku": "stated"
+    },
+    {
+      "row": 113,
+      "question_id": "predictive_maintenance_001",
+      "arm": "chunks",
+      "haiku": "absent"
+    },
+    {
+      "row": 114,
+      "question_id": "system_level_understanding_008",
+      "arm": "chunks",
+      "haiku": "stated"
+    }
+  ]
+}

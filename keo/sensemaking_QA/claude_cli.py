@@ -315,16 +315,24 @@ def run_claude(
     retries = max(0, int(os.getenv("CLAUDE_CLI_RETRIES", str(max_retries))))
     last: Optional[ClaudeResult] = None
     for attempt in range(retries + 1):
-        proc = subprocess.run(
+        proc = subprocess.Popen(
             argv,
-            input=prompt,
+            stdin=subprocess.PIPE,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
             text=True,
-            capture_output=True,
-            timeout=timeout,
-            check=False,
         )
-        stdout = proc.stdout or ""
-        stderr = proc.stderr or ""
+        try:
+            stdout, stderr = proc.communicate(input=prompt, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+            proc.communicate()
+            if attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise
+        stdout = stdout or ""
+        stderr = stderr or ""
         result_text = stdout
         observed = cli_model
         raw_json = None

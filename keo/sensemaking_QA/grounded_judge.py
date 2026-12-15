@@ -97,6 +97,18 @@ You are not told which system wrote the answer. Do not guess.
 Reply with one JSON object and no other text."""
 
 
+MEDICAL_SYSTEM_PROMPT = (
+    SYSTEM_PROMPT.replace("aviation maintenance answers", "medical answers")
+    .replace("general aviation knowledge", "general medical knowledge")
+    .replace("true of aircraft in general", "true of patients in general")
+)
+
+
+def system_prompt(domain: str = "aviation") -> str:
+    """Only the domain words change. Claim labels and the support rate do not."""
+    return MEDICAL_SYSTEM_PROMPT if domain == "medical" else SYSTEM_PROMPT
+
+
 class GroundedJudgeParseError(RuntimeError):
     """The judge replied, but the form could not be read. Nothing is imputed."""
 
@@ -444,11 +456,12 @@ def no_source_result(question_id: str, question: str) -> Dict[str, Any]:
 class GroundedJudge:
     """Calls `complete(messages) -> str`. Does not touch the old evaluator rubric."""
 
-    def __init__(self, complete: Callable[[List[Dict[str, str]]], str]):
+    def __init__(self, complete: Callable[[List[Dict[str, str]]], str], domain: str = "aviation"):
         self.complete = complete
+        self.system = system_prompt(domain)
 
     @classmethod
-    def from_evaluator(cls, evaluator: Any) -> "GroundedJudge":
+    def from_evaluator(cls, evaluator: Any, domain: str = "aviation") -> "GroundedJudge":
         require_style(getattr(evaluator, "provider", ""), GROUNDED_ID)
 
         def complete(messages: List[Dict[str, str]]) -> str:
@@ -457,7 +470,7 @@ class GroundedJudge:
                 max_tokens=1600,
                 temperature=0.0,
             )
-        return cls(complete)
+        return cls(complete, domain)
 
     def judge_one(
         self,
@@ -480,7 +493,7 @@ class GroundedJudge:
                 "reason": "The answer text is empty.",
             }
         messages = [
-            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "system", "content": self.system},
             {"role": "user", "content": build_prompt(question, answer, statements)},
         ]
         raw = self.complete(messages)
@@ -649,6 +662,7 @@ def judge_file(
     field: Optional[str] = None,
     limit: Optional[int] = None,
     sensemaking_only: bool = False,
+    domain: str = "aviation",
 ) -> Dict[str, Any]:
     """Score one answers file. Eight-way (or KEO_JUDGE_WORKERS) concurrency comes from the evaluator.
 
@@ -660,7 +674,7 @@ def judge_file(
         rows = [row for row in rows if is_sensemaking_row(row)]
     if limit is not None:
         rows = rows[:limit]
-    judge = GroundedJudge.from_evaluator(evaluator)
+    judge = GroundedJudge.from_evaluator(evaluator, domain)
     resumed = _load_resume(output_path)
     document = _document_shell(answers_path, field, getattr(evaluator, "model", ""))
     items: List[Optional[Dict[str, Any]]] = [None] * len(rows)

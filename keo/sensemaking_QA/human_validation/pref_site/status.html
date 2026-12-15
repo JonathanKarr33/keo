@@ -10,10 +10,13 @@
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body class="page-status">
-  <header class="site-header">
-    <a class="brand" href="index.html">KEO</a>
+  <header class="site-header dark">
+    <a class="brand" href="home.html">KEO</a>
     <nav>
+      <a href="home.html">Home</a>
       <a href="index.html">Sign in</a>
+      <a href="sourcecheck.html">Claims</a>
+      <a href="omission.html">Omissions</a>
       <a href="rate.html">Pairs</a>
       <a href="e4b.html">E4B</a>
       <a href="severity.html">Severity</a>
@@ -21,14 +24,48 @@
       <a href="status.html" aria-current="page">Status</a>
     </nav>
     <div class="header-right">
-      <button type="button" id="btn-refresh" class="ghost dark">Refresh</button>
+      <button type="button" id="btn-refresh" class="ghost">Refresh</button>
     </div>
   </header>
 
   <main class="status-main">
     <p class="eyebrow">Live from disk</p>
     <h1>Annotation status</h1>
-    <p class="lede">Three packs, each with Annotator 1, Annotator 2, and the adjudicator. Pairs are the finished 40. E4B is the 17 disagreements. Severity is the 100 triples.</p>
+    <p class="lede">Every pack, for Annotator 1, Annotator 2, and the adjudicator. Claims are 114. Omissions are 20 shared-line questions. Pairs are the finished 40. E4B is the 17 disagreements. Severity is the 100 triples.</p>
+    <h2 class="status-h2">Claims</h2>
+    <div id="src-summary" class="status-cards"></div>
+    <div id="src-agree" class="agree-box" hidden></div>
+    <div class="table-wrap">
+      <table id="src-table">
+        <thead>
+          <tr>
+            <th>Ann.</th>
+            <th>#</th>
+            <th>Claim</th>
+            <th>Mark</th>
+            <th>When</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <h2 class="status-h2">Omissions</h2>
+    <div id="omit-summary" class="status-cards"></div>
+    <div id="omit-agree" class="agree-box" hidden></div>
+    <div class="table-wrap">
+      <table id="omit-table">
+        <thead>
+          <tr>
+            <th>Ann.</th>
+            <th>#</th>
+            <th>Question</th>
+            <th>Mark</th>
+            <th>When</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
     <h2 class="status-h2">Answer preferences</h2>
     <div id="summary" class="status-cards"></div>
     <div id="agree" class="agree-box" hidden></div>

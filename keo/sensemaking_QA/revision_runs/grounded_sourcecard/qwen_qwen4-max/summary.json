@@ -1,0 +1,231 @@
+{
+  "judge": "qwen/qwen4-max",
+  "e4b": {
+    "judge": "qwen/qwen4-max",
+    "arms": {
+      "keo_answer": {
+        "n_questions": 83,
+        "factual": 1041,
+        "support_rate": 0.116
+      },
+      "chunk_tok_answer": {
+        "n_questions": 83,
+        "factual": 623,
+        "support_rate": 0.376
+      },
+      "keo_full_answer": {
+        "n_questions": 83,
+        "factual": 1037,
+        "support_rate": 0.196
+      }
+    },
+    "contrasts": {
+      "chunks_minus_graph_path": {
+        "diff": 0.259,
+        "ci95": [
+          0.202,
+          0.317
+        ],
+        "n_questions": 83
+      },
+      "chunks_minus_graph_full": {
+        "diff": 0.18,
+        "ci95": [
+          0.127,
+          0.231
+        ],
+        "n_questions": 83
+      },
+      "graph_full_minus_path": {
+        "diff": 0.08,
+        "ci95": [
+          0.056,
+          0.104
+        ],
+        "n_questions": 83
+      }
+    },
+    "per_question_rate_correlation_with_haiku": {
+      "keo_answer": {
+        "n": 83,
+        "pearson": 0.624
+      },
+      "chunk_tok_answer": {
+        "n": 81,
+        "pearson": 0.748
+      }
+    }
+  },
+  "phi4": {
+    "arms": {
+      "keo_full_answer": {
+        "n_questions": 83,
+        "factual": 1161,
+        "supported": 353,
+        "support_rate": 0.304
+      },
+      "chunk_tok_answer": {
+        "n_questions": 82,
+        "factual": 897,
+        "supported": 360,
+        "support_rate": 0.401
+      }
+    },
+    "contrasts": {
+      "chunk_tok_answer_minus_keo_full_answer": {
+        "diff": 0.097,
+        "ci95": [
+          0.06,
+          0.135
+        ],
+        "n_questions": 82
+      }
+    }
+  },
+  "g31b": {
+    "arms": {
+      "keo_full_answer": {
+        "n_questions": 21,
+        "factual": 221,
+        "supported": 89,
+        "support_rate": 0.403
+      },
+      "chunk_tok_answer": {
+        "n_questions": 83,
+        "factual": 866,
+        "supported": 492,
+        "support_rate": 0.568
+      }
+    },
+    "contrasts": {
+      "chunk_tok_answer_minus_keo_full_answer": {
+        "diff": 0.066,
+        "ci95": [
+          0.001,
+          0.127
+        ],
+        "n_questions": 21
+      }
+    }
+  },
+  "medical_luna": {
+    "arms": {
+      "graph_answer": {
+        "n_questions": 51,
+        "factual": 244,
+        "supported": 219,
+        "support_rate": 0.898
+      },
+      "text_answer": {
+        "n_questions": 52,
+        "factual": 269,
+        "supported": 230,
+        "support_rate": 0.855
+      },
+      "graph_shuffled_answer": {
+        "n_questions": 55,
+        "factual": 239,
+        "supported": 196,
+        "support_rate": 0.82
+      }
+    },
+    "contrasts": {
+      "text_answer_minus_graph_answer": {
+        "diff": -0.047,
+        "ci95": [
+          -0.095,
+          -0.001
+        ],
+        "n_questions": 50
+      },
+      "rewired_minus_graph": {
+        "diff": -0.038,
+        "ci95": [
+          -0.099,
+          0.016
+        ],
+        "n_questions": 51
+      }
+    }
+  },
+  "medical_phi4": {
+    "arms": {
+      "graph_answer": {
+        "n_questions": 60,
+        "factual": 333,
+        "supported": 245,
+        "support_rate": 0.736
+      },
+      "text_answer": {
+        "n_questions": 59,
+        "factual": 293,
+        "supported": 211,
+        "support_rate": 0.72
+      },
+      "graph_shuffled_answer": {
+        "n_questions": 60,
+        "factual": 242,
+        "supported": 175,
+        "support_rate": 0.723
+      }
+    },
+    "contrasts": {
+      "text_answer_minus_graph_answer": {
+        "diff": -0.009,
+        "ci95": [
+          -0.075,
+          0.049
+        ],
+        "n_questions": 59
+      },
+      "rewired_minus_graph": {
+        "diff": -0.013,
+        "ci95": [
+          -0.078,
+          0.045
+        ],
+        "n_questions": 60
+      }
+    }
+  },
+  "medical_g31b": {
+    "arms": {
+      "graph_answer": {
+        "n_questions": 60,
+        "factual": 237,
+        "supported": 207,
+        "support_rate": 0.873
+      },
+      "text_answer": {
+        "n_questions": 59,
+        "factual": 223,
+        "supported": 189,
+        "support_rate": 0.848
+      },
+      "graph_shuffled_answer": {
+        "n_questions": 60,
+        "factual": 186,
+        "supported": 167,
+        "support_rate": 0.898
+      }
+    },
+    "contrasts": {
+      "text_answer_minus_graph_answer": {
+        "diff": -0.022,
+        "ci95": [
+          -0.067,
+          0.018
+        ],
+        "n_questions": 59
+      },
+      "rewired_minus_graph": {
+        "diff": 0.024,
+        "ci95": [
+          -0.028,
+          0.079
+        ],
+        "n_questions": 60
+      }
+    }
+  }
+}

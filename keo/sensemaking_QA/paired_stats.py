@@ -393,6 +393,43 @@ def compare_all(
     return out
 
 
+def compact_vs_reference(results: Dict, metric: str = OVERALL, seed: int = 1234) -> Dict:
+    """Rounded paired differences for a release table.
+
+    ``detected`` is true only when the Holm-adjusted test is below alpha.
+    A point estimate whose interval includes zero is not detected.
+    """
+    block = results["metrics"][metric]
+    alpha = float(results.get("alpha", 0.05))
+    arms = {}
+    for arm, row in block["comparisons"].items():
+        detected = (not row.get("degenerate")) and float(row["p_holm"]) < alpha
+        arms[arm] = {
+            "mean": round(float(row["mean_arm"]), 3),
+            "delta": round(float(row["mean_diff"]), 3),
+            "delta_full": float(row["mean_diff"]),
+            "ci95": [round(float(row["ci95"][0]), 3), round(float(row["ci95"][1]), 3)],
+            "ci95_full": [float(row["ci95"][0]), float(row["ci95"][1])],
+            "p": round(float(row["p_value"]), 4),
+            "p_holm": round(float(row["p_holm"]), 4),
+            "p_holm_full": float(row["p_holm"]),
+            "detected": detected,
+        }
+    return {
+        "reference": results["reference"],
+        "n": results["n_common_questions"],
+        "family_size": block["family_size"],
+        "metric": metric,
+        "alpha": alpha,
+        "seed": seed,
+        "method": (
+            "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; "
+            "Holm across the non-reference arms"
+        ),
+        "arms": arms,
+    }
+
+
 def format_text(results: Dict, metric: str = OVERALL) -> str:
     """Readable summary for one metric."""
     block = results["metrics"][metric]

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>KEO · Source check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="page-severity">
+  <header class="site-header dark">
+    <a class="brand" href="home.html">KEO</a>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="index.html">Sign in</a>
+      <a href="sourcecheck.html" aria-current="page">Claims</a>
+      <a href="omission.html">Omissions</a>
+      <a href="rate.html">Pairs</a>
+      <a href="e4b.html">E4B</a>
+      <a href="severity.html">Severity</a>
+      <a href="adjudicate.html">Conflicts</a>
+      <a href="status.html">Status</a>
+    </nav>
+    <div class="header-right">
+      <span id="who-label" class="pill"></span>
+      <span id="progress-label" class="progress-text">0 / 114</span>
+      <span id="save-flash" class="flash" hidden></span>
+      <button type="button" id="btn-logout" class="ghost">Log out</button>
+    </div>
+  </header>
+  <div class="progress"><span id="progress-bar"></span></div>
+  <div id="dots" class="dots many" aria-label="Progress by claim"></div>
+  <main class="severity-main">
+    <div class="nav-row">
+      <button type="button" id="btn-prev" class="navbtn">← Prev</button>
+      <div class="jump-wrap">
+        <span id="item-meta" class="item-meta">Claim —</span>
+        <span id="item-status" class="status-inline">unrated</span>
+      </div>
+      <button type="button" id="btn-next" class="navbtn">Next →</button>
+    </div>
+    <p class="eyebrow" id="mode-label">Does the text below state this claim?</p>
+    <h1>Claim <span id="item-num">—</span></h1>
+    <details class="sev-defs">
+      <summary>What the three marks mean</summary>
+      <ul>
+        <li><strong>Stated</strong> — the text says this, or says something a reader would take as the same fact.</li>
+        <li><strong>Contradicted</strong> — the text says the opposite.</li>
+        <li><strong>Absent</strong> — the text does not contain the fact. General knowledge does not count. A recommendation is absent unless the text states the fact it rests on.</li>
+      </ul>
+    </details>
+    <p id="question" class="lede"></p>
+    <div class="claim-sticky">
+      <span class="triple-k">Claim</span>
+      <p id="claim">—</p>
+    </div>
+    <div class="decision-bar">
+    <div id="adj-panel" class="adj-panel" hidden>
+      <p><strong>The two raters disagreed.</strong> Annotator 1: <span id="ann1"></span> · Annotator 2: <span id="ann2"></span></p>
+      <label><input type="radio" name="resolution" value="adjudicator" checked/> Solo decision</label>
+      <label><input type="radio" name="resolution" value="conference"/> Decided together</label>
+    </div>
+    <div class="sev-grid three" id="grid"></div>
+    <label class="note-label">Optional note <input type="text" id="note" maxlength="500" placeholder="Only if the mark needs a reason"/></label>
+    <p class="kbd-hint sev-hint"><kbd>1</kbd> stated · <kbd>2</kbd> contradicted · <kbd>3</kbd> absent · <kbd>←</kbd><kbd>→</kbd> move without saving</p>
+    <p id="error" class="error" hidden></p>
+    <div class="nav-row">
+      <button type="button" class="navbtn js-prev">← Prev</button>
+      <button type="button" class="navbtn js-next">Next →</button>
+    </div>
+    </div>
+    <span class="triple-k">Text the answerer was given</span>
+    <div id="given" class="source-panel"></div>
+  </main>
+  <script src="auth.js"></script>
+  <script src="sourcecheck.js"></script>
+</body>
+</html>

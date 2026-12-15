@@ -1,0 +1,1108 @@
+{
+ "summary": {
+  "n_questions": 83,
+  "mean_cos_chunks": 0.318,
+  "mean_cos_graph_records": 0.154,
+  "mean_cos_gap": 0.164,
+  "mean_cos_gap_ci95": [
+   0.157,
+   0.171
+  ],
+  "share_questions_chunks_more_related": 1.0,
+  "max_cos_gap": 0.128,
+  "max_cos_gap_ci95": [
+   0.116,
+   0.14
+  ],
+  "spearman_relevance_gap_vs_support_gap": 0.135,
+  "n_pairs_for_spearman": 83,
+  "mean_cos_random_source_narrative": 0.103,
+  "graph_records_minus_random": 0.051,
+  "graph_records_minus_random_ci95": [
+   0.044,
+   0.058
+  ],
+  "mean_cos_topk_same_pool": 0.228
+ },
+ "per_question": [
+  {
+   "question_id": "root_cause_analysis_001",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.3326602506139779,
+    "max_cos": 0.43259600583687136
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.16326473280101406,
+    "max_cos": 0.27772712866904736
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_002",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.2912352556939398,
+    "max_cos": 0.34217862802992616
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.16981940466361184,
+    "max_cos": 0.2814347806272044
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_003",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.34173918358897465,
+    "max_cos": 0.426546306022502
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.20150178055256876,
+    "max_cos": 0.3213501632893546
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_004",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.2248209946470232,
+    "max_cos": 0.24858205656357668
+   },
+   "graph_records": {
+    "n_records": 3,
+    "mean_cos": 0.11692381593391292,
+    "max_cos": 0.14970626203041182
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_005",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.36832099772744203,
+    "max_cos": 0.4048849594764366
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.2389585590852567,
+    "max_cos": 0.28485935874973656
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_006",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.3233728684801078,
+    "max_cos": 0.3863936219133943
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.22879896237681713,
+    "max_cos": 0.3337045089538094
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_007",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.33364724141021906,
+    "max_cos": 0.3939902647187389
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.1422346689452434,
+    "max_cos": 0.3023045138720917
+   }
+  },
+  {
+   "question_id": "root_cause_analysis_008",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.2613989621577567,
+    "max_cos": 0.31680627585480636
+   },
+   "graph_records": {
+    "n_records": 8,
+    "mean_cos": 0.05668461492520823,
+    "max_cos": 0.12837180952268173
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_001",
+   "chunk_tok": {
+    "n_records": 18,
+    "mean_cos": 0.39014628017151126,
+    "max_cos": 0.44174331741201
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.2768529897943563,
+    "max_cos": 0.41256285782888197
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_002",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.2625508831599054,
+    "max_cos": 0.35949387989501214
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.07405317308541694,
+    "max_cos": 0.22855931082525527
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_003",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.3226298891477466,
+    "max_cos": 0.36813187801247593
+   },
+   "graph_records": {
+    "n_records": 9,
+    "mean_cos": 0.149317001680678,
+    "max_cos": 0.2410469953265515
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_004",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.3025479082510071,
+    "max_cos": 0.377808788670347
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.14607420622247302,
+    "max_cos": 0.277990120813496
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_005",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.37849679258395397,
+    "max_cos": 0.427896095420892
+   },
+   "graph_records": {
+    "n_records": 4,
+    "mean_cos": 0.2988297497848549,
+    "max_cos": 0.37076631888931844
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_006",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.35850302271721185,
+    "max_cos": 0.43242079532126937
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.1934747330949554,
+    "max_cos": 0.3493234072300922
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_007",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.28994736099632595,
+    "max_cos": 0.39803176868908124
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.12158953104425549,
+    "max_cos": 0.21208757733310782
+   }
+  },
+  {
+   "question_id": "predictive_maintenance_008",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.2534441332893701,
+    "max_cos": 0.32665943406848175
+   },
+   "graph_records": {
+    "n_records": 16,
+    "mean_cos": 0.11640803047060244,
+    "max_cos": 0.24226038167668948
+   }
+  },
+  {
+   "question_id": "safety_recommendations_001",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.3142830932410372,
+    "max_cos": 0.3874365026230647
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.16227881915651252,
+    "max_cos": 0.25473734609591964
+   }
+  },
+  {
+   "question_id": "safety_recommendations_002",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.30319937609332986,
+    "max_cos": 0.3337185224220939
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.1756078016360796,
+    "max_cos": 0.29639750942027765
+   }
+  },
+  {
+   "question_id": "safety_recommendations_003",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.3321868736737256,
+    "max_cos": 0.40856868482712116
+   },
+   "graph_records": {
+    "n_records": 16,
+    "mean_cos": 0.20489015512230874,
+    "max_cos": 0.3600425376556303
+   }
+  },
+  {
+   "question_id": "safety_recommendations_004",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.293090410369142,
+    "max_cos": 0.3325040272105111
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.11989418144914538,
+    "max_cos": 0.19960927536666362
+   }
+  },
+  {
+   "question_id": "safety_recommendations_005",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.33047887791017394,
+    "max_cos": 0.37968857966371383
+   },
+   "graph_records": {
+    "n_records": 9,
+    "mean_cos": 0.1527335541253913,
+    "max_cos": 0.24563928322173034
+   }
+  },
+  {
+   "question_id": "safety_recommendations_006",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.25085578918196205,
+    "max_cos": 0.2986621684729175
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.09921480655346984,
+    "max_cos": 0.2082053016311418
+   }
+  },
+  {
+   "question_id": "safety_recommendations_007",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.2776807912495477,
+    "max_cos": 0.4053575105082239
+   },
+   "graph_records": {
+    "n_records": 16,
+    "mean_cos": 0.12486692623140722,
+    "max_cos": 0.2518274530711847
+   }
+  },
+  {
+   "question_id": "safety_recommendations_008",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.24737235263154225,
+    "max_cos": 0.2970810238232518
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.11526951641704065,
+    "max_cos": 0.22328105716101482
+   }
+  },
+  {
+   "question_id": "system_level_understanding_001",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.30719497985175453,
+    "max_cos": 0.36135451403240365
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.17204038542414954,
+    "max_cos": 0.25810000597452454
+   }
+  },
+  {
+   "question_id": "system_level_understanding_002",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.2573723473943984,
+    "max_cos": 0.3325407131569442
+   },
+   "graph_records": {
+    "n_records": 9,
+    "mean_cos": 0.06974595973867646,
+    "max_cos": 0.1297840449021613
+   }
+  },
+  {
+   "question_id": "system_level_understanding_003",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.3409016593316535,
+    "max_cos": 0.3996995093090388
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.18681146643876753,
+    "max_cos": 0.2884969755027118
+   }
+  },
+  {
+   "question_id": "system_level_understanding_004",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.2240904905940708,
+    "max_cos": 0.30107209151557063
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.12513480882613753,
+    "max_cos": 0.18832679982170653
+   }
+  },
+  {
+   "question_id": "system_level_understanding_005",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.32972581941194784,
+    "max_cos": 0.4053234511569712
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.13280018443559435,
+    "max_cos": 0.22877961640194028
+   }
+  },
+  {
+   "question_id": "system_level_understanding_006",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.2842789729489355,
+    "max_cos": 0.34253606431595596
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.09007959235735787,
+    "max_cos": 0.19898108744453075
+   }
+  },
+  {
+   "question_id": "system_level_understanding_007",
+   "chunk_tok": {
+    "n_records": 18,
+    "mean_cos": 0.26134331419531365,
+    "max_cos": 0.3385376148237035
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.08541522203571486,
+    "max_cos": 0.20343649171712117
+   }
+  },
+  {
+   "question_id": "system_level_understanding_008",
+   "chunk_tok": {
+    "n_records": 9,
+    "mean_cos": 0.2887609548121055,
+    "max_cos": 0.34346569919494363
+   },
+   "graph_records": {
+    "n_records": 8,
+    "mean_cos": 0.06341363341226934,
+    "max_cos": 0.193827260209473
+   }
+  },
+  {
+   "question_id": "comparative_analysis_001",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.3442253184590136,
+    "max_cos": 0.372976979188685
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.20861558117254816,
+    "max_cos": 0.36136265375392096
+   }
+  },
+  {
+   "question_id": "comparative_analysis_002",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.3228160199319642,
+    "max_cos": 0.3964501594841125
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.14789790917432624,
+    "max_cos": 0.3021762415997489
+   }
+  },
+  {
+   "question_id": "comparative_analysis_003",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.3245229621075119,
+    "max_cos": 0.40857846263688147
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.10707132475548373,
+    "max_cos": 0.18037822516207025
+   }
+  },
+  {
+   "question_id": "comparative_analysis_004",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.38817550146227797,
+    "max_cos": 0.44087680207135693
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.197898142448409,
+    "max_cos": 0.41622329449625173
+   }
+  },
+  {
+   "question_id": "comparative_analysis_005",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.31870598644493725,
+    "max_cos": 0.365462373292764
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.19903634867838835,
+    "max_cos": 0.35244692484515855
+   }
+  },
+  {
+   "question_id": "comparative_analysis_006",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.28942364019925865,
+    "max_cos": 0.3494356426073719
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.11276503321221165,
+    "max_cos": 0.28618003996344316
+   }
+  },
+  {
+   "question_id": "comparative_analysis_007",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.2643800438660817,
+    "max_cos": 0.31046550733858624
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.08984625751663185,
+    "max_cos": 0.1542586267389724
+   }
+  },
+  {
+   "question_id": "comparative_analysis_008",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.28776299527192944,
+    "max_cos": 0.34622682351442347
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.1013572209508368,
+    "max_cos": 0.23572199890604734
+   }
+  },
+  {
+   "question_id": "trend_analysis_001",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.3277893418107236,
+    "max_cos": 0.4003523667994872
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.2111021121645735,
+    "max_cos": 0.2891315898009056
+   }
+  },
+  {
+   "question_id": "trend_analysis_002",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.33028202995956285,
+    "max_cos": 0.38537565372779825
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.12023696828875134,
+    "max_cos": 0.19138871519344064
+   }
+  },
+  {
+   "question_id": "trend_analysis_003",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.27850896972715217,
+    "max_cos": 0.356845703544199
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.06936837759495508,
+    "max_cos": 0.16143786779420252
+   }
+  },
+  {
+   "question_id": "trend_analysis_004",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.2853557507463055,
+    "max_cos": 0.34432895239445915
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.08415077376952758,
+    "max_cos": 0.2514566583792066
+   }
+  },
+  {
+   "question_id": "trend_analysis_005",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.3004004836933988,
+    "max_cos": 0.36596149552731305
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.10925049892225833,
+    "max_cos": 0.205180974512219
+   }
+  },
+  {
+   "question_id": "trend_analysis_006",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.25086513328471294,
+    "max_cos": 0.32224452239605605
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.08425175138655991,
+    "max_cos": 0.17640079546615442
+   }
+  },
+  {
+   "question_id": "trend_analysis_007",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.3327823817946332,
+    "max_cos": 0.4403859932599054
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.13452115967778103,
+    "max_cos": 0.23980739083022537
+   }
+  },
+  {
+   "question_id": "trend_analysis_008",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.36433877467655684,
+    "max_cos": 0.4468450491406141
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.21693083534807434,
+    "max_cos": 0.2917407414397023
+   }
+  },
+  {
+   "question_id": "global_001",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.31727350967123213,
+    "max_cos": 0.3914844027473797
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.12171799253261878,
+    "max_cos": 0.26699671186280605
+   }
+  },
+  {
+   "question_id": "global_002",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.34977009323805647,
+    "max_cos": 0.5037035343825653
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.16572427783982074,
+    "max_cos": 0.2992409506762771
+   }
+  },
+  {
+   "question_id": "global_003",
+   "chunk_tok": {
+    "n_records": 9,
+    "mean_cos": 0.25411444490978025,
+    "max_cos": 0.3089593822308575
+   },
+   "graph_records": {
+    "n_records": 3,
+    "mean_cos": 0.14351250397131907,
+    "max_cos": 0.1564961336945794
+   }
+  },
+  {
+   "question_id": "global_004",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.3110124829867443,
+    "max_cos": 0.4120480130325428
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.1493549346378407,
+    "max_cos": 0.21280307786039654
+   }
+  },
+  {
+   "question_id": "global_005",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.2672216066420387,
+    "max_cos": 0.33624221371245705
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.12199847787202314,
+    "max_cos": 0.21364158303130545
+   }
+  },
+  {
+   "question_id": "global_006",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.30607353833743633,
+    "max_cos": 0.3683520180101143
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.14440357554433975,
+    "max_cos": 0.19175321016787258
+   }
+  },
+  {
+   "question_id": "global_007",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.26921341943613436,
+    "max_cos": 0.32117979341339237
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.09605710235610898,
+    "max_cos": 0.1959584275989325
+   }
+  },
+  {
+   "question_id": "global_008",
+   "chunk_tok": {
+    "n_records": 14,
+    "mean_cos": 0.3049195086328537,
+    "max_cos": 0.46228999311231045
+   },
+   "graph_records": {
+    "n_records": 13,
+    "mean_cos": 0.08416521198690717,
+    "max_cos": 0.15055969874730252
+   }
+  },
+  {
+   "question_id": "global_009",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.27379002951318226,
+    "max_cos": 0.36446481549726784
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.04386795259207433,
+    "max_cos": 0.13623185545379862
+   }
+  },
+  {
+   "question_id": "global_010",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.34994318851017603,
+    "max_cos": 0.4410335711634541
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.19112412391136696,
+    "max_cos": 0.2963173493024173
+   }
+  },
+  {
+   "question_id": "global_011",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.22323506005009966,
+    "max_cos": 0.26596732616630164
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.05595832994033276,
+    "max_cos": 0.14176565733923646
+   }
+  },
+  {
+   "question_id": "global_012",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.2639644308692152,
+    "max_cos": 0.29557379155898056
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.10636228109558307,
+    "max_cos": 0.2269546936459233
+   }
+  },
+  {
+   "question_id": "global_013",
+   "chunk_tok": {
+    "n_records": 9,
+    "mean_cos": 0.22131859213927746,
+    "max_cos": 0.2937769263880845
+   },
+   "graph_records": {
+    "n_records": 8,
+    "mean_cos": 0.052807253345639925,
+    "max_cos": 0.1555457247511456
+   }
+  },
+  {
+   "question_id": "global_014",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.3632934330790043,
+    "max_cos": 0.44344159316379417
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.21960960974429258,
+    "max_cos": 0.3453515722670385
+   }
+  },
+  {
+   "question_id": "global_015",
+   "chunk_tok": {
+    "n_records": 10,
+    "mean_cos": 0.2516011475231348,
+    "max_cos": 0.2998451160582696
+   },
+   "graph_records": {
+    "n_records": 9,
+    "mean_cos": 0.11434053797946807,
+    "max_cos": 0.1627600812514426
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_001",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.4243783506503285,
+    "max_cos": 0.5303023637305164
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.24242948719597052,
+    "max_cos": 0.3043274415452173
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_002",
+   "chunk_tok": {
+    "n_records": 14,
+    "mean_cos": 0.4153732769719494,
+    "max_cos": 0.47604729209692487
+   },
+   "graph_records": {
+    "n_records": 13,
+    "mean_cos": 0.25572765705308925,
+    "max_cos": 0.38130141772778964
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_003",
+   "chunk_tok": {
+    "n_records": 19,
+    "mean_cos": 0.5063369521271532,
+    "max_cos": 0.5872142178216992
+   },
+   "graph_records": {
+    "n_records": 18,
+    "mean_cos": 0.26840856207700275,
+    "max_cos": 0.45265146411313123
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_004",
+   "chunk_tok": {
+    "n_records": 12,
+    "mean_cos": 0.4271137154706648,
+    "max_cos": 0.5131923757606724
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.2794945956056046,
+    "max_cos": 0.3658997898991202
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_005",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.41943523351945255,
+    "max_cos": 0.4575604282352077
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.2650245156003748,
+    "max_cos": 0.374114332854257
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_006",
+   "chunk_tok": {
+    "n_records": 15,
+    "mean_cos": 0.35258485205242956,
+    "max_cos": 0.5108993580236223
+   },
+   "graph_records": {
+    "n_records": 13,
+    "mean_cos": 0.20798395080261048,
+    "max_cos": 0.30436890151473495
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_007",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.4406673878627242,
+    "max_cos": 0.47910811973906453
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.24954522289640166,
+    "max_cos": 0.3203509702093635
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_008",
+   "chunk_tok": {
+    "n_records": 13,
+    "mean_cos": 0.3878370537256889,
+    "max_cos": 0.5482725940808275
+   },
+   "graph_records": {
+    "n_records": 11,
+    "mean_cos": 0.24873245451420783,
+    "max_cos": 0.35593920229916204
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_009",
+   "chunk_tok": {
+    "n_records": 14,
+    "mean_cos": 0.4297998922038522,
+    "max_cos": 0.49598165846476827
+   },
+   "graph_records": {
+    "n_records": 12,
+    "mean_cos": 0.27923007268284955,
+    "max_cos": 0.3829223384829439
+   }
+  },
+  {
+   "question_id": "maintenance_narratives_010",
+   "chunk_tok": {
+    "n_records": 14,
+    "mean_cos": 0.3225438867983628,
+    "max_cos": 0.37795742272976307
+   },
+   "graph_records": {
+    "n_records": 13,
+    "mean_cos": 0.18286693129767825,
+    "max_cos": 0.32902967219777723
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_001",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.2895896281142665,
+    "max_cos": 0.3883999214537835
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.14371446728128942,
+    "max_cos": 0.3105764361603216
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_002",
+   "chunk_tok": {
+    "n_records": 9,
+    "mean_cos": 0.329438330256619,
+    "max_cos": 0.3572019875875191
+   },
+   "graph_records": {
+    "n_records": 8,
+    "mean_cos": 0.1146444638143999,
+    "max_cos": 0.20868335815412187
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_003",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.4095030309221927,
+    "max_cos": 0.5181812952746192
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.24944564018371407,
+    "max_cos": 0.3978494015811227
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_004",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.2543945064943472,
+    "max_cos": 0.37598388220604007
+   },
+   "graph_records": {
+    "n_records": 14,
+    "mean_cos": 0.07432325825609208,
+    "max_cos": 0.18327903424230443
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_005",
+   "chunk_tok": {
+    "n_records": 17,
+    "mean_cos": 0.3151973973173721,
+    "max_cos": 0.4032914472139243
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.1400439726560396,
+    "max_cos": 0.2617125557738923
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_006",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.28831008390470936,
+    "max_cos": 0.3393842354589929
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.1423601040150909,
+    "max_cos": 0.2280343023347679
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_007",
+   "chunk_tok": {
+    "n_records": 11,
+    "mean_cos": 0.3588825649616378,
+    "max_cos": 0.4189380146491515
+   },
+   "graph_records": {
+    "n_records": 10,
+    "mean_cos": 0.1595672382001248,
+    "max_cos": 0.24137968019073874
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_008",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.3248292925736158,
+    "max_cos": 0.41205985240071163
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.1757372913449346,
+    "max_cos": 0.26926709151566164
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_009",
+   "chunk_tok": {
+    "n_records": 16,
+    "mean_cos": 0.4035706500278773,
+    "max_cos": 0.4937142716261309
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.2399335884828949,
+    "max_cos": 0.40384029282648637
+   }
+  },
+  {
+   "question_id": "aircraft_problems_actions_010",
+   "chunk_tok": {
+    "n_records": 15,
+    "mean_cos": 0.26752093891239415,
+    "max_cos": 0.31618038992637215
+   },
+   "graph_records": {
+    "n_records": 15,
+    "mean_cos": 0.09666841244697312,
+    "max_cos": 0.2059776463003989
+   }
+  }
+ ]
+}

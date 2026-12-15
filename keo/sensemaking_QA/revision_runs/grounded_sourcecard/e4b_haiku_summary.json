@@ -1,0 +1,35 @@
+{
+  "judge": "claude-haiku-4-5-20251001",
+  "stack": "e4b",
+  "n_questions": 83,
+  "arms": {
+    "keo_answer": {
+      "n_scored": 83,
+      "n_no_factual": 0,
+      "supported": 52,
+      "factual": 519,
+      "support_rate_pooled": 0.1
+    },
+    "chunk_tok_answer": {
+      "n_scored": 83,
+      "n_no_factual": 2,
+      "supported": 153,
+      "factual": 402,
+      "support_rate_pooled": 0.381
+    },
+    "keo_shuf_answer": {
+      "n_scored": 83,
+      "n_no_factual": 1,
+      "supported": 59,
+      "factual": 507,
+      "support_rate_pooled": 0.116
+    },
+    "keo_norel_answer": {
+      "n_scored": 83,
+      "n_no_factual": 0,
+      "supported": 50,
+      "factual": 481,
+      "support_rate_pooled": 0.104
+    }
+  }
+}

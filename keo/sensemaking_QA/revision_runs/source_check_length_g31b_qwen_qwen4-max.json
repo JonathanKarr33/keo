@@ -1,0 +1,42 @@
+{
+  "judge": "qwen_qwen4-max",
+  "stack": "g31b",
+  "n_questions": 21,
+  "median_words": {
+    "graph": 204,
+    "chunks": 182
+  },
+  "per_100_words": {
+    "graph": {
+      "supported": 2.05,
+      "unsupported": 3.04
+    },
+    "chunks": {
+      "supported": 2.32,
+      "unsupported": 2.63
+    }
+  },
+  "length_ratio_quartiles": [
+    1.01,
+    1.12,
+    1.21
+  ],
+  "shortest_ratio_quarter": {
+    "n_questions": 5,
+    "max_ratio": 0.97,
+    "chunk_minus_graph_rate": 0.106,
+    "ci95": [
+      -0.011,
+      0.249
+    ]
+  },
+  "regression_on_log_length_ratio": {
+    "gap_at_equal_length": 0.055,
+    "ci95": [
+      -0.026,
+      0.143
+    ],
+    "slope": -0.052,
+    "extrapolated": false
+  }
+}

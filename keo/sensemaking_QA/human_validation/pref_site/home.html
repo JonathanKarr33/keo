@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>KEO · Progress</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="page-status">
+  <header class="site-header dark">
+    <a class="brand" href="home.html">KEO</a>
+    <nav>
+      <a href="home.html" aria-current="page">Home</a>
+      <a href="index.html">Sign in</a>
+      <a href="sourcecheck.html">Claims</a>
+      <a href="omission.html">Omissions</a>
+      <a href="rate.html">Pairs</a>
+      <a href="e4b.html">E4B</a>
+      <a href="severity.html">Severity</a>
+      <a href="adjudicate.html">Conflicts</a>
+      <a href="status.html">Status</a>
+    </nav>
+    <div class="header-right">
+      <span id="who-label" class="pill"></span>
+      <button type="button" id="btn-logout" class="ghost">Log out</button>
+    </div>
+  </header>
+
+  <main class="status-main">
+    <p class="eyebrow">All tasks</p>
+    <h1 id="hello">Progress</h1>
+    <p class="lede" id="lede">Loading counts from the vote files.</p>
+    <div class="overall-grid">
+      <section class="status-card">
+        <h2 id="you-title">You</h2>
+        <p class="big" id="you-big">—</p>
+        <div class="mini-bar"><span id="you-bar" style="width:0%"></span></div>
+        <p class="sub" id="you-sub"></p>
+      </section>
+      <section class="status-card">
+        <h2>Both primary raters</h2>
+        <p class="big" id="both-big">—</p>
+        <div class="mini-bar"><span id="a1-bar" style="width:0%"></span></div>
+        <p class="sub" id="a1-sub">Annotator 1</p>
+        <div class="mini-bar"><span id="a2-bar" style="width:0%"></span></div>
+        <p class="sub" id="a2-sub">Annotator 2</p>
+      </section>
+    </div>
+    <div id="board" class="task-board"></div>
+    <p class="fineprint">Row-by-row marks are on <a href="status.html">Status</a>. Scoring keys stay offline.</p>
+  </main>
+  <script src="auth.js"></script>
+  <script src="progress.js"></script>
+</body>
+</html>

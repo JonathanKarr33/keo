@@ -12,7 +12,9 @@
     fetch("/api/labels").then((r) => r.json()),
     fetch("/api/severity/labels").then((r) => r.json()),
     fetch("/api/e4b/labels").then((r) => r.json()),
-  ]).then(([prefs, sev, e4b]) => {
+    fetch("/api/source/labels").then((r) => r.json()),
+    fetch("/api/omission/labels").then((r) => r.json()),
+  ]).then(([prefs, sev, e4b, src, omit]) => {
     const sevMax = (sev.summary && sev.summary.n_items) || 100;
     const e4bMax = (e4b.summary && e4b.summary.n_items) || 17;
     const pairs = [1, 2].map((who) => rated(prefs, String(who)));
@@ -40,17 +42,39 @@
     document.getElementById("blurb-e4b").textContent =
       `Annotator 1 ${e4bs[0]}/${e4bMax} · Annotator 2 ${e4bs[1]}/${e4bMax}.`;
 
+    const srcMax = (src.summary && src.summary.n_items) || 0;
+    const srcN = [1, 2].map((who) => rated(src, String(who)));
+    const srcDone = srcMax > 0 && srcN.every((n) => n >= srcMax);
+    const srcCard = document.getElementById("tag-src").closest(".feature");
+    srcCard.classList.toggle("done", srcDone);
+    srcCard.classList.toggle("now", !srcDone);
+    document.getElementById("tag-src").textContent = srcDone ? "Done" : "Open";
+    document.getElementById("blurb-src").textContent =
+      `Annotator 1 ${srcN[0]}/${srcMax} · Annotator 2 ${srcN[1]}/${srcMax}. No model label is shown.`;
+
+    const omitMax = (omit.summary && omit.summary.n_items) || 20;
+    const omitN = [1, 2].map((who) => rated(omit, String(who)));
+    const omitDone = omitMax > 0 && omitN.every((n) => n >= omitMax);
+    const omitCard = document.getElementById("tag-omit").closest(".feature");
+    omitCard.classList.toggle("done", omitDone);
+    omitCard.classList.toggle("now", !omitDone);
+    document.getElementById("tag-omit").textContent = omitDone ? "Done" : "Open";
+    document.getElementById("blurb-omit").textContent =
+      `Annotator 1 ${omitN[0]}/${omitMax} · Annotator 2 ${omitN[1]}/${omitMax}. Same lines for both.`;
+
     const open = [];
+    if (!srcDone) open.push("the claim source check");
+    if (!omitDone) open.push("omissions");
     if (!sevDone) open.push("severity");
     if (!e4bDone) open.push("the E4B pairs");
     title.textContent = open.length
       ? "Annotator 2 still has open packs"
       : "Both raters are caught up";
     lede.textContent = open.length
-      ? `Still open: ${open.join(" and ")}. Sign in and you will land on the first unfinished pack. Do not open a scoring key.`
+      ? `Still open: ${open.length === 1 ? open[0] : open.slice(0, -1).join(", ") + ", and " + open[open.length - 1]}. Sign in to see progress on every pack. Do not open a scoring key.`
       : "Pairs, severity, and the E4B disagreements are filled for both primary raters.";
     next.textContent = open.length
-      ? "Annotator 2 continues with the first open pack."
+      ? "Sign in to open the progress page."
       : "Open Status to review the three packs.";
   }).catch(() => {
     lede.textContent = "Could not read the vote files. The packs are still linked above.";

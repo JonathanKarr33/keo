@@ -187,6 +187,122 @@ def copy_with_relations_stripped(graph: nx.Graph, blank: str = "related_to") -> 
     return stripped
 
 
+# Fact and reasoning items on GraphRAG-Bench medical. Not the aviation rubric.
+# The judge sees the question, the candidate, and the reference answer.
+# These five scores are not pooled with Global Perspective or the other aviation criteria.
+MEDICAL_CRITERIA = (
+    "Coverage",
+    "Consistency",
+    "Directness",
+    "Specificity",
+    "Restraint",
+)
+
+MEDICAL_ANCHORS: Dict[str, Dict[int, str]] = {
+    "Coverage": {
+        1: "None of the reference facts are in the candidate.",
+        2: "One minor fragment of the reference is present.",
+        3: "About half of the reference facts are present.",
+        4: "Most reference facts are present and one is missing.",
+        5: "The reference facts are present, including the qualifiers.",
+    },
+    "Consistency": {
+        1: "The candidate contradicts a reference fact.",
+        2: "The candidate conflicts with a qualifier in the reference.",
+        3: "No direct contradiction, but a reference fact is distorted.",
+        4: "Compatible with the reference. Wording may differ.",
+        5: "No conflict with the reference.",
+    },
+    "Directness": {
+        1: "The candidate answers a different question.",
+        2: "The candidate stays on a nearby topic and misses the question.",
+        3: "The candidate answers the question and then drifts.",
+        4: "The candidate answers the question with little extra.",
+        5: "The candidate answers the question asked and stops.",
+    },
+    "Specificity": {
+        1: "Names, numbers, and frequencies in the reference are all dropped.",
+        2: "One specific from the reference is kept and the rest are dropped.",
+        3: "Some specifics are kept and others are replaced by generics.",
+        4: "The reference specifics are kept, with one generic substitution.",
+        5: "The names, numbers, and frequencies in the reference are kept.",
+    },
+    "Restraint": {
+        1: "An added claim changes the diagnosis, treatment, or risk.",
+        2: "Several medical claims are added that the reference does not make.",
+        3: "One medical claim is added that the reference does not make.",
+        4: "Added wording does not change the medical claim.",
+        5: "Nothing is added that changes the medical claim.",
+    },
+}
+
+
+def medical_anchor_block() -> str:
+    """Anchors for the medical reference rubric. Not the aviation block."""
+    lines = ["Score anchors (use these, not an impression of fluency):"]
+    for name, levels in MEDICAL_ANCHORS.items():
+        lines.append(f"{name}:")
+        for score in range(1, 6):
+            lines.append(f"  {score} = {levels[score]}")
+    return "\n".join(lines)
+
+
+def empty_medical_scores() -> Dict[str, float]:
+    """Anchors for a blank candidate. No model call, and not a midpoint fill-in.
+
+    Coverage, directness, and specificity are 1 because none of the reference
+    is present. Consistency is 5 because a blank candidate does not contradict
+    the reference. Restraint is 5 because it adds no medical claim.
+    """
+    return {
+        "coverage": 1.0,
+        "consistency": 5.0,
+        "directness": 1.0,
+        "specificity": 1.0,
+        "restraint": 5.0,
+    }
+
+
+def medical_judge_messages(question: str, answer: str, reference: str) -> List[Dict[str, str]]:
+    """Prompt for one medical item. Higher is better on every criterion."""
+    prompt = f"""Score this candidate answer to a medical question. The reference answer states the facts the question asks for.
+
+Question: {question}
+Reference answer: {reference}
+Candidate answer: {answer}
+
+This is a medical question with a short reference. Score only the five criteria below.
+If the candidate answer is empty, still emit all five lines: Coverage 1, Consistency 5, Directness 1, Specificity 1, Restraint 5.
+
+Rate each criterion from 1 to 5. Use the anchors. A fluent candidate that misses the reference does not get a high score. Higher is better on every criterion.
+
+1. COVERAGE: Are the reference facts in the candidate?
+2. CONSISTENCY: Does the candidate avoid contradicting the reference?
+3. DIRECTNESS: Does the candidate answer the question that was asked?
+4. SPECIFICITY: Are the reference names, numbers, and frequencies kept?
+5. RESTRAINT: Does the candidate avoid adding medical claims the reference does not make?
+
+{medical_anchor_block()}
+
+Format each line as the criterion name, a colon, the score, then a short explanation:
+Coverage: [score] - [explanation]
+Consistency: [score] - [explanation]
+Directness: [score] - [explanation]
+Specificity: [score] - [explanation]
+Restraint: [score] - [explanation]
+"""
+    return [
+        {
+            "role": "system",
+            "content": (
+                "You score a medical answer against a short reference. "
+                "Use only Coverage, Consistency, Directness, Specificity, and Restraint."
+            ),
+        },
+        {"role": "user", "content": prompt},
+    ]
+
+
 def holistic_anchor_block() -> str:
     """Text appended to the holistic judge prompt so 1 and 5 are not free choices."""
     lines = ["Score anchors (use these, not an impression of fluency):"]

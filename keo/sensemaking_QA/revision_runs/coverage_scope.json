@@ -1,0 +1,26 @@
+{
+  "chunk_default": "Maintenance_remaining_for_questions.csv",
+  "annotation_loaded": "Aircraft_Annotation_DataFile.csv",
+  "annotation_adds_chunks": false,
+  "remaining_records": 2263,
+  "sampled_records": 500,
+  "sample_files": {
+    "Maintenance_sample_100_01.csv": 100,
+    "Maintenance_sample_100_02.csv": 100,
+    "Maintenance_sample_100_03.csv": 100,
+    "Maintenance_sample_100_04.csv": 100,
+    "Maintenance_sample_100_05.csv": 100
+  },
+  "sample_remaining_overlap": 0,
+  "graph_source_ids": 100,
+  "graph_ids_in_samples": 12,
+  "graph_ids_in_remaining": 88,
+  "graph_ids_by_sample": {
+    "Maintenance_sample_100_01.csv": 3,
+    "Maintenance_sample_100_02.csv": 2,
+    "Maintenance_sample_100_03.csv": 2,
+    "Maintenance_sample_100_04.csv": 0,
+    "Maintenance_sample_100_05.csv": 5
+  },
+  "graph_ids_in_neither": 0
+}

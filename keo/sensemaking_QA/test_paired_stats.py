@@ -25,6 +25,7 @@ from offline_harness import run_suite  # noqa: E402
 from paired_stats import (  # noqa: E402
     CRITERIA,
     OVERALL,
+    compact_vs_reference,
     compare_all,
     format_latex,
     format_text,
@@ -175,6 +176,25 @@ def test_untested_arms_do_not_inflate_the_family():
     print(f"  family_size=1 despite 4 arms; real effect keeps p_holm={real['p_holm']:.4f}")
 
 
+def test_compact_marks_only_holm_detections():
+    ref = synth_scores(40, 2.2, seed=1)
+    arms = {
+        "keo": ref,
+        "chunk_tok": {q: {k: min(5.0, v + 0.8) for k, v in row.items()} for q, row in ref.items()},
+        "keo_shuf": {q: dict(row) for q, row in ref.items()},
+    }
+    out = compare_all(arms, reference="keo", metrics=(OVERALL,), n_boot=400, n_perm=2000, seed=1234)
+    summary = compact_vs_reference(out, seed=1234)
+    assert summary["family_size"] == 1, summary["family_size"]
+    assert summary["arms"]["chunk_tok"]["detected"] is True
+    assert summary["arms"]["keo_shuf"]["detected"] is False
+    assert summary["arms"]["chunk_tok"]["delta"] > 0
+    print(
+        f"  compact: chunk_tok Δ={summary['arms']['chunk_tok']['delta']:+.3f} detected; "
+        "identical shuffle is not"
+    )
+
+
 def test_holm_correction():
     raw = {"a": 0.001, "b": 0.02, "c": 0.04, "d": 0.5}
     adj = holm(raw)
@@ -299,6 +319,7 @@ def main():
         ("constant difference is tested", test_constant_difference_is_tested_not_dismissed),
         ("small-n constant not oversold", test_small_n_constant_difference_is_not_oversold),
         ("untested arms excluded from family", test_untested_arms_do_not_inflate_the_family),
+        ("compact Holm detections", test_compact_marks_only_holm_detections),
         ("holm correction", test_holm_correction),
         ("end to end on judged files", test_end_to_end_on_judged_files),
         ("legacy evaluation layout", test_reads_legacy_layout),

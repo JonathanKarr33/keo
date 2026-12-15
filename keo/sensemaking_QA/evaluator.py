@@ -141,7 +141,7 @@ def judge_workers() -> int:
         workers = int(raw)
     except ValueError:
         return 1
-    return max(1, min(workers, 16))
+    return max(1, min(workers, 18))
 
 
 class JudgeParseError(RuntimeError):
@@ -1005,6 +1005,13 @@ Weaknesses: [areas for improvement]
         called from here. Scores from the two styles are not pooled.
         """
         
+        unanchored = os.getenv("KEO_UNANCHORED") == "1"
+        rate_line = (
+            "Rate this answer on these specialized criteria (1-5 scale)."
+            if unanchored else
+            "Rate this answer on these specialized criteria (1-5 scale). Use the anchors below. A fluent answer that does not meet an anchor does not get that score."
+        )
+        anchors = "" if unanchored else holistic_anchor_block()
         prompt = f"""
 Evaluate this answer to a GLOBAL SENSEMAKING question about aviation maintenance data:
 
@@ -1013,7 +1020,7 @@ Answer: {answer_data.get('answer', '')}
 
 Global sensemaking questions require synthesis across entire datasets to identify overarching themes and patterns.
 
-Rate this answer on these specialized criteria (1-5 scale). Use the anchors below. A fluent answer that does not meet an anchor does not get that score.
+{rate_line}
 
 1. GLOBAL PERSPECTIVE: Does the answer demonstrate understanding of dataset-wide patterns?
 2. THEME IDENTIFICATION: Are major themes and patterns clearly identified?
@@ -1021,7 +1028,7 @@ Rate this answer on these specialized criteria (1-5 scale). Use the anchors belo
 4. STRATEGIC VALUE: Does it provide insights useful for high-level decision making?
 5. PATTERN RECOGNITION: Are complex relationships and dependencies identified?
 
-{holistic_anchor_block()}
+{anchors}
 
 For each criterion, provide score and explanation.
 
@@ -1054,7 +1061,8 @@ Global Sensemaking Assessment: [overall evaluation of global capability]
             'global_metrics': global_scores,
             'evaluation_text': evaluation_text,
             'evaluator_model': self.model,
-            'evaluator_model_exact': self.exact_model_id()
+            'evaluator_model_exact': self.exact_model_id(),
+            'unanchored': unanchored,
         }
     
     def evaluate_action_specific_answers(self,

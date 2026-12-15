@@ -10,10 +10,13 @@
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body class="page-login">
-  <header class="site-header">
+  <header class="site-header dark">
     <a class="brand" href="index.html">KEO</a>
     <nav>
+      <a href="home.html">Home</a>
       <a href="index.html" aria-current="page">Sign in</a>
+      <a href="sourcecheck.html">Claims</a>
+      <a href="omission.html">Omissions</a>
       <a href="rate.html">Pairs</a>
       <a href="e4b.html">E4B</a>
       <a href="severity.html">Severity</a>
@@ -30,9 +33,11 @@
         Loading what each rater has finished.
       </p>
       <div class="feature-grid">
-        <a class="feature done" href="rate.html"><span class="f-ico">1</span><div><strong>Answer pairs <span class="tag" id="tag-pairs">Pairs</span></strong><p id="blurb-pairs">40 blind pairs.</p></div></a>
-        <a class="feature now" href="severity.html"><span class="f-ico">2</span><div><strong>Severity <span class="tag" id="tag-sev">Severity</span></strong><p id="blurb-sev">100 triples. No prior class is shown.</p></div></a>
-        <a class="feature now" href="e4b.html"><span class="f-ico">3</span><div><strong>E4B disagreements <span class="tag" id="tag-e4b">E4B</span></strong><p id="blurb-e4b">17 blind pairs.</p></div></a>
+        <a class="feature now" href="sourcecheck.html"><span class="f-ico">1</span><div><strong>Claim source check <span class="tag" id="tag-src">Claims</span></strong><p id="blurb-src">Does the given text state this claim? No model label is shown.</p></div></a>
+        <a class="feature now" href="omission.html"><span class="f-ico">2</span><div><strong>Omissions <span class="tag" id="tag-omit">Omissions</span></strong><p id="blurb-omit">Same record lines for both raters. Mark whether A and B say each line.</p></div></a>
+        <a class="feature done" href="rate.html"><span class="f-ico">3</span><div><strong>Answer pairs <span class="tag" id="tag-pairs">Pairs</span></strong><p id="blurb-pairs">40 blind pairs.</p></div></a>
+        <a class="feature now" href="severity.html"><span class="f-ico">4</span><div><strong>Severity <span class="tag" id="tag-sev">Severity</span></strong><p id="blurb-sev">100 triples. No prior class is shown.</p></div></a>
+        <a class="feature now" href="e4b.html"><span class="f-ico">5</span><div><strong>E4B disagreements <span class="tag" id="tag-e4b">E4B</span></strong><p id="blurb-e4b">17 blind pairs.</p></div></a>
       </div>
     </section>
 

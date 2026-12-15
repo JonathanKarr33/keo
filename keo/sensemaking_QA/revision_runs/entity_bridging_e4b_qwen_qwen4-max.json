@@ -1,0 +1,42 @@
+{
+  "stack": "e4b",
+  "judge": "qwen_qwen4-max",
+  "sets": {
+    "graph_unsupported": {
+      "n_claims": 834,
+      "share_naming_any_path_entity": 0.285,
+      "share_bridging_two_or_more": 0.06
+    },
+    "graph_supported": {
+      "n_claims": 203,
+      "share_naming_any_path_entity": 0.606,
+      "share_bridging_two_or_more": 0.365
+    },
+    "chunk_unsupported": {
+      "n_claims": 389,
+      "share_naming_any_path_entity": 0.224,
+      "share_bridging_two_or_more": 0.026
+    },
+    "chunk_supported": {
+      "n_claims": 234,
+      "share_naming_any_path_entity": 0.355,
+      "share_bridging_two_or_more": 0.115
+    }
+  },
+  "graph_minus_chunk_unsupported_naming_entity": {
+    "diff": 0.062,
+    "ci95": [
+      0.015,
+      0.111
+    ],
+    "n_questions": 83
+  },
+  "graph_minus_chunk_unsupported_bridging": {
+    "diff": 0.034,
+    "ci95": [
+      0.01,
+      0.06
+    ],
+    "n_questions": 83
+  }
+}

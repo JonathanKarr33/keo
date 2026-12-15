@@ -38,6 +38,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 
+from site_tasks import OmissionTasks, SiteTasks, _omission_clean
+
 ROOT = Path(__file__).resolve().parent
 RATINGS = ROOT.parent / "ratings"
 BLIND_PATH = RATINGS / "answer_calibration_n40.json"
@@ -53,6 +55,8 @@ SEVERITY_LABELS_CSV = RATINGS / "severity_labels.csv"
 SEVERITY_CONSENSUS = RATINGS / "severity_consensus.json"
 SESSIONS: Dict[str, Dict[str, Any]] = {}
 LOCK = threading.Lock()
+TASKS = SiteTasks(RATINGS)
+OMISSION = OmissionTasks(RATINGS)
 
 PASSWORDS = {"1": "keo", "2": "eok", "3": "adj"}
 PRIMARY = ("1", "2")
@@ -654,6 +658,26 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
 
+        if path == "/api/omission/labels":
+            return self._json(200, {"summary": OMISSION.summary(), "rows": OMISSION.label_rows()})
+
+        if path in ("/api/source/labels", "/api/risk/labels"):
+            task = "source_check" if path.startswith("/api/source") else "risk"
+            return self._json(200, {"summary": TASKS.summary(task), "rows": TASKS.label_rows(task)})
+
+        if path == "/api/omission/items":
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            return self._json(200, OMISSION.items_payload(sess["annotator"]))
+
+        if path in ("/api/source/items", "/api/risk/items"):
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            task = "source_check" if path.startswith("/api/source") else "risk"
+            return self._json(200, TASKS.items_payload(task, sess["annotator"]))
+
         if path == "/api/me":
             sess = self._session()
             if not sess:
@@ -971,6 +995,38 @@ class Handler(BaseHTTPRequestHandler):
         path = parsed.path
         body = self._read_json()
 
+        if path == "/api/omission/vote":
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            error = OMISSION.record(sess["annotator"], body)
+            if error:
+                return self._json(400, {"error": error})
+            blob = OMISSION.load_votes(sess["annotator"])
+            num = str(body.get("row") if body.get("row") is not None else "")
+            stored = (blob.get("votes") or {}).get(num) or {}
+            n_lines = OMISSION._n_lines(num)
+            return self._json(200, {
+                "ok": True,
+                "complete": _omission_clean(stored, n_lines) is not None,
+                "n_rated": blob.get("n_rated", 0),
+            })
+
+        if path in ("/api/source/vote", "/api/risk/vote"):
+            sess = self._session()
+            if not sess:
+                return self._json(401, {"error": "login required"})
+            task = "source_check" if path.startswith("/api/source") else "risk"
+            error = TASKS.record(task, sess["annotator"], body)
+            if error:
+                return self._json(400, {"error": error})
+            blob = TASKS.load_votes(task, sess["annotator"])
+            return self._json(200, {
+                "ok": True,
+                "n_rated": blob.get("n_rated", 0),
+                "saved_to": str(TASKS._votes_path(task, sess["annotator"])),
+            })
+
         if path == "/api/login":
             who = str(body.get("annotator") or "")
             pw = str(body.get("password") or "")
@@ -1280,6 +1336,7 @@ def main() -> None:
     httpd = ThreadingHTTPServer((args.host, args.port), Handler)
     print(f"KEO preference + severity site: http://{args.host}:{args.port}/")
     print("Annotator 1 / keo  |  Annotator 2 / eok  |  Adjudicator 3 / adj")
+    print("Source check: /sourcecheck.html")
     print("Prefs: /rate.html  ·  E4B disagreements: /e4b.html  ·  Severity: /severity.html")
     print(f"E4B pack: {E4B_BLIND_PATH.name} ({len((_E4B or {}).get('items') or [])} pairs)")
     print(f"Severity pack: {SEVERITY_PACK.name} ({len(load_severity_pack().get('items') or [])} triples)")

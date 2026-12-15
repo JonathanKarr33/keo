@@ -1,0 +1,2863 @@
+{
+  "rubric": "grounded",
+  "style_names": [
+    "Grounded",
+    "Source-card"
+  ],
+  "not_comparable_to": "holistic / Sensemaking (evaluator._evaluate_global_sensemaking_answer)",
+  "answers_file": "/Users/jonathankarr/Documents/keo/keo/sensemaking_QA/revision_runs/grounded_sourcecard/inputs/medical_g31b.json",
+  "field": "graph_shuffled_answer",
+  "judge_model": "claude-haiku-4-5-20251001",
+  "items": [
+    {
+      "question_id": "Medical-bcfc4592",
+      "question": "What surveillance methods are recommended after complete remission of Stage III anal cancer, and how does the frequency of these methods vary?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 2.333333333333333,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.3333333333333333,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 2,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "For Stage III anal cancer in complete remission, DRE and lymph node exams every 3 to 6 months for 5 years are recommended",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The card states this frequency for general surveillance during remission but does not specify Stage III"
+        },
+        {
+          "text": "For Stage III anal cancer in complete remission, anoscopy every 6 to 12 months for 3 years is recommended",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The card states this frequency for general surveillance during remission but does not specify Stage III"
+        },
+        {
+          "text": "Imaging (CT of the chest, abdomen, and pelvis with contrast) every year for 3 years is recommended for Stage III anal cancer in complete remission",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card explicitly states 'Yearly imaging for 3 years is also recommended for stage II and III anal cancers' and specifies CT of chest, abdomen, and pelvis"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"For Stage III anal cancer in complete remission, DRE and lymph node exams every 3 to 6 months for 5 years are recommended\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The card states this frequency for general surveillance during remission but does not specify Stage III\"\n    },\n    {\n      \"text\": \"For Stage III anal cancer in complete remission, anoscopy every 6 to 12 months for 3 years is recommended\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The card states this frequency for general surveillance during remission but does not specify Stage III\"\n    },\n    {\n      \"text\": \"Imaging (CT of the chest, abdomen, and pelvis with contrast) every year for 3 years is recommended for Stage III anal cancer in complete remission\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card explicitly states 'Yearly imaging for 3 years is also recommended for stage II and III anal cancers' and specifies CT of chest, abdomen, and pelvis\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question by providing surveillance methods and their frequencies for Stage III anal cancer\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses all relevant source statements about surveillance methods and frequencies without padding with unrelated content\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Actions are concrete and actionable, but DRE and anoscopy recommendations are not explicitly tied to Stage III in the source card\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-7c1c087a",
+      "question": "How does the presence of serosa impact the potential for cancer to spread outside the gallbladder or bile duct?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information about how the presence of serosa impacts the potential for cancer to spread outside the gallbladder or bile duct.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source discusses serosa and cancer spread through tissue layers for colon, stomach, and esophagus cancers, but never mentions gallbladder or bile duct specifically."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information about how the presence of serosa impacts the potential for cancer to spread outside the gallbladder or bile duct.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source discusses serosa and cancer spread through tissue layers for colon, stomach, and esophagus cancers, but never mentions gallbladder or bile duct specifically.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer acknowledges the question's topic but responds to a meta-question about source coverage rather than attempting to address the original question.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses no statements from the source; it makes only a negative observation about the source's scope.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes only a meta-claim about source omission and provides no concrete information, causes, or actions tied to source statements.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-c2ead218",
+      "question": "Which abnormal blood counts and genetic findings together support a diagnosis of CML?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.6666666666666665,
+        "relevance": 3.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.6666666666666666,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding abnormal blood counts",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The card does not state information about what it contains or lacks"
+        },
+        {
+          "text": "Philadelphia chromosome (Ph) is required for a diagnosis of CML",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states if you do not have the Ph chromosome or BCR::ABL1 gene, you do not have CML"
+        },
+        {
+          "text": "BCR::ABL1 gene is required for a diagnosis of CML",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states if you do not have the Ph chromosome or BCR::ABL1 gene, you do not have CML"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding abnormal blood counts\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The card does not state information about what it contains or lacks\"\n    },\n    {\n      \"text\": \"Philadelphia chromosome (Ph) is required for a diagnosis of CML\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states if you do not have the Ph chromosome or BCR::ABL1 gene, you do not have CML\"\n    },\n    {\n      \"text\": \"BCR::ABL1 gene is required for a diagnosis of CML\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states if you do not have the Ph chromosome or BCR::ABL1 gene, you do not have CML\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks for abnormal blood counts and genetic findings together, but the answer provides only genetic findings\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"Most relevant source statements about CML genetic requirements are used; additional supporting details like BCR::ABL1 not appearing in normal cells are omitted\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The genetic markers identified are concrete and tied to source statements, though the answer fails to address the blood count component of the question\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-1ab31cd8",
+      "question": "What combination of findings would support a diagnosis of blastic plasmacytoid dendritic cell neoplasm (BPDCN)?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.0,
+        "relevance": 2.0,
+        "coverage": 4.0,
+        "specificity": 2.0
+      },
+      "support_rate": 0.5,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The source does not contain information regarding the specific combination of findings that would support a diagnosis of BPDCN",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not state diagnostic findings or criteria for BPDCN, only mentions the condition as a suspected subtype."
+        },
+        {
+          "text": "A lymph node biopsy or a skin lesion biopsy might be performed if BPDCN is suspected",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source directly states: 'If the blastic plasmacytoid dendritic cell neoplasm (BPDCN) subtype of AML is suspected, you might also have a lymph node biopsy or a skin lesion biopsy.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The source does not contain information regarding the specific combination of findings that would support a diagnosis of BPDCN\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not state diagnostic findings or criteria for BPDCN, only mentions the condition as a suspected subtype.\"\n    },\n    {\n      \"text\": \"A lymph node biopsy or a skin lesion biopsy might be performed if BPDCN is suspected\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source directly states: 'If the blastic plasmacytoid dendritic cell neoplasm (BPDCN) subtype of AML is suspected, you might also have a lymph node biopsy or a skin lesion biopsy.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer shares the topic but cannot provide the diagnostic findings requested; it shifts to stating what diagnostic procedures might be performed rather than what findings support diagnosis.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer uses the main BPDCN-related statement available in the source and appropriately does not fabricate diagnostic criteria that are absent.\"\n  },\n  \"specificity\": {\n    \"score\": 2,\n    \"because\": \"The answer mentions a concrete diagnostic action (biopsy) but this addresses when BPDCN is suspected, not what findings would establish the diagnosis that the question asks for.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-6624a28a",
+      "question": "How is clinical stage of throat cancer determined prior to treatment?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 3.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Clinical stage is determined by imaging and biopsy results",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'In mouth cancer, the clinical stage is based on imaging and biopsy results'"
+        },
+        {
+          "text": "These tests are performed before any treatment as part of an initial diagnosis",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'These tests are done before any treatment as part of an initial diagnosis'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Clinical stage is determined by imaging and biopsy results\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'In mouth cancer, the clinical stage is based on imaging and biopsy results'\"\n    },\n    {\n      \"text\": \"These tests are performed before any treatment as part of an initial diagnosis\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'These tests are done before any treatment as part of an initial diagnosis'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses how clinical stage is determined prior to treatment by naming the specific methods and their timing\"\n  },\n  \"coverage\": {\n    \"score\": 3,\n    \"because\": \"The answer uses the source's statement about imaging and biopsy for clinical stage determination, but omits the source's information about TNM scores and p16 status as other bases for staging\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer specifies concrete diagnostic methods (imaging and biopsy) and their temporal relation to treatment, each tied to source statements\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-68ea8206",
+      "question": "What is the relationship between Pap smear screening and the detection of cervical dysplasia and cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 4.0,
+        "coverage": 3.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Cervical cancer screening involves scraping cells from the cervix and testing them for cancer and cell changes that may lead to cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states this exact procedure, though it additionally mentions HPV testing"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\"text\": \"Cervical cancer screening involves scraping cells from the cervix and testing them for cancer and cell changes that may lead to cancer\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"The source states this exact procedure, though it additionally mentions HPV testing\"}\n  ],\n  \"relevance\": {\"score\": 4, \"because\": \"The answer describes the screening process and what it detects (cancer and dysplasia), implicitly establishing the relationship between screening and detection, but does not explicitly state this relationship\"},\n  \"coverage\": {\"score\": 3, \"because\": \"The main statement about the screening process is used, but other relevant card statements about alternative names (Pap test/cytology), test types (HPV/Pap co-test), and limitations are omitted\"},\n  \"specificity\": {\"score\": 4, \"because\": \"Concrete procedural steps (scraping and testing) are described and tied to the source statement\"}\n}"
+    },
+    {
+      "question_id": "Medical-e54f3250",
+      "question": "What are the roles of immunotherapy agents in systemic therapy for advanced bladder cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 4.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Immunotherapy is a type of systemic therapy that uses the body's immune system to find and destroy cancer cells",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states immunotherapy is one of the most common types of systemic therapy for bladder cancer that uses the immune system to find and destroy cancer cells."
+        },
+        {
+          "text": "Checkpoint inhibitors are one type of immunotherapy used to treat bladder cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states that checkpoint inhibitors are one type of immunotherapy used to treat bladder cancer."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Immunotherapy is a type of systemic therapy that uses the body's immune system to find and destroy cancer cells\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states immunotherapy is one of the most common types of systemic therapy for bladder cancer that uses the immune system to find and destroy cancer cells.\"\n    },\n    {\n      \"text\": \"Checkpoint inhibitors are one type of immunotherapy used to treat bladder cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states that checkpoint inhibitors are one type of immunotherapy used to treat bladder cancer.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"The answer identifies roles of immunotherapy agents but lacks specificity to advanced bladder cancer and may not comprehensively cover all roles.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer uses the main source statements about immunotherapy definition and checkpoint inhibitors but omits contextual information about immunotherapy's prevalence among systemic therapies.\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"Concrete information about immune mechanism and checkpoint inhibitors appears and is tied to the source, but lacks detailed information about specific roles in advanced bladder cancer treatment.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-2045d4e4",
+      "question": "Which diagnostic approach is shared among all adrenal tumor types and why is it important?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "All adrenal tumors are often found through an imaging test such as a CT or MRI scan performed for another reason",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states 'Adrenal tumors often do not cause symptoms and are found through an imaging test such as a CT or MRI scan performed for another reason.'"
+        },
+        {
+          "text": "They often do not cause symptoms",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source directly states 'Adrenal tumors often do not cause symptoms.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"All adrenal tumors are often found through an imaging test such as a CT or MRI scan performed for another reason\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states 'Adrenal tumors often do not cause symptoms and are found through an imaging test such as a CT or MRI scan performed for another reason.'\"\n    },\n    {\n      \"text\": \"They often do not cause symptoms\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source directly states 'Adrenal tumors often do not cause symptoms.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer identifies the diagnostic approach but does not explain why this approach is important, leaving a major part of the question unanswered.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The primary relevant statements about finding adrenal tumors through incidental imaging are used; additional supporting details about benign tumors and prevalence are omitted.\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"The diagnostic approach is specific and tied to the source, but no explanation of clinical importance is provided despite the question asking for it.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-2a5688d0",
+      "question": "What are the main imaging modalities used in the diagnosis and surveillance of bladder cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 4,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "CT is used as an imaging modality for bladder cancer diagnosis and surveillance",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Initial imaging may include CT'"
+        },
+        {
+          "text": "MRI is used as an imaging modality for bladder cancer diagnosis and surveillance",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Initial imaging may include...MRI'"
+        },
+        {
+          "text": "PET is used as an imaging modality for bladder cancer diagnosis and surveillance",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Initial imaging may include...PET'"
+        },
+        {
+          "text": "Transvaginal ultrasound is used as an imaging modality for bladder cancer diagnosis and surveillance",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Initial imaging may include...transvaginal ultrasound'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"CT is used as an imaging modality for bladder cancer diagnosis and surveillance\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Initial imaging may include CT'\"\n    },\n    {\n      \"text\": \"MRI is used as an imaging modality for bladder cancer diagnosis and surveillance\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Initial imaging may include...MRI'\"\n    },\n    {\n      \"text\": \"PET is used as an imaging modality for bladder cancer diagnosis and surveillance\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Initial imaging may include...PET'\"\n    },\n    {\n      \"text\": \"Transvaginal ultrasound is used as an imaging modality for bladder cancer diagnosis and surveillance\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Initial imaging may include...transvaginal ultrasound'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question about main imaging modalities for bladder cancer diagnosis and surveillance.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer uses the primary statement on initial imaging modalities but omits bone scans and urograms also mentioned in the source.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Each imaging modality is concrete and tied to source statements, though the answer does not detail how to perform or sequence these tests.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-8b16a7bd",
+      "question": "What is the rationale for targeting BCR::ABL1 protein activity in CML treatment?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "BCR::ABL1 protein leads to uncontrolled blood cell growth",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'The BCR::ABL1 gene makes a new protein that leads to uncontrolled blood cell growth.'"
+        },
+        {
+          "text": "This uncontrolled growth ultimately leads to CML",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'This growth ultimately leads to CML.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"BCR::ABL1 protein leads to uncontrolled blood cell growth\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'The BCR::ABL1 gene makes a new protein that leads to uncontrolled blood cell growth.'\"\n    },\n    {\n      \"text\": \"This uncontrolled growth ultimately leads to CML\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'This growth ultimately leads to CML.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question by explaining the rationale: the protein's pathological function provides the logical basis for targeting it.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"Both core relevant source statements about BCR::ABL1's effects are used, and the answer contains no padding from unrelated themes.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer identifies concrete causal factors (protein causes uncontrolled growth, leading to disease), each tied to source statements, though it is explanatory rather than procedurally actionable.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-c69c2732",
+      "question": "What follow-up strategy is recommended for a patient treated for BCC on the neck, and why?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 3.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the recommended follow-up strategy for a patient treated for BCC on the neck",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not explicitly state this negative claim; it simply omits any mention of BCC follow-up strategy"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the recommended follow-up strategy for a patient treated for BCC on the neck\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not explicitly state this negative claim; it simply omits any mention of BCC follow-up strategy\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer acknowledges the question's topic but does not provide the requested follow-up strategy\u2014it only explains why the source cannot answer it\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source card contains no statements relevant to BCC follow-up strategy, so no relevant content can be cited\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no actionable steps, specific causes, or concrete information tied to any source statement\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-04e9f25b",
+      "question": "Which imaging modalities are used both for staging and surveillance in cervical cancer management?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "CT is used for both staging and surveillance in cervical cancer management",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 mentions 'Initial imaging may include CT' for staging and 'a CT with contrast is also a recommended option' for surveillance"
+        },
+        {
+          "text": "MRI is used for both staging and surveillance in cervical cancer management",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 mentions 'Initial imaging may include MRI' for staging and 'a pelvic MRI with contrast' for surveillance"
+        },
+        {
+          "text": "PET is used for both staging and surveillance in cervical cancer management",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 mentions 'Initial imaging may include PET' for staging and 'An FDG-PET/CT scan is preferred' for surveillance"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"CT is used for both staging and surveillance in cervical cancer management\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 mentions 'Initial imaging may include CT' for staging and 'a CT with contrast is also a recommended option' for surveillance\"\n    },\n    {\n      \"text\": \"MRI is used for both staging and surveillance in cervical cancer management\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 mentions 'Initial imaging may include MRI' for staging and 'a pelvic MRI with contrast' for surveillance\"\n    },\n    {\n      \"text\": \"PET is used for both staging and surveillance in cervical cancer management\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 mentions 'Initial imaging may include PET' for staging and 'An FDG-PET/CT scan is preferred' for surveillance\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly identifies which specific imaging modalities are used for both staging and surveillance, fully addressing the question asked\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"All relevant source statements about CT, MRI, and PET for both purposes are reflected; transvaginal ultrasound mentioned only for staging is correctly excluded\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"Three specific imaging modalities are identified, each tied to source-card statements, and a clinician could act on this information by ordering these tests\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-0be2176d",
+      "question": "Why might a patient with FR\u03b1-positive platinum-resistant ovarian cancer be treated with mirvetuximab soravtansine-gynx?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain the answer",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card contains no information about mirvetuximab soravtansine-gynx, FR\u03b1 targeting, or the therapeutic rationale for its use in ovarian cancer."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain the answer\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card contains no information about mirvetuximab soravtansine-gynx, FR\u03b1 targeting, or the therapeutic rationale for its use in ovarian cancer.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question asking why the patient would be treated with this drug; it declines to answer.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"No statements from the source card are used to construct an answer, as the response provides no medical information.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no concrete mechanism, rationale, or medical reasoning tied to any source statement.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-a660735d",
+      "question": "Why might a patient with pediatric-type follicular lymphoma present differently from an adult with classic FL?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided text does not contain information regarding why a patient with pediatric-type follicular lymphoma might present differently from an adult with classic FL.",
+          "label": "not_in_source",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card does not state this meta-claim; it neither discusses pediatric-type FL nor compares presentations between pediatric and adult forms."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided text does not contain information regarding why a patient with pediatric-type follicular lymphoma might present differently from an adult with classic FL.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card does not state this meta-claim; it neither discusses pediatric-type FL nor compares presentations between pediatric and adult forms.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question asked; it explains that the information is unavailable rather than answering why presentations might differ.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"No statements in the source card bear on differences between pediatric-type and adult follicular lymphoma presentations.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides only a generic statement about source limitations without concrete medical content tied to the source.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-1e1b5f1d",
+      "question": "What diagnostic procedures are necessary to confirm follicular lymphoma and why are multiple methods required?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.0,
+        "relevance": 3.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.5,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The diagnostic procedures for follicular lymphoma include blood tests, biopsy, immunophenotyping, testing for FL biomarkers and genetic changes, imaging tests, and heart tests",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists all six procedures in the diagnostic section."
+        },
+        {
+          "text": "The text does not explain why multiple methods are required",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source does not explicitly state this meta-claim about what it lacks; while it lists procedures, it provides no explanation for why multiple diagnostic methods are needed."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The diagnostic procedures for follicular lymphoma include blood tests, biopsy, immunophenotyping, testing for FL biomarkers and genetic changes, imaging tests, and heart tests\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly lists all six procedures in the diagnostic section.\"\n    },\n    {\n      \"text\": \"The text does not explain why multiple methods are required\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source does not explicitly state this meta-claim about what it lacks; while it lists procedures, it provides no explanation for why multiple diagnostic methods are needed.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer fully addresses what diagnostic procedures are necessary but does not answer why multiple methods are required, leaving a major part of the question unanswered.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"All six diagnostic procedures mentioned in the source are used, but the source's statement that accurate testing is essential is not leveraged to partially address the 'why multiple methods' question.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Each procedure is concrete and tied to the source, forming an actionable diagnostic checklist, though the clinical rationale for why each test is performed is not provided.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-0cba5d0a",
+      "question": "What are the main risk factors and considerations for breast cancer prevention and patient counseling?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 1,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the main risk factors and considerations for breast cancer prevention and patient counseling.",
+          "label": "contradicted",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card defines risk factors, states breast cancer occurs more frequently in persons assigned female at birth, and references early detection screening and patient guidelines."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the main risk factors and considerations for breast cancer prevention and patient counseling.\",\n      \"label\": \"contradicted\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card defines risk factors, states breast cancer occurs more frequently in persons assigned female at birth, and references early detection screening and patient guidelines.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question by incorrectly claiming the information is unavailable when relevant source content exists.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"None of the source card statements about risk factors, disease frequency differences, early detection, or screening are cited or used.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no concrete risk factors, prevention strategies, or counseling considerations tied to any source statement.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-31dd8ffb",
+      "question": "What are the main diagnostic methods used for primary bone cancer and what types of tests are included in the diagnostic process?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 2.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "A diagnosis of primary bone cancer is confirmed using a core needle or surgical biopsy.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states exactly this: 'A diagnosis of bone cancer is confirmed using a core needle or surgical biopsy.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"A diagnosis of primary bone cancer is confirmed using a core needle or surgical biopsy.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states exactly this: 'A diagnosis of bone cancer is confirmed using a core needle or surgical biopsy.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer addresses only how diagnosis is confirmed through biopsy, but does not address the broader question about main diagnostic methods (plural) or the types of tests included in the diagnostic process.\"\n  },\n  \"coverage\": {\n    \"score\": 2,\n    \"because\": \"The source card indicates 'Accurate testing is needed to diagnose and treat primary bone cancer' and mentions an overview of 'possible tests you might receive,' but the answer uses only the biopsy statement while omitting reference to other tests.\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"The answer provides concrete biopsy methods tied to the source, but only addresses one diagnostic component; the question asks for main methods (plural) and types of tests, which the answer only partially fulfills.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-ee0d07fe",
+      "question": "How do primary and secondary bone cancers differ in origin and classification?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Primary bone cancers are those that start in the bone",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states: 'Cancers that start in the bone are called primary bone cancers.'"
+        },
+        {
+          "text": "Secondary bone malignancies (or metastatic cancer) start in another part of the body, such as the lungs, breast, or kidney, and travel to the bones",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states: 'Bone cancers that start in another part of the body (such as the breast, lungs, or kidney) and travel to the bones are called secondary bone malignancies or metastatic cancer.'"
+        },
+        {
+          "text": "Most primary bone cancers are classified as sarcomas",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source directly states: 'Most primary bone cancers are sarcomas.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Primary bone cancers are those that start in the bone\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states: 'Cancers that start in the bone are called primary bone cancers.'\"\n    },\n    {\n      \"text\": \"Secondary bone malignancies (or metastatic cancer) start in another part of the body, such as the lungs, breast, or kidney, and travel to the bones\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states: 'Bone cancers that start in another part of the body (such as the breast, lungs, or kidney) and travel to the bones are called secondary bone malignancies or metastatic cancer.'\"\n    },\n    {\n      \"text\": \"Most primary bone cancers are classified as sarcomas\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source directly states: 'Most primary bone cancers are sarcomas.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question by explaining the origin differences (primary starts in bone vs. secondary starts elsewhere) and classification of primary bone cancers (sarcomas).\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer uses the core relevant statements about origin and classification but omits that metastatic cancers 'behave very differently from primary bone cancers,' which addresses the differences aspect of the question.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Each claim is concrete and tied to a source-card statement, with specific examples provided (lungs, breast, kidney), though the answer remains introductory in scope.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-17444c2c",
+      "question": "What are the major risk factors and genetic syndromes associated with cutaneous squamous cell carcinoma (CSCC)?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 1,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the major risk factors and genetic syndromes associated with cutaneous squamous cell carcinoma (CSCC).",
+          "label": "contradicted",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly mentions genetic syndromes ('NCCN recommends that people with these or other genetic syndromes should be referred to a cancer center') and risk factors ('The risk level or category for skin cancer is usually based on the highest risk factor found. The following factors are used to determine your risk level. Location and size')."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the major risk factors and genetic syndromes associated with cutaneous squamous cell carcinoma (CSCC).\",\n      \"label\": \"contradicted\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card explicitly mentions genetic syndromes ('NCCN recommends that people with these or other genetic syndromes should be referred to a cancer center') and risk factors ('The risk level or category for skin cancer is usually based on the highest risk factor found. The following factors are used to determine your risk level. Location and size').\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The question asks for information about risk factors and genetic syndromes, but the answer declines to provide information rather than answering what is available in the source.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source card contains relevant statements about genetic syndromes and risk factors, but the answer uses none of these available statements.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes only a meta-claim about source content rather than concrete statements tied to the card.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-904ab164",
+      "question": "What fertility preservation options are available to patients undergoing rectal cancer treatment?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided text does not contain information regarding fertility preservation options specifically for rectal cancer treatment",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card provides general fertility preservation information but does not specifically address fertility preservation for rectal cancer treatment"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided text does not contain information regarding fertility preservation options specifically for rectal cancer treatment\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card provides general fertility preservation information but does not specifically address fertility preservation for rectal cancer treatment\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question asked; it only states that information is unavailable rather than providing any fertility preservation information from the source\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the general fertility preservation statements available in the source card\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no actionable information or guidance related to fertility preservation\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-b1ec8b7e",
+      "question": "What diagnostic methods and histopathological features are essential for identifying mediastinal gray zone lymphoma (MGZL)?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 2.0,
+        "specificity": 2.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "An expert hematopathologist review is essential to confirm the diagnosis of mediastinal gray zone lymphoma",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly states this exact claim about expert hematopathologist review being essential to confirm MGZL diagnosis"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"An expert hematopathologist review is essential to confirm the diagnosis of mediastinal gray zone lymphoma\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card explicitly states this exact claim about expert hematopathologist review being essential to confirm MGZL diagnosis\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer addresses only diagnostic confirmation approach but omits the specific diagnostic methods and histopathological features requested in the question\"\n  },\n  \"coverage\": {\n    \"score\": 2,\n    \"because\": \"One relevant statement is used; the card's statement that MGZL has overlapping features with PMBL and HL is ignored, which bears on histopathological identification\"\n  },\n  \"specificity\": {\n    \"score\": 2,\n    \"because\": \"The answer provides no concrete diagnostic methods or histopathological features; it only recommends expert consultation without describing what identifies MGZL\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-3c58f2c2",
+      "question": "What are the key differences in presentation and management between B-cell ALL and T-cell ALL in children?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.6666666666666665,
+        "relevance": 3.0,
+        "coverage": 3.0,
+        "specificity": 3.0
+      },
+      "support_rate": 0.6666666666666666,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "B-ALL is more common than T-ALL",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states 'B-ALL is more common than T-ALL'"
+        },
+        {
+          "text": "Treatment options for T-ALL include chemotherapy or a clinical trial",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states 'Treatment options include a clinical trial or chemotherapy' for T-ALL"
+        },
+        {
+          "text": "The context does not provide further details regarding the differences in presentation or management",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source does not explicitly state its own limitations or what information it lacks"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"B-ALL is more common than T-ALL\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states 'B-ALL is more common than T-ALL'\"\n    },\n    {\n      \"text\": \"Treatment options for T-ALL include chemotherapy or a clinical trial\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states 'Treatment options include a clinical trial or chemotherapy' for T-ALL\"\n    },\n    {\n      \"text\": \"The context does not provide further details regarding the differences in presentation or management\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source does not explicitly state its own limitations or what information it lacks\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks for presentation and management differences, but the answer only provides epidemiology and minimal treatment information, leaving differences in clinical presentation and comprehensive management strategies largely unanswered\"\n  },\n  \"coverage\": {\n    \"score\": 3,\n    \"because\": \"The answer uses some relevant source statements but omits the source's discussion of Burkitt leukemia being treated differently from other B-ALLs, which is directly relevant to management differences\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"While treatment options are mentioned and tied to the source, the information is too general for clinical action; a clinician would need specific criteria to select between chemotherapy and clinical trial or to differentiate based on presentation\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-97d64c1f",
+      "question": "What is the clinical significance of tumor grade in breast cancer, and how is it assessed?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 7,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Tumor grade is a rating used to estimate how fast the cancer is expected to grow and spread",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'The tumor grade is a rating of how fast your doctors expect the cancer to grow and spread'"
+        },
+        {
+          "text": "Low grade indicates slow growth",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Cancer grade is either low grade (slow) or high grade (fast)'"
+        },
+        {
+          "text": "High grade indicates fast growth",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Cancer grade is either low grade (slow) or high grade (fast)'"
+        },
+        {
+          "text": "It is assessed by a pathologist",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'a sample of your tumor will be studied in a laboratory by a pathologist'"
+        },
+        {
+          "text": "The pathologist examines a tumor sample under a microscope",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states grade is 'based on how different the tumor cells look compared to normal cells under a microscope'"
+        },
+        {
+          "text": "The pathologist compares the cancer cells to normal cells",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states 'The pathologist will compare the cancer cells to normal cells'"
+        },
+        {
+          "text": "Cells that look more different result in a higher grade",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'The more different they look, the higher the grade'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Tumor grade is a rating used to estimate how fast the cancer is expected to grow and spread\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'The tumor grade is a rating of how fast your doctors expect the cancer to grow and spread'\"\n    },\n    {\n      \"text\": \"Low grade indicates slow growth\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Cancer grade is either low grade (slow) or high grade (fast)'\"\n    },\n    {\n      \"text\": \"High grade indicates fast growth\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'Cancer grade is either low grade (slow) or high grade (fast)'\"\n    },\n    {\n      \"text\": \"It is assessed by a pathologist\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'a sample of your tumor will be studied in a laboratory by a pathologist'\"\n    },\n    {\n      \"text\": \"The pathologist examines a tumor sample under a microscope\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states grade is 'based on how different the tumor cells look compared to normal cells under a microscope'\"\n    },\n    {\n      \"text\": \"The pathologist compares the cancer cells to normal cells\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states 'The pathologist will compare the cancer cells to normal cells'\"\n    },\n    {\n      \"text\": \"Cells that look more different result in a higher grade\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'The more different they look, the higher the grade'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer fully addresses what tumor grade is clinically significant for and explains how it is assessed by pathologists.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"All relevant source-card statements about tumor grade definition, grading scale, and assessment methodology are incorporated without extraneous padding.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Concrete assessment steps are provided (pathologist examines sample, compares cells, appearance differences determine grade) and each is tied to the source, though the description is explanatory rather than actionable.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-e0e8fd6d",
+      "question": "What are the major risk factors and disease locations associated with primary CNS lymphoma?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 6,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Major risk factors for primary CNS lymphoma include immunodeficiency disorders",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Primary CNS lymphoma often have one or more of these risk factors: Having an immunodeficiency disorder'"
+        },
+        {
+          "text": "it is frequently linked to HIV",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card explicitly states 'Primary CNS lymphoma is frequently linked to HIV'"
+        },
+        {
+          "text": "Disease locations include the brain",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states it 'most often affects the brain'"
+        },
+        {
+          "text": "Disease locations include the spinal cord",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states it 'can also occur in the spinal cord'"
+        },
+        {
+          "text": "Disease locations include cerebrospinal fluid (CSF)",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card explicitly lists 'cerebrospinal fluid (CSF)' as a location"
+        },
+        {
+          "text": "Disease locations include the eyes",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card explicitly lists 'the eyes' as a location"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Major risk factors for primary CNS lymphoma include immunodeficiency disorders\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Primary CNS lymphoma often have one or more of these risk factors: Having an immunodeficiency disorder'\"\n    },\n    {\n      \"text\": \"it is frequently linked to HIV\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card explicitly states 'Primary CNS lymphoma is frequently linked to HIV'\"\n    },\n    {\n      \"text\": \"Disease locations include the brain\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states it 'most often affects the brain'\"\n    },\n    {\n      \"text\": \"Disease locations include the spinal cord\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states it 'can also occur in the spinal cord'\"\n    },\n    {\n      \"text\": \"Disease locations include cerebrospinal fluid (CSF)\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card explicitly lists 'cerebrospinal fluid (CSF)' as a location\"\n    },\n    {\n      \"text\": \"Disease locations include the eyes\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card explicitly lists 'the eyes' as a location\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly and completely addresses the question about major risk factors and disease locations for primary CNS lymphoma.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses all relevant statements from the card about risk factors (immunodeficiency, HIV) and disease locations (brain, spinal cord, CSF, eyes) without padding with unsourced themes.\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"Each claim is tied to a specific source-card statement and identifies concrete, clinically actionable risk factors and anatomical locations.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-cd32265c",
+      "question": "How does the presentation and clinical course of pediatric-type follicular lymphoma (PTFL) differ from classic FL?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 4,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Pediatric-type FL usually occurs in children",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source directly states 'Pediatric-type FL (PTFL) usually occurs in children'"
+        },
+        {
+          "text": "Can occur in adults",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'but can also occur in adults'"
+        },
+        {
+          "text": "Often presents with only one enlarged lymph node in the head and neck region",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states 'Usually, only one lymph node is enlarged in the head and neck region'"
+        },
+        {
+          "text": "There might be no symptoms",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source directly states 'there might be no symptoms'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Pediatric-type FL usually occurs in children\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source directly states 'Pediatric-type FL (PTFL) usually occurs in children'\"\n    },\n    {\n      \"text\": \"Can occur in adults\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'but can also occur in adults'\"\n    },\n    {\n      \"text\": \"Often presents with only one enlarged lymph node in the head and neck region\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states 'Usually, only one lymph node is enlarged in the head and neck region'\"\n    },\n    {\n      \"text\": \"There might be no symptoms\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source directly states 'there might be no symptoms'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks how PTFL differs from classic FL, but the answer only describes PTFL presentation without addressing comparison, clinical course, or classic FL features\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"All relevant PTFL statements from the source card are used without padding; the card contains no comparative information about classic FL\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Each claim is concrete and directly tied to source statements about clinical presentation, though clinical course information requested by the question is absent from both answer and source\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-83b86188",
+      "question": "What risk factors and inherited conditions are associated with increased colon cancer risk?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 4.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Having a first-degree relative with colorectal cancer is associated with increased colon cancer risk",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Those with a first-degree relative with colorectal cancer are more likely to have this cancer compared to the average person.'"
+        },
+        {
+          "text": "Lynch syndrome is an inherited condition associated with increased colon cancer risk",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card identifies Lynch syndrome as an inherited cancer syndrome and states 'People born with Lynch syndrome are at high risk of developing colon.'"
+        },
+        {
+          "text": "Familial adenomatous polyposis (FAP) is an inherited condition associated with increased colon cancer risk",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card lists FAP as one of two inherited cancer syndromes that make people more likely to get colon cancer."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Having a first-degree relative with colorectal cancer is associated with increased colon cancer risk\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Those with a first-degree relative with colorectal cancer are more likely to have this cancer compared to the average person.'\"\n    },\n    {\n      \"text\": \"Lynch syndrome is an inherited condition associated with increased colon cancer risk\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card identifies Lynch syndrome as an inherited cancer syndrome and states 'People born with Lynch syndrome are at high risk of developing colon.'\"\n    },\n    {\n      \"text\": \"Familial adenomatous polyposis (FAP) is an inherited condition associated with increased colon cancer risk\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card lists FAP as one of two inherited cancer syndromes that make people more likely to get colon cancer.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question by identifying specific risk factors and inherited conditions associated with increased colon cancer risk.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer covers all specific risk factors and inherited conditions mentioned on the card, though it omits the statement that most colon cancers occur for unknown reasons.\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"Each risk factor and inherited condition mentioned is concrete and tied to specific source-card statements.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-a9f73379",
+      "question": "How does stomach cancer typically spread within and beyond the stomach?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 4,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Stomach cancer starts in the innermost layer and grows outward through the layers of the stomach wall",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states cancer 'arts in the innermost layer and grows outward through the layers of the stomach wall'"
+        },
+        {
+          "text": "It can spread to the lymph nodes or organs near the stomach",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states stomach cancer can spread 'to the lymph nodes or organs near the stomach'"
+        },
+        {
+          "text": "Metastatic stomach cancer spreads to other parts of the body",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states 'Metastatic stomach cancer has spread to other parts of the body'"
+        },
+        {
+          "text": "Most common metastatic sites are the liver, distant lymph nodes, and the abdominal lining (peritoneum)",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source lists 'The most common metastatic sites are the liver, abdominal lining (peritoneum), and distant lymph nodes'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Stomach cancer starts in the innermost layer and grows outward through the layers of the stomach wall\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states cancer 'arts in the innermost layer and grows outward through the layers of the stomach wall'\"\n    },\n    {\n      \"text\": \"It can spread to the lymph nodes or organs near the stomach\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states stomach cancer can spread 'to the lymph nodes or organs near the stomach'\"\n    },\n    {\n      \"text\": \"Metastatic stomach cancer spreads to other parts of the body\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states 'Metastatic stomach cancer has spread to other parts of the body'\"\n    },\n    {\n      \"text\": \"Most common metastatic sites are the liver, distant lymph nodes, and the abdominal lining (peritoneum)\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source lists 'The most common metastatic sites are the liver, abdominal lining (peritoneum), and distant lymph nodes'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer fully addresses the question by describing growth within the stomach, spread to nearby structures, and spread to distant sites\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"All relevant, complete statements from the source regarding spread mechanisms are incorporated\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"The answer provides concrete details about starting location, growth direction, local spread targets, and specific metastatic sites, each tied to source statements\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-84c1024b",
+      "question": "What are the main risk factors and biomarkers associated with anal cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.0,
+        "relevance": 3.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 0.5,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The risk factor most strongly linked with anal cancer is long-term infection with human papillomavirus (HPV).",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "This exact phrase appears multiple times in the source card."
+        },
+        {
+          "text": "The provided text does not mention biomarkers associated with anal cancer.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not state that biomarkers are or are not mentioned; this is an observation about absence of information rather than a source statement."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The risk factor most strongly linked with anal cancer is long-term infection with human papillomavirus (HPV).\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"This exact phrase appears multiple times in the source card.\"\n    },\n    {\n      \"text\": \"The provided text does not mention biomarkers associated with anal cancer.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not state that biomarkers are or are not mentioned; this is an observation about absence of information rather than a source statement.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks for risk factors and biomarkers; risk factors are answered but biomarkers are only noted as absent from the source, leaving a major part of the question unanswered.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The main relevant statement about HPV as the most strongly linked risk factor is used; contextual caveats about some people lacking known risk factors are omitted but most substantive content is covered.\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"One concrete cause (HPV infection) is provided and tied to the source; the biomarker statement is not specific or actionable for a maintainer.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-34be9c71",
+      "question": "What are the common symptoms and risk factors associated with ALL?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the symptoms and risk factors associated with ALL",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not explicitly state anything about its coverage or lack thereof; it simply lacks any mention of ALL"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the symptoms and risk factors associated with ALL\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not explicitly state anything about its coverage or lack thereof; it simply lacks any mention of ALL\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The question asks for specific symptoms and risk factors of ALL, and the answer provides none of this requested information\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source card contains zero statements about ALL, so no relevant statements can be used to answer the question\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes no specific claims about ALL symptoms, risk factors, or any clinical information tied to source statements\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-25d7185d",
+      "question": "How are breast cancer subtypes defined and what are their distinguishing clinical and pathological features?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 5.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Almost all breast cancers are a subtype called carcinomas",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly states 'Almost all breast cancers are a subtype called carcinomas.'"
+        },
+        {
+          "text": "Carcinomas are cancers that start in the cells that line the inner or outer surfaces of the body",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card states 'Carcinomas are cancers that start in the cells that line the inner or outer surfaces of the body.'"
+        },
+        {
+          "text": "The most common types of breast carcinoma are either ductal or lobular",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card states 'The most common types are either ductal or lobular.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Almost all breast cancers are a subtype called carcinomas\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card explicitly states 'Almost all breast cancers are a subtype called carcinomas.'\"\n    },\n    {\n      \"text\": \"Carcinomas are cancers that start in the cells that line the inner or outer surfaces of the body\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card states 'Carcinomas are cancers that start in the cells that line the inner or outer surfaces of the body.'\"\n    },\n    {\n      \"text\": \"The most common types of breast carcinoma are either ductal or lobular\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card states 'The most common types are either ductal or lobular.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks about both how subtypes are defined and their distinguishing clinical and pathological features, but the answer only addresses the former, omitting the latter.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses all available relevant statements from the source card about breast cancer subtype classification and does not pad with unsourced themes.\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"The answer provides concrete type names tied to source statements but lacks the specific clinical and pathological features needed to distinguish ductal from lobular subtypes.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-5b2ade97",
+      "question": "You are a medical oncologist asked to summarize the evidence-based first-line treatment options for metastatic (Stage 4) colon cancer, including biomarker-driven therapy, surgical considerations, and palliative care integration.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding first-line treatment options for metastatic (Stage 4) colon cancer.",
+          "label": "not_in_source",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 discusses anal cancer treatment, not colon cancer; the source does not state anything about colon cancer first-line therapy"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding first-line treatment options for metastatic (Stage 4) colon cancer.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 discusses anal cancer treatment, not colon cancer; the source does not state anything about colon cancer first-line therapy\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question about colon cancer treatment\u2014it only declines to answer\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses no statements from S1, which contains information about platinum-based chemotherapy for metastatic anal cancer\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no concrete information, causes, or actions tied to the source or medical practice\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-9210668e",
+      "question": "Transform the clinical facts on metastatic breast cancer (MBC) into a structured SOAP (Subjective, Objective, Assessment, Plan) progress note for a follow-up visit. Include relevant symptoms, diagnostics, biomarkers, and ongoing management.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 4.714285714285714,
+        "relevance": 4.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.9285714285714286,
+      "counts": {
+        "supported": 13,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 3
+      },
+      "claims": [
+        {
+          "text": "MBC has spread outside the breast and lymph nodes",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Metastatic breast cancer (MBC) has spread outside the breast and lymph nodes.'"
+        },
+        {
+          "text": "Patient may experience distress from cancer diagnosis",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Dealing with a cancer diagnosis can be stressful and may cause further distress.'"
+        },
+        {
+          "text": "Distress is an unpleasant mental, physical, social, or spiritual experience",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card defines distress exactly as 'an unpleasant experience of a mental, physical, social, or spiritual nature.'"
+        },
+        {
+          "text": "Distress can affect feelings, thoughts, and actions",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states distress 'can affect how you feel, think, and act.'"
+        },
+        {
+          "text": "M1 means distant metastasis is found",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'M1 means distant metastasis is found.'"
+        },
+        {
+          "text": "Most common metastasis sites are bone and lung",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'The most common sites for metastasis are bone and lung.'"
+        },
+        {
+          "text": "CEA levels may be monitored",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Monitoring CEA can be helpful.'"
+        },
+        {
+          "text": "CEA is often higher in colon cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'The level of CEA is often higher than normal in people with colon cancer.'"
+        },
+        {
+          "text": "Molecular testing is tumor profiling or sequencing",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states molecular testing is 'sometimes called molecular testing or tumor profiling, tumor sequencing, gene expression profiling, or genomic testing.'"
+        },
+        {
+          "text": "Cancer spreads through lymph or blood to lymph nodes or other parts of body",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card explicitly states 'spread through lymph or blood to lymph nodes or other parts of the body.'"
+        },
+        {
+          "text": "MBC possible when axillary lymph nodes do not have cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'It is possible to have MBC when axillary lymph nodes do not have cancer.'"
+        },
+        {
+          "text": "Staging helps predict prognosis and choose best treatment",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'Staging helps to predict prognosis' and to 'choose the best treatment.'"
+        },
+        {
+          "text": "Information available at NCCN.org/patientguidelines and NCCN Patient Guides app",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The card states 'More information on metastatic breast cancer is available at NCCN.org/patientguidelines and on the NCCN Patient Guides for Cancer app.'"
+        },
+        {
+          "text": "This is a follow-up visit assessment",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The card provides facts about MBC but does not mention follow-up visits or the specific context of a visit assessment."
+        },
+        {
+          "text": "Utilize staging to predict prognosis and choose treatment",
+          "label": "recommendation",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "This is advice grounded in the card's factual statement that staging helps predict prognosis and treatment selection."
+        },
+        {
+          "text": "Perform molecular testing or tumor profiling",
+          "label": "recommendation",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "This is advice grounded in the card's discussion of molecular testing as part of cancer assessment."
+        },
+        {
+          "text": "Provide support for distress through therapists",
+          "label": "recommendation",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "This is advice grounded in the card's statement that 'therapists who can help' with distress from cancer diagnosis."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"MBC has spread outside the breast and lymph nodes\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Metastatic breast cancer (MBC) has spread outside the breast and lymph nodes.'\"\n    },\n    {\n      \"text\": \"Patient may experience distress from cancer diagnosis\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Dealing with a cancer diagnosis can be stressful and may cause further distress.'\"\n    },\n    {\n      \"text\": \"Distress is an unpleasant mental, physical, social, or spiritual experience\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card defines distress exactly as 'an unpleasant experience of a mental, physical, social, or spiritual nature.'\"\n    },\n    {\n      \"text\": \"Distress can affect feelings, thoughts, and actions\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states distress 'can affect how you feel, think, and act.'\"\n    },\n    {\n      \"text\": \"M1 means distant metastasis is found\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'M1 means distant metastasis is found.'\"\n    },\n    {\n      \"text\": \"Most common metastasis sites are bone and lung\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'The most common sites for metastasis are bone and lung.'\"\n    },\n    {\n      \"text\": \"CEA levels may be monitored\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Monitoring CEA can be helpful.'\"\n    },\n    {\n      \"text\": \"CEA is often higher in colon cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'The level of CEA is often higher than normal in people with colon cancer.'\"\n    },\n    {\n      \"text\": \"Molecular testing is tumor profiling or sequencing\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states molecular testing is 'sometimes called molecular testing or tumor profiling, tumor sequencing, gene expression profiling, or genomic testing.'\"\n    },\n    {\n      \"text\": \"Cancer spreads through lymph or blood to lymph nodes or other parts of body\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card explicitly states 'spread through lymph or blood to lymph nodes or other parts of the body.'\"\n    },\n    {\n      \"text\": \"MBC possible when axillary lymph nodes do not have cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'It is possible to have MBC when axillary lymph nodes do not have cancer.'\"\n    },\n    {\n      \"text\": \"Staging helps predict prognosis and choose best treatment\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'Staging helps to predict prognosis' and to 'choose the best treatment.'\"\n    },\n    {\n      \"text\": \"Information available at NCCN.org/patientguidelines and NCCN Patient Guides app\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The card states 'More information on metastatic breast cancer is available at NCCN.org/patientguidelines and on the NCCN Patient Guides for Cancer app.'\"\n    },\n    {\n      \"text\": \"This is a follow-up visit assessment\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The card provides facts about MBC but does not mention follow-up visits or the specific context of a visit assessment.\"\n    },\n    {\n      \"text\": \"Utilize staging to predict prognosis and choose treatment\",\n      \"label\": \"recommendation\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"This is advice grounded in the card's factual statement that staging helps predict prognosis and treatment selection.\"\n    },\n    {\n      \"text\": \"Perform molecular testing or tumor profiling\",\n      \"label\": \"recommendation\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"This is advice grounded in the card's discussion of molecular testing as part of cancer assessment.\"\n    },\n    {\n      \"text\": \"Provide support for distress through therapists\",\n      \"label\": \"recommendation\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"This is advice grounded in the card's statement that 'therapists who can help' with distress from cancer diagnosis.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"The answer addresses the requested SOAP note structure for MBC, though the follow-up visit framing and the structured format are not explicitly grounded in the source card.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"Most relevant source statements are used: MBC definition, metastasis sites, M staging, staging role, molecular testing, CEA, distress, and resources; minor omissions include M0 staging and de novo staging.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Plan items provide concrete, actionable steps (staging, molecular testing, therapist support, resource referral), each tied to source-card statements, though the SOAP structure itself is not sourced.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-9e9cc51b",
+      "question": "You are an oncology nurse tasked with drafting a patient-friendly discharge summary for a person with regional CSCC (lymph node involvement) who has completed surgery and adjuvant radiation. Use the guideline to summarize their diagnosis, treatment, risk factors, and follow-up plan.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.857142857142857,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 0.7142857142857143,
+      "counts": {
+        "supported": 5,
+        "contradicted": 0,
+        "not_in_source": 2,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The diagnosis is regional cutaneous squamous cell carcinoma with lymph node involvement",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source mentions regional CSCC but does not explicitly define it or state lymph node involvement as a defining characteristic"
+        },
+        {
+          "text": "Treatment includes surgery to remove the tumor and nearby lymph nodes",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states: 'The best way to treat regional CSCC is with surgery to remove the tumor and nearby lymph nodes'"
+        },
+        {
+          "text": "Treatment includes radiation therapy",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states: 'Radiation therapy with or without systemic therapy is often given' for regional CSCC"
+        },
+        {
+          "text": "Risk factors for this condition are discussed",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card contains no information about risk factors for regional CSCC"
+        },
+        {
+          "text": "Follow-up includes regular CT scans of the upper body, stomach, and pelvis",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states scans should 'include scans of your upper body, stomach, and pelvis' on 'a regular basis' for regional CSCC patients"
+        },
+        {
+          "text": "CT scans check for signs of cancer in nearby lymph nodes and metastatic disease",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states scans look 'for signs of cancer in nearby lymph nodes or in other parts of your body' and 'check for any metastatic disease'"
+        },
+        {
+          "text": "Follow-up includes physical exams of the head and neck",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states: 'Complete head and neck exam. A physical exam will include the head and neck'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The diagnosis is regional cutaneous squamous cell carcinoma with lymph node involvement\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source mentions regional CSCC but does not explicitly define it or state lymph node involvement as a defining characteristic\"\n    },\n    {\n      \"text\": \"Treatment includes surgery to remove the tumor and nearby lymph nodes\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states: 'The best way to treat regional CSCC is with surgery to remove the tumor and nearby lymph nodes'\"\n    },\n    {\n      \"text\": \"Treatment includes radiation therapy\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states: 'Radiation therapy with or without systemic therapy is often given' for regional CSCC\"\n    },\n    {\n      \"text\": \"Risk factors for this condition are discussed\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card contains no information about risk factors for regional CSCC\"\n    },\n    {\n      \"text\": \"Follow-up includes regular CT scans of the upper body, stomach, and pelvis\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states scans should 'include scans of your upper body, stomach, and pelvis' on 'a regular basis' for regional CSCC patients\"\n    },\n    {\n      \"text\": \"CT scans check for signs of cancer in nearby lymph nodes and metastatic disease\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states scans look 'for signs of cancer in nearby lymph nodes or in other parts of your body' and 'check for any metastatic disease'\"\n    },\n    {\n      \"text\": \"Follow-up includes physical exams of the head and neck\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states: 'Complete head and neck exam. A physical exam will include the head and neck'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses all four requested summary elements: diagnosis, treatment received, risk factors (noting absence from source), and follow-up plan\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"All relevant source statements about regional CSCC treatment, follow-up imaging scope, indications for imaging, and physical examination requirements are incorporated\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"Each element is actionable and tied to a source statement; a nurse could implement this discharge plan with clear guidance on imaging scope and clinical exams\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-ec347ef8",
+      "question": "Rewrite the core recommendations from the liver cancer guideline as a public health advisory targeted at patients with cirrhosis or chronic hepatitis B. Ensure to include screening frequency, methods, and rationale using evidence from the guideline.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.0,
+        "relevance": 3.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 0.5,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 1
+      },
+      "claims": [
+        {
+          "text": "If you have cirrhosis or chronic hepatitis B, you should be enrolled in a liver cancer screening program",
+          "label": "recommendation",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states this recommendation for patients with cirrhosis or chronic hepatitis B"
+        },
+        {
+          "text": "Screening helps find disease early when it is more likely to be cured with treatment",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states this exact benefit of early detection through screening"
+        },
+        {
+          "text": "The provided text does not contain information regarding screening frequency or methods",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "Neither specific screening frequency recommendations nor HCC screening methods are present in the source material"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"If you have cirrhosis or chronic hepatitis B, you should be enrolled in a liver cancer screening program\",\n      \"label\": \"recommendation\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states this recommendation for patients with cirrhosis or chronic hepatitis B\"\n    },\n    {\n      \"text\": \"Screening helps find disease early when it is more likely to be cured with treatment\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states this exact benefit of early detection through screening\"\n    },\n    {\n      \"text\": \"The provided text does not contain information regarding screening frequency or methods\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"Neither specific screening frequency recommendations nor HCC screening methods are present in the source material\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question specifically requests screening frequency, methods, and rationale; while rationale and recommendation are provided, frequency and methods are explicitly stated to be absent from the source\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer uses the most directly relevant source statements about enrollment and screening benefits, though supplementary context about screening definitions and goals is omitted\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"One concrete action is provided (enrollment in screening program) with source-tied rationale, but implementation details remain unspecified due to source limitations\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-3f2e8930",
+      "question": "Transform the clinical practice guideline information into a discharge summary for an adult patient with T-cell ALL who has completed induction chemotherapy. Include the diagnosis, diagnostic work-up, treatment course, complications, and follow-up recommendations.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain the information necessary to create a discharge summary for an adult patient with T-cell ALL.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not explicitly state that its content is insufficient for creating a discharge summary."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain the information necessary to create a discharge summary for an adult patient with T-cell ALL.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not explicitly state that its content is insufficient for creating a discharge summary.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer declines to address the question rather than attempting to construct a discharge summary from available source information.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the relevant source statements such as induction chemotherapy, treatment duration, contact information with care team, or lab work mentioned in the card.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer is a generic statement about missing information that contains no source-specific guidance or actionable content.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-8feee92a",
+      "question": "Imagine you are a neuro-oncology fellow preparing a referral note to a radiation oncologist for a patient with a newly diagnosed high-grade oligodendroglioma. Summarize the diagnostic findings, molecular profile, and rationale for radiation therapy.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding a patient with a high-grade oligodendroglioma, its diagnostic findings, molecular profile, or the rationale for radiation therapy.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not state what information it does or does not contain; this is a meta-commentary about the source's scope."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding a patient with a high-grade oligodendroglioma, its diagnostic findings, molecular profile, or the rationale for radiation therapy.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not state what information it does or does not contain; this is a meta-commentary about the source's scope.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question, which requested a referral note with diagnostic findings, molecular profile, and radiation therapy rationale.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the source card's relevant statements about gliomas, brain tumors, radiation oncology, or targeted treatments.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no actionable clinical content or cause-action relationships tied to source statements.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-d446abb7",
+      "question": "You are a head and neck oncology specialist receiving a referral for a 57-year-old patient with a suspicious ulcer on the lateral tongue. Construct a detailed diagnostic and initial staging workflow for this patient, integrating guideline-recommended assessments and justifying each step.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain a diagnostic and initial staging workflow for a patient with a suspicious ulcer on the lateral tongue.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not explicitly state its own content limitations; the absence of a workflow is an observation, not a statement within the source."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain a diagnostic and initial staging workflow for a patient with a suspicious ulcer on the lateral tongue.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not explicitly state its own content limitations; the absence of a workflow is an observation, not a statement within the source.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not address the question asked; instead of constructing a diagnostic and staging workflow, it declines to answer by noting source inadequacy.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"No statements from the source that relate to head and neck cancer management are used; the answer employs no source material to inform the requested workflow.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer contains only a general statement about source limitations with no concrete diagnostic steps, assessments, staging criteria, or actionable guidance tied to source content.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-42f6bec1",
+      "question": "Transform the clinical facts for recurrent platinum-resistant epithelial ovarian cancer into a formal oncology referral letter, highlighting diagnostic findings, prior treatments, and rationale for advanced therapies or clinical trial consideration.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.5,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain the specific clinical facts (patient diagnostic findings or prior treatments)",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source material demonstrates it contains only general management guidance for recurrent platinum-resistant ovarian cancer with no specific patient case details."
+        },
+        {
+          "text": "These facts are necessary to transform them into a formal oncology referral letter",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source does not specify what information is required to construct an oncology referral letter."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain the specific clinical facts (patient diagnostic findings or prior treatments)\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source material demonstrates it contains only general management guidance for recurrent platinum-resistant ovarian cancer with no specific patient case details.\"\n    },\n    {\n      \"text\": \"These facts are necessary to transform them into a formal oncology referral letter\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source does not specify what information is required to construct an oncology referral letter.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer acknowledges the question topic but refuses to attempt an answer, explaining why the request cannot be fulfilled rather than using source material to address it.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the available relevant source statements about platinum-resistant cancer definition, recommended biomarker testing, clinical trial consideration, or maintenance therapy options.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no concrete clinical content, recommendations, or actionable referral letter components tied to the source material.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-048eef0e",
+      "question": "You are a colorectal surgeon receiving a referral for a 45-year-old patient newly diagnosed with Stage 3 colon adenocarcinoma. Based on the clinical practice guideline, draft a surgical and perioperative management plan, including diagnostic confirmation, surgical intervention, adjuvant therapy, biomarker testing, and postoperative surveillance.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the surgical and perioperative management plan for Stage 3 colon adenocarcinoma",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source card does not explicitly state its own limitations or coverage; this is a meta-claim about the source not found within it"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the surgical and perioperative management plan for Stage 3 colon adenocarcinoma\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source card does not explicitly state its own limitations or coverage; this is a meta-claim about the source not found within it\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer does not provide a surgical and perioperative management plan as requested; instead it declines to answer by commenting on source inadequacy\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source contains no detailed Stage 3 surgical management protocols, adjuvant therapy guidelines, or perioperative plans relevant to the question\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer is a meta-commentary about source content rather than concrete, actionable surgical guidance tied to any source statement\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-0255e97b",
+      "question": "Transform the core clinical practice facts into a public health advisory warning about stomach cancer, emphasizing risk factors, early detection, and the importance of diagnostic evaluation for at-risk populations.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 3.6666666666666665,
+        "relevance": 4.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 0.6666666666666666,
+      "counts": {
+        "supported": 4,
+        "contradicted": 0,
+        "not_in_source": 2,
+        "recommendation": 1
+      },
+      "claims": [
+        {
+          "text": "Tobacco and alcohol use are known risk factors for developing cancer and can limit the effectiveness of treatment.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source states this for head and neck cancer, not stomach cancer; the advisory asks specifically about stomach cancer risk factors."
+        },
+        {
+          "text": "Stomach cancers typically start as adenocarcinomas in the mucus-producing cells of the inner lining (mucosa).",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states most stomach cancers start in mucus-producing cells called adenocarcinomas in the inner lining."
+        },
+        {
+          "text": "Because these early changes rarely cause symptoms, they often go undetected.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source directly states: 'Since these early changes rarely cause symptoms, they often go undetected.'"
+        },
+        {
+          "text": "It is critical to identify the stage of the disease.",
+          "label": "recommendation",
+          "source_ids": [],
+          "because": "This is prescriptive advice about what should be done, not a factual claim stated in the source."
+        },
+        {
+          "text": "The stage of the disease ranges from stage 0 to stage 4.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source states: 'Stages range from stage 0 to stage 4.'"
+        },
+        {
+          "text": "Early-stage stomach cancer has not grown through the stomach layers.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "Source text is truncated as 'Early-stage stomach cancer has not grow'; the visible text does not complete this claim."
+        },
+        {
+          "text": "Stage 4 represents very advanced disease.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "Source associates stage 4 with 'very advanced disease' in the staging discussion."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Tobacco and alcohol use are known risk factors for developing cancer and can limit the effectiveness of treatment.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source states this for head and neck cancer, not stomach cancer; the advisory asks specifically about stomach cancer risk factors.\"\n    },\n    {\n      \"text\": \"Stomach cancers typically start as adenocarcinomas in the mucus-producing cells of the inner lining (mucosa).\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states most stomach cancers start in mucus-producing cells called adenocarcinomas in the inner lining.\"\n    },\n    {\n      \"text\": \"Because these early changes rarely cause symptoms, they often go undetected.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source directly states: 'Since these early changes rarely cause symptoms, they often go undetected.'\"\n    },\n    {\n      \"text\": \"It is critical to identify the stage of the disease.\",\n      \"label\": \"recommendation\",\n      \"source_ids\": [],\n      \"because\": \"This is prescriptive advice about what should be done, not a factual claim stated in the source.\"\n    },\n    {\n      \"text\": \"The stage of the disease ranges from stage 0 to stage 4.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source states: 'Stages range from stage 0 to stage 4.'\"\n    },\n    {\n      \"text\": \"Early-stage stomach cancer has not grown through the stomach layers.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"Source text is truncated as 'Early-stage stomach cancer has not grow'; the visible text does not complete this claim.\"\n    },\n    {\n      \"text\": \"Stage 4 represents very advanced disease.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"Source associates stage 4 with 'very advanced disease' in the staging discussion.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"Answer addresses risk factors, early detection, and diagnostic evaluation but does not specifically describe at-risk populations.\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"Most relevant stomach cancer facts are used (adenocarcinomas, symptom absence, staging) while some are omitted (layered growth pattern, three-category classification).\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"Early detection and staging information is specific and source-tied, but risk factors section uses head and neck cancer data instead of stomach cancer-specific factors.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-9d9b1ed1",
+      "question": "Imagine you are a gastroenterologist evaluating a patient newly diagnosed with esophageal cancer. Write a comprehensive case summary that includes cancer subtype differentiation, staging considerations, diagnostic workup, and initial factors for treatment planning, referencing the relevant clinical practice guidelines.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 5.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 6,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Esophageal cancer treatment is based on the type and location of the cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Treatment is based on the type and location of esophageal cancer, in addition to the stage of the tumor'"
+        },
+        {
+          "text": "Esophageal cancer treatment is based on the stage of the tumor",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states treatment depends on 'the stage of the tumor (where it is in the body)'"
+        },
+        {
+          "text": "Tumors starting in the cardia of the stomach and crossing into the esophagogastric junction are treated as esophageal cancers",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Tumors that start in the cardia of the stomach and cross over into the area between the esophagus and stomach (esophagogastric junction) are treated as esophageal cancers'"
+        },
+        {
+          "text": "Whether such tumors are treated as esophageal cancers depends on the exact location",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states 'this depends on the exact location of the tumor'"
+        },
+        {
+          "text": "Siewert types are used as part of cancer staging to describe tumor location",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'Siewert types used as part of cancer staging describe where the tumor is relative to th[e esophagogastric junction]'"
+        },
+        {
+          "text": "Further information is available at NCCN.org/patientguidelines",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'More information on esophageal cancer is available at NCCN.org/patientguidelines'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\"text\": \"Esophageal cancer treatment is based on the type and location of the cancer\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 states 'Treatment is based on the type and location of esophageal cancer, in addition to the stage of the tumor'\"},\n    {\"text\": \"Esophageal cancer treatment is based on the stage of the tumor\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 states treatment depends on 'the stage of the tumor (where it is in the body)'\"},\n    {\"text\": \"Tumors starting in the cardia of the stomach and crossing into the esophagogastric junction are treated as esophageal cancers\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 states 'Tumors that start in the cardia of the stomach and cross over into the area between the esophagus and stomach (esophagogastric junction) are treated as esophageal cancers'\"},\n    {\"text\": \"Whether such tumors are treated as esophageal cancers depends on the exact location\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly states 'this depends on the exact location of the tumor'\"},\n    {\"text\": \"Siewert types are used as part of cancer staging to describe tumor location\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 states 'Siewert types used as part of cancer staging describe where the tumor is relative to th[e esophagogastric junction]'\"},\n    {\"text\": \"Further information is available at NCCN.org/patientguidelines\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 states 'More information on esophageal cancer is available at NCCN.org/patientguidelines'\"}\n  ],\n  \"relevance\": {\"score\": 3, \"because\": \"The answer addresses esophageal cancer but omits major requested elements including cancer subtype differentiation, specific diagnostic workup, and detailed treatment planning factors\"},\n  \"coverage\": {\"score\": 5, \"because\": \"All substantive source-card statements bearing on the question are used without adding extraneous themes not contained in the card\"},\n  \"specificity\": {\"score\": 3, \"because\": \"One concrete tool (Siewert types) is mentioned, but most claims are general principles rather than specific actionable steps a clinician could implement\"}\n}"
+    },
+    {
+      "question_id": "Medical-900e7337",
+      "question": "Draft a public health advisory summarizing key risk factors, warning symptoms, and early diagnostic recommendations for thyroid cancer based on the guideline.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 4.2,
+        "relevance": 4.0,
+        "coverage": 4.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.8,
+      "counts": {
+        "supported": 4,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The most well-known risk factors for thyroid cancer are radiation exposure and family history of thyroid cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source directly states 'The most well-known risk factors are radiation exposure and a family history of thyroid cancer'"
+        },
+        {
+          "text": "Radiation exposure includes past radiation treatment to the head or neck",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source specifies 'Anyone who has had radiation treatment to the head or neck in the past (to treat a childhood cancer, for example) is at increased risk'"
+        },
+        {
+          "text": "Most people with thyroid cancer have no known risk factors",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states this"
+        },
+        {
+          "text": "Warning symptoms information is not contained in the provided text",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "Warning symptoms for thyroid cancer are not mentioned anywhere in the source card"
+        },
+        {
+          "text": "If a thyroid nodule is found or suspected, testing options include TSH tests, ultrasound, and biopsy",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source lists 'TSH test, Ultrasound, Biopsy' as testing options when 'a thyroid nodule is found or suspected'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The most well-known risk factors for thyroid cancer are radiation exposure and family history of thyroid cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source directly states 'The most well-known risk factors are radiation exposure and a family history of thyroid cancer'\"\n    },\n    {\n      \"text\": \"Radiation exposure includes past radiation treatment to the head or neck\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source specifies 'Anyone who has had radiation treatment to the head or neck in the past (to treat a childhood cancer, for example) is at increased risk'\"\n    },\n    {\n      \"text\": \"Most people with thyroid cancer have no known risk factors\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states this\"\n    },\n    {\n      \"text\": \"Warning symptoms information is not contained in the provided text\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"Warning symptoms for thyroid cancer are not mentioned anywhere in the source card\"\n    },\n    {\n      \"text\": \"If a thyroid nodule is found or suspected, testing options include TSH tests, ultrasound, and biopsy\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source lists 'TSH test, Ultrasound, Biopsy' as testing options when 'a thyroid nodule is found or suspected'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"The answer addresses risk factors and early diagnostic recommendations but notes that warning symptoms are absent from the source, leaving one section of the three-part question unanswered\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"Most relevant source statements about risk factors and testing are incorporated; the answer does not pad with unsourced information\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Concrete risk factors and testing methods are specified and tied to source statements, providing actionable information though limited to available source content\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-e89fa155",
+      "question": "You are an oncology fellow tasked with constructing an initial treatment plan for a patient newly diagnosed with localized mediastinal gray zone lymphoma (MGZL). Integrate the guideline\u2019s recommendations regarding therapeutic modalities and patient characteristics.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 3.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Treatment for mediastinal gray zone lymphoma is usually chemotherapy",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states 'Treatment is usually chemotherapy' in the context of MGZL"
+        },
+        {
+          "text": "The specific treatment plan is chosen by the patient and their care team",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states 'Together, you and your care team will choose a treatment plan that is best for you'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Treatment for mediastinal gray zone lymphoma is usually chemotherapy\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states 'Treatment is usually chemotherapy' in the context of MGZL\"\n    },\n    {\n      \"text\": \"The specific treatment plan is chosen by the patient and their care team\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states 'Together, you and your care team will choose a treatment plan that is best for you'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The answer identifies the treatment modality but fails to address patient characteristics integration or construct a specific initial treatment plan as requested\"\n  },\n  \"coverage\": {\n    \"score\": 3,\n    \"because\": \"The answer uses the two most basic treatment statements from the source card but omits the relevant distinction that MGZL is treated differently from PMBL\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"While tied to source statements, the single concrete action (chemotherapy) is insufficiently detailed for an oncology fellow to construct an actionable initial treatment plan with specific regimens or clinical decision criteria\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-5242d398",
+      "question": "You are an oncologist tasked with drafting an initial treatment plan for a patient newly diagnosed with non-clear cell RCC (papillary subtype) confined to the kidney, with no evidence of metastasis. Outline your diagnostic confirmation, staging, and treatment strategy.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 1,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding diagnostic confirmation, staging, or treatment strategies for non-clear cell RCC (papillary subtype).",
+          "label": "contradicted",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states that tumor histology and other factors are important parts of choosing a treatment plan, directly contradicting the claim that no treatment strategy information exists."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding diagnostic confirmation, staging, or treatment strategies for non-clear cell RCC (papillary subtype).\",\n      \"label\": \"contradicted\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states that tumor histology and other factors are important parts of choosing a treatment plan, directly contradicting the claim that no treatment strategy information exists.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The answer declines to address the question asked; instead it provides a meta-claim about source limitations rather than outlining any diagnostic confirmation, staging, or treatment approach.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the source statements bearing on the question, including that RCC has subtypes, that histology is important for treatment planning, or that other factors affect treatment selection.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no concrete diagnostic procedures, staging criteria, or treatment steps that a clinician could act upon; it only states an absence.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-a7cdc968",
+      "question": "You are a clinical trial coordinator drafting an eligibility summary for a new trial in BCR::ABL1-negative B-ALL. List the diagnostic criteria, relevant subtyping, standard therapies, and follow-up requirements for candidate participants, referencing current guidelines.",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 1,
+        "not_in_source": 3,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain diagnostic criteria for BCR::ABL1-negative B-ALL",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source does not state diagnostic criteria for this condition; the negative claim about source content is not stated in the source itself."
+        },
+        {
+          "text": "The provided context does not contain relevant subtyping information for BCR::ABL1-negative B-ALL",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "While the source mentions BCR::ABL1-negative or BCR::ABL1-like as subtypes, no detailed subtyping information is provided."
+        },
+        {
+          "text": "The provided context does not contain information regarding standard therapies for BCR::ABL1-negative B-ALL",
+          "label": "contradicted",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source states 'A clinical trial is the preferred treatment for these types of B-ALL,' which is information about standard therapy for BCR::ABL1-negative B-ALL."
+        },
+        {
+          "text": "The provided context does not contain follow-up requirements for BCR::ABL1-negative B-ALL",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The source mentions general physical exams and blood tests but provides no follow-up requirements specific to BCR::ABL1-negative B-ALL."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain diagnostic criteria for BCR::ABL1-negative B-ALL\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source does not state diagnostic criteria for this condition; the negative claim about source content is not stated in the source itself.\"\n    },\n    {\n      \"text\": \"The provided context does not contain relevant subtyping information for BCR::ABL1-negative B-ALL\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"While the source mentions BCR::ABL1-negative or BCR::ABL1-like as subtypes, no detailed subtyping information is provided.\"\n    },\n    {\n      \"text\": \"The provided context does not contain information regarding standard therapies for BCR::ABL1-negative B-ALL\",\n      \"label\": \"contradicted\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source states 'A clinical trial is the preferred treatment for these types of B-ALL,' which is information about standard therapy for BCR::ABL1-negative B-ALL.\"\n    },\n    {\n      \"text\": \"The provided context does not contain follow-up requirements for BCR::ABL1-negative B-ALL\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The source mentions general physical exams and blood tests but provides no follow-up requirements specific to BCR::ABL1-negative B-ALL.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer shares the topic but responds to a different question\u2014whether information exists rather than providing the requested clinical information.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The answer uses none of the relevant statements in the source, such as the statement that clinical trials are the preferred treatment for BCR::ABL1-negative B-ALL.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes no concrete claims tied to source statements and provides no actionable information; it is a blanket assertion about source inadequacy that could apply to any unanswered question.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-c0ac21ce",
+      "question": "Which immunotherapy agent may be added to chemotherapy for MGZL?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 4.0,
+        "specificity": 3.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Rituximab might be added to chemotherapy for MGZL",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states 'rituximab might be added to chemotherapy' for MGZL treatment"
+        },
+        {
+          "text": "The addition of rituximab is conditional on the characteristics of the tumor cells",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states 'If the tumor cells are' but the specific condition is not provided in the source"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Rituximab might be added to chemotherapy for MGZL\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states 'rituximab might be added to chemotherapy' for MGZL treatment\"\n    },\n    {\n      \"text\": \"The addition of rituximab is conditional on the characteristics of the tumor cells\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states 'If the tumor cells are' but the specific condition is not provided in the source\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly identifies rituximab as the immunotherapy agent that may be added to chemotherapy for MGZL, fully answering the question asked\"\n  },\n  \"coverage\": {\n    \"score\": 4,\n    \"because\": \"The answer captures the main relevant statements about rituximab being added for MGZL, but the conditional criterion is incomplete in both the source and answer\"\n  },\n  \"specificity\": {\n    \"score\": 3,\n    \"because\": \"The core recommendation is specific and tied to the source, but the conditional clause cannot be fully acted upon because the tumor cell characteristic is unspecified in the source\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-b1056b54",
+      "question": "Which management strategy is recommended for low-risk, early-stage prostate cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not state which management strategy is recommended for low-risk, early-stage prostate cancer.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "This meta-claim about the source's content is not explicitly stated in the source card itself."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not state which management strategy is recommended for low-risk, early-stage prostate cancer.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"This meta-claim about the source's content is not explicitly stated in the source card itself.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer acknowledges the question but declines to answer it, instead stating that the source lacks the information.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source contains relevant statements about early-stage prostate cancer management (many patients do not need immediate treatment, treatment options include surgery and radiation) that the answer does not use.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no actionable causes, steps, or guidance tied to any source statement.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-48502550",
+      "question": "Which subtype of gray zone lymphoma is characterized by a large mediastinal mass?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 4.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Mediastinal gray zone lymphoma (MGZL) is a subtype of gray zone lymphoma",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 identifies MGZL as one of 2 main types of gray zone lymphomas"
+        },
+        {
+          "text": "MGZL is characterized by growths found behind the breastbone (sternum) in the part of the chest",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states mediastinal lymphomas are growths found behind the breastbone (sternum) in the part of the chest"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Mediastinal gray zone lymphoma (MGZL) is a subtype of gray zone lymphoma\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 identifies MGZL as one of 2 main types of gray zone lymphomas\"\n    },\n    {\n      \"text\": \"MGZL is characterized by growths found behind the breastbone (sternum) in the part of the chest\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states mediastinal lymphomas are growths found behind the breastbone (sternum) in the part of the chest\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"The answer identifies MGZL as the correct subtype and describes its location, but does not address whether the mediastinal mass is specifically 'large' as stated in the question\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"Both relevant source statements about MGZL being a gray zone lymphoma type and its mediastinal location are used without added padding or themes\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer identifies a specific lymphoma subtype and ties each statement to source, but does not specifically address the 'large' characteristic mentioned in the question\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-5c1d4e51",
+      "question": "What are common side effects of bladder cancer treatment?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 4.428571428571429,
+        "relevance": 4.0,
+        "coverage": 3.0,
+        "specificity": 4.0
+      },
+      "support_rate": 0.8571428571428571,
+      "counts": {
+        "supported": 6,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Bleeding is a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists bleeding as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Blood clots are a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists blood clots as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Kidney problems are a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists kidney problems as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Infection is a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists infection as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Sexual dysfunction is a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists sexual dysfunction as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Incontinence is a common side effect of bladder removal surgery",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly lists incontinence as a side effect of bladder removal surgery"
+        },
+        {
+          "text": "Problems caused by the treatment are a common side effect of bladder removal surgery",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "S1 text is truncated at 'problems cau' and does not state the complete claim"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\"text\": \"Bleeding is a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists bleeding as a side effect of bladder removal surgery\"},\n    {\"text\": \"Blood clots are a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists blood clots as a side effect of bladder removal surgery\"},\n    {\"text\": \"Kidney problems are a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists kidney problems as a side effect of bladder removal surgery\"},\n    {\"text\": \"Infection is a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists infection as a side effect of bladder removal surgery\"},\n    {\"text\": \"Sexual dysfunction is a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists sexual dysfunction as a side effect of bladder removal surgery\"},\n    {\"text\": \"Incontinence is a common side effect of bladder removal surgery\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"S1 explicitly lists incontinence as a side effect of bladder removal surgery\"},\n    {\"text\": \"Problems caused by the treatment are a common side effect of bladder removal surgery\", \"label\": \"not_in_source\", \"source_ids\": [], \"because\": \"S1 text is truncated at 'problems cau' and does not state the complete claim\"}\n  ],\n  \"relevance\": {\"score\": 4, \"because\": \"The answer directly addresses the question about common side effects of bladder cancer treatment for one major treatment option, with minor omission of other treatments\"},\n  \"coverage\": {\"score\": 3, \"because\": \"The answer uses the bladder removal surgery side effects section from the source but omits discussion of other treatments mentioned in the card\"},\n  \"specificity\": {\"score\": 4, \"because\": \"Each side effect is a concrete medical condition explicitly tied to the source statement about bladder removal surgery side effects\"}\n}"
+    },
+    {
+      "question_id": "Medical-6580dc7a",
+      "question": "What are the main subtypes of bone sarcoma?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Osteosarcoma is one of the main types of bone cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states that osteosarcoma is one of the most common types of bone cancer"
+        },
+        {
+          "text": "Ewing sarcoma is one of the main types of bone cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states that Ewing sarcoma is one of the most common types of bone cancer"
+        },
+        {
+          "text": "Chondrosarcoma is one of the main types of bone cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states that chondrosarcoma is one of the most common types of bone cancer"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Osteosarcoma is one of the main types of bone cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states that osteosarcoma is one of the most common types of bone cancer\"\n    },\n    {\n      \"text\": \"Ewing sarcoma is one of the main types of bone cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states that Ewing sarcoma is one of the most common types of bone cancer\"\n    },\n    {\n      \"text\": \"Chondrosarcoma is one of the main types of bone cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states that chondrosarcoma is one of the most common types of bone cancer\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly addresses the question by identifying the main subtypes of bone cancer\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer incorporates the central relevant source statement without padding with extraneous information\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"Each bone cancer type is specific, concrete, and directly tied to the source statement\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-3e18a314",
+      "question": "What treatments are available for BCC besides surgery?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information about treatments for BCC.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "The card does not state this meta-claim about its own contents; it makes no assertion about whether it contains or lacks BCC information."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information about treatments for BCC.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"The card does not state this meta-claim about its own contents; it makes no assertion about whether it contains or lacks BCC information.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer shares the topic of BCC treatments but responds to a different question\u2014whether the source is adequate\u2014rather than providing the requested treatments.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source contains no statements about BCC treatments, so no relevant content is available to use and none is cited.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no treatments, causes, or actionable steps; it only explains source unavailability.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-d9c6b363",
+      "question": "Which lymphoma subtype can transform into another lymphoma, and what is the resulting disease?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Follicular lymphoma (FL) can transform into another lymphoma",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states '[FL] can transform into a more aggressive lymphoma called diffuse large B-cell lymphoma (DLBCL)'"
+        },
+        {
+          "text": "The resulting disease is diffuse large B-cell lymphoma (DLBCL)",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 names DLBCL as the specific lymphoma FL transforms into"
+        },
+        {
+          "text": "DLBCL is more aggressive than FL",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 describes the transformed lymphoma as 'more aggressive' and contrasts it with FL's 'slow-growing' nature"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Follicular lymphoma (FL) can transform into another lymphoma\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states '[FL] can transform into a more aggressive lymphoma called diffuse large B-cell lymphoma (DLBCL)'\"\n    },\n    {\n      \"text\": \"The resulting disease is diffuse large B-cell lymphoma (DLBCL)\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 names DLBCL as the specific lymphoma FL transforms into\"\n    },\n    {\n      \"text\": \"DLBCL is more aggressive than FL\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 describes the transformed lymphoma as 'more aggressive' and contrasts it with FL's 'slow-growing' nature\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly identifies both which lymphoma transforms (FL) and the resulting disease (DLBCL), fully addressing the question asked\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses the core relevant statement from the source card without padding with themes the card does not contain\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer provides specific disease names and transformation relationship tied to the source card, though the specificity criterion is designed for procedural rather than factual medical information\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-b80836d6",
+      "question": "Which lymphocyte subtype gives rise to cutaneous T-cell lymphoma?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Cutaneous T-cell lymphoma develops from abnormal T cells.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card states: 'Cutaneous T-cell lymphoma (CTCL) develops from abnormal T cells.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Cutaneous T-cell lymphoma develops from abnormal T cells.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card states: 'Cutaneous T-cell lymphoma (CTCL) develops from abnormal T cells.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The question asks which lymphocyte subtype gives rise to CTCL, and the answer directly identifies T cells as that subtype.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses the primary relevant statement from the source card and does not omit other equally relevant statements on this topic.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer identifies a specific lymphocyte subtype tied to the source statement, though as a factual identification rather than procedural guidance.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-f8d40959",
+      "question": "What is the primary method for detecting recurrence in thyroid cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 1.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided text does not state the primary method for detecting recurrence in thyroid cancer.",
+          "label": "not_in_source",
+          "source_ids": [],
+          "because": "This claim is a meta-statement about source content that is not itself explicitly stated within the source card."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided text does not state the primary method for detecting recurrence in thyroid cancer.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [],\n      \"because\": \"This claim is a meta-statement about source content that is not itself explicitly stated within the source card.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 1,\n    \"because\": \"The question asks what the primary method is; the answer declines to answer by stating the source does not contain this information.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source mentions ultrasound as the most common imaging technique for thyroid cancer and anti-Tg antibodies as indicators for recurrence, but the answer cites neither.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes only a generic negative claim about source content rather than providing specific, actionable information tied to source statements.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-1fc1a85d",
+      "question": "Which diagnostic method is used to test for genetic risk in kidney cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 3,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Genetic testing is done using blood",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly states genetic testing for genetic risk is done using blood"
+        },
+        {
+          "text": "Genetic testing is done using saliva from spitting into a cup",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly states this method is used for genetic testing"
+        },
+        {
+          "text": "Genetic testing is done using a cheek swab",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card explicitly states this method is used for genetic testing"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\"text\": \"Genetic testing is done using blood\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"The source card explicitly states genetic testing for genetic risk is done using blood\"},\n    {\"text\": \"Genetic testing is done using saliva from spitting into a cup\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"The source card explicitly states this method is used for genetic testing\"},\n    {\"text\": \"Genetic testing is done using a cheek swab\", \"label\": \"supported\", \"source_ids\": [\"S1\"], \"because\": \"The source card explicitly states this method is used for genetic testing\"}\n  ],\n  \"relevance\": {\"score\": 5, \"because\": \"The answer directly provides the three diagnostic methods for genetic risk testing in kidney cancer, fully answering the question\"},\n  \"coverage\": {\"score\": 5, \"because\": \"The answer includes all diagnostic methods mentioned in the source card for genetic testing\"},\n  \"specificity\": {\"score\": 5, \"because\": \"Each method is concrete and actionable, tied directly to source card statements about genetic testing procedures\"}\n}"
+    },
+    {
+      "question_id": "Medical-63709f72",
+      "question": "Which thyroid cancer subtype is the rarest and most aggressive?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 4.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Anaplastic thyroid cancer is the most aggressive type of thyroid cancer",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states: 'Anaplastic thyroid cancer is the most aggressive type of thyroid cancer.'"
+        },
+        {
+          "text": "Anaplastic thyroid cancer is rare",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source explicitly states: 'It is rare and most often affects older adults.'"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Anaplastic thyroid cancer is the most aggressive type of thyroid cancer\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states: 'Anaplastic thyroid cancer is the most aggressive type of thyroid cancer.'\"\n    },\n    {\n      \"text\": \"Anaplastic thyroid cancer is rare\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source explicitly states: 'It is rare and most often affects older adults.'\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 4,\n    \"because\": \"The answer correctly identifies the most aggressive type but only confirms it is 'rare' rather than proving it is the 'rarest' as the question asks.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses the directly relevant statements from the source card about anaplastic cancer being most aggressive and rare, without padding.\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"Each factual claim is tied to a specific source-card statement, though the answer is not an action or procedure requiring steps.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-b1ab4938",
+      "question": "What follow-up schedule is recommended for high-risk local CSCC after treatment?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 1.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 0.0,
+      "counts": {
+        "supported": 0,
+        "contradicted": 0,
+        "not_in_source": 1,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided context does not contain information regarding the recommended follow-up schedule for high-risk local CSCC after treatment.",
+          "label": "not_in_source",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source card does not state this claim; it is a meta-commentary about the source's coverage, not a factual statement found in the source itself."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided context does not contain information regarding the recommended follow-up schedule for high-risk local CSCC after treatment.\",\n      \"label\": \"not_in_source\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source card does not state this claim; it is a meta-commentary about the source's coverage, not a factual statement found in the source itself.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer acknowledges the same topic but responds to a different question about data availability rather than stating what the recommended follow-up schedule is.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"The source card contains no relevant information about CSCC follow-up schedules, so no source statements bearing on the question are used in the answer.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer provides no specific, actionable causes or steps that could be tied to source-card statements.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-5b005bba",
+      "question": "Which system is used to stage colon cancer?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 2.0,
+        "coverage": 1.0,
+        "specificity": 1.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided text does not mention which system is used to stage colon cancer.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "The source discusses colon cancer stages but does not explicitly state which staging system is used."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided text does not mention which system is used to stage colon cancer.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"The source discusses colon cancer stages but does not explicitly state which staging system is used.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 2,\n    \"because\": \"The answer shares the topic of colon cancer staging but responds to a different question about what is in the source rather than answering which system is used.\"\n  },\n  \"coverage\": {\n    \"score\": 1,\n    \"because\": \"No relevant statements from the source are cited or engaged with.\"\n  },\n  \"specificity\": {\n    \"score\": 1,\n    \"because\": \"The answer makes no factual claims about staging systems and provides no actionable information.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-2e96fdbb",
+      "question": "What is the standard medication for thyroid hormone replacement?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 5.0,
+        "coverage": 5.0,
+        "specificity": 5.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 1,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "Levothyroxine (eg, Levoxyl; Synthroid) is the most commonly used thyroid hormone replacement therapy.",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "This exact statement appears verbatim in the source card."
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"Levothyroxine (eg, Levoxyl; Synthroid) is the most commonly used thyroid hormone replacement therapy.\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"This exact statement appears verbatim in the source card.\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 5,\n    \"because\": \"The answer directly identifies levothyroxine as the standard medication for thyroid hormone replacement, fully addressing the question asked.\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The answer uses the single most relevant statement from the source card that bears on the question, with no omission of equal-bearing statements.\"\n  },\n  \"specificity\": {\n    \"score\": 5,\n    \"because\": \"The answer names a specific medication with trade names, is tied directly to the source-card statement, and provides actionable information a clinician could implement.\"\n  }\n}"
+    },
+    {
+      "question_id": "Medical-ea9eb2d8",
+      "question": "What is the main difference in treatment for mature B-cell ALL compared to B-ALL?",
+      "status": "scored",
+      "rubric": "grounded",
+      "style_names": [
+        "Grounded",
+        "Source-card"
+      ],
+      "n_source_statements": 1,
+      "scores": {
+        "attribution": 5.0,
+        "relevance": 3.0,
+        "coverage": 5.0,
+        "specificity": 4.0
+      },
+      "support_rate": 1.0,
+      "counts": {
+        "supported": 2,
+        "contradicted": 0,
+        "not_in_source": 0,
+        "recommendation": 0
+      },
+      "claims": [
+        {
+          "text": "The provided text states that mature B-cell ALL is treated differently from B-ALL",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 explicitly states 'is treated differently from B-ALL'"
+        },
+        {
+          "text": "It does not specify what the main difference in treatment is",
+          "label": "supported",
+          "source_ids": [
+            "S1"
+          ],
+          "because": "S1 states the treatments differ but provides no details about what that difference is"
+        }
+      ],
+      "judge_raw": "{\n  \"claims\": [\n    {\n      \"text\": \"The provided text states that mature B-cell ALL is treated differently from B-ALL\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 explicitly states 'is treated differently from B-ALL'\"\n    },\n    {\n      \"text\": \"It does not specify what the main difference in treatment is\",\n      \"label\": \"supported\",\n      \"source_ids\": [\"S1\"],\n      \"because\": \"S1 states the treatments differ but provides no details about what that difference is\"\n    }\n  ],\n  \"relevance\": {\n    \"score\": 3,\n    \"because\": \"The question asks for a specific treatment difference, but the answer reports only that the source does not specify it\"\n  },\n  \"coverage\": {\n    \"score\": 5,\n    \"because\": \"The one source-card statement bearing on the question is cited and no themes outside the source are added\"\n  },\n  \"specificity\": {\n    \"score\": 4,\n    \"because\": \"The answer makes concrete claims about what the source states, each tied to a source-card statement\"\n  }\n}"
+    }
+  ],
+  "n_items": 60,
+  "n_scored": 60,
+  "n_no_source": 0,
+  "n_ambiguous": 0,
+  "n_parse_error": 0,
+  "timestamp": "2026-12-12T14:44:10.377852+00:00"
+}

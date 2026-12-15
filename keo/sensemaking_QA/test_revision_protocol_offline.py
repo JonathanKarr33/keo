@@ -13,10 +13,15 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from offline_harness import run_suite  # noqa: E402
 from revision_protocol import (  # noqa: E402
     HOLISTIC_ANCHORS,
+    MEDICAL_ANCHORS,
+    MEDICAL_CRITERIA,
     closed_book_judge_record,
     copy_with_relations_stripped,
     edge_supported_by_record,
     holistic_anchor_block,
+    empty_medical_scores,
+    medical_anchor_block,
+    medical_judge_messages,
     select_judge_disagreements,
     support_rate,
 )
@@ -97,6 +102,32 @@ def test_disagreement_queue_is_the_large_gaps():
     print("  disagreements: q4 then q1; small gap and missing judge dropped")
 
 
+def test_medical_rubric_is_not_the_aviation_rubric():
+    assert set(MEDICAL_CRITERIA) == set(MEDICAL_ANCHORS)
+    for name, levels in MEDICAL_ANCHORS.items():
+        assert set(levels) == {1, 2, 3, 4, 5}, name
+    block = medical_anchor_block()
+    assert "Coverage:" in block
+    assert "Global Perspective" not in block
+    messages = medical_judge_messages(
+        "What is the primary risk factor?",
+        "Sun exposure.",
+        "UV radiation exposure is a primary risk factor.",
+    )
+    text = "\n".join(message["content"] for message in messages)
+    assert "Reference answer:" in text
+    for banned in ("aviation", "maintainer", "dataset-wide", "Global Perspective"):
+        assert banned not in text, banned
+    aviation = holistic_anchor_block()
+    assert "Global Perspective:" in aviation
+    assert "Coverage:" not in aviation
+    print("  medical rubric: five reference anchors, no aviation wording")
+    blank = empty_medical_scores()
+    assert blank["coverage"] == blank["directness"] == blank["specificity"] == 1.0
+    assert blank["consistency"] == blank["restraint"] == 5.0
+    assert 3.0 not in blank.values()
+
+
 def test_closed_book_record_has_no_context():
     rec = closed_book_judge_record({"id": "q9", "question": "What fails in winter?"}, "I do not know.")
     assert rec["method"] == "closed_book"
@@ -112,5 +143,6 @@ if __name__ == "__main__":
         ("label strip", test_stripped_copy_keeps_endpoints_and_drops_labels),
         ("rubric anchors", test_anchors_cover_every_score),
         ("judge disagreements", test_disagreement_queue_is_the_large_gaps),
+        ("medical rubric", test_medical_rubric_is_not_the_aviation_rubric),
         ("closed-book record", test_closed_book_record_has_no_context),
     ])

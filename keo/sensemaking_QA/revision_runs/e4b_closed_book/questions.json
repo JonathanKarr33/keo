@@ -1,0 +1,500 @@
+[
+ {
+  "id": "root_cause_analysis_001",
+  "question": "What are the most frequent underlying causes of leakage issues that result in repeated maintenance actions?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_002",
+  "question": "Which maintenance oversights consistently lead to engine problems and how can these be mitigated effectively?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_003",
+  "question": "What patterns emerge in incidents involving structural damage, and how do these correlate with maintenance actions taken?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_004",
+  "question": "How do multiple factors combine to create recurring fastener issues, and what preventive measures can be implemented?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_005",
+  "question": "What are the common denominators in leakage issues that escalate into significant aircraft downtime?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_006",
+  "question": "Which specific maintenance actions are most often associated with successful resolutions of engine problems, and why?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_007",
+  "question": "What role do inspection and repair procedures play in preventing structural damage, and where are the gaps?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "root_cause_analysis_008",
+  "question": "How does the combination of replacement and tightening action affect the recurrence of fastener issues over time?",
+  "category": "root_cause_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_001",
+  "question": "Based on historical patterns, what early warning signs indicate an increased likelihood of engine problems developing into more severe failures?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_002",
+  "question": "Which component combinations show the highest risk of recurring leakage issues and what preventive measures can be implemented to mitigate this risk?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_003",
+  "question": "What maintenance intervals would prevent fastener issues from escalating into structural damage, considering current failure patterns?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_004",
+  "question": "How can we predict when structural damage is likely to occur by analyzing previous repair and inspection data?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_005",
+  "question": "What indicators suggest imminent leakage issues, and how can these be monitored in real-time to prevent in-flight incidents?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_006",
+  "question": "What correlations exist between specific maintenance actions and the reduction in recurrence of engine problems across different aircraft types?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_007",
+  "question": "How do inspection practices correlate with the early detection of fastener issues, and what improvements can be made to enhance their effectiveness?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "predictive_maintenance_008",
+  "question": "What predictive models can be developed to forecast the probability of 'other problems' leading to major failures, using current data on maintenance actions?",
+  "category": "predictive_maintenance",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_001",
+  "question": "What procedural changes could most effectively reduce the incidence of leakage issues and engine problems?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_002",
+  "question": "How can targeted training for maintenance crews specifically address the root causes of fastener issues and structural damage?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_003",
+  "question": "What inspection protocols should be enhanced or introduced to better identify early signs of engine problems before they escalate?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_004",
+  "question": "In what ways can communication between maintenance teams and flight crews be improved to proactively address and reduce leakage issues?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_005",
+  "question": "What specific safety measures could be implemented to significantly lower the frequency of structural damage occurrences?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_006",
+  "question": "Which maintenance actions are most effective at preventing the recurrence of fastener issues, and how can these be prioritized?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_007",
+  "question": "What role does the timing and scheduling of maintenance checks play in the prevention of engine problems, and how can it be optimized?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "safety_recommendations_008",
+  "question": "How can data analytics tools be utilized to predict and prevent 'other problems' through pattern recognition in maintenance logs?",
+  "category": "safety_recommendations",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_001",
+  "question": "How do engine problems and fastener issues correlate with specific maintenance actions, and what patterns emerge in their resolutions?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_002",
+  "question": "What are the relationships between leakage issues and the frequency of inspections, and how can this inform proactive maintenance strategies?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_003",
+  "question": "How does the distribution of common problems vary with aircraft type and age, and what implications does this have for targeted maintenance interventions?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_004",
+  "question": "What are the systemic factors that contribute to the high incidence of structural damage, and how can predictive analytics enhance prevention efforts?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_005",
+  "question": "How do different maintenance actions like replacement and repair influence the recurrence rates of similar problems in the aircraft fleet?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_006",
+  "question": "What patterns exist between the types of problems reported and the subsequent choice of maintenance actions, and how can this guide resource allocation?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_007",
+  "question": "How do seasonal variations and environmental conditions impact the prevalence of leakage issues, and what preventive measures could mitigate these effects?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "system_level_understanding_008",
+  "question": "What insights can be gleaned from comparing the effectiveness of tightening versus replacement in resolving fastener issues, and how should this influence future maintenance protocols?",
+  "category": "system_level_understanding",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_001",
+  "question": "How do failure patterns such as engine problems and leakage issues differ between commercial and cargo aircraft operations?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_002",
+  "question": "What are the key differences in maintenance actions taken for structural damage versus fastener issues across various aircraft models?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_003",
+  "question": "Which aircraft types show the most variation in the frequency of leakage issues, and how does this impact overall maintenance strategies?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_004",
+  "question": "How do incident rates of engine problems compare between different airline operators, and what maintenance practices contribute to these differences?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_005",
+  "question": "What factors distinguish aircraft with high incidence of fastener issues from those with lower incidence, and how can this inform targeted maintenance interventions?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_006",
+  "question": "In what ways do maintenance actions such as replacement and repair differ in their effectiveness across different failure patterns like engine problems and structural damage?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_007",
+  "question": "How do seasonal variations impact the frequency of recurring issues like leakage and structural damage across different fleet types?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "comparative_analysis_008",
+  "question": "What are the comparative impacts on safety outcomes between relying more on inspections versus replacements in addressing common problems such as leakage issues and engine problems?",
+  "category": "comparative_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_001",
+  "question": "What trends are emerging in the frequency of engine problems compared to other common problems over the past year?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_002",
+  "question": "How have maintenance actions evolved in response to leakage issues, and what does this imply for future preventive measures?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_003",
+  "question": "What seasonal variations exist in the occurrence of fastener issues, and how might these affect maintenance schedules?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_004",
+  "question": "How do failure rates correlate with the types of maintenance actions taken, and what does this indicate about the effectiveness of current strategies?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_005",
+  "question": "What long-term patterns suggest a need for more frequent inspections to mitigate structural damage?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_006",
+  "question": "What trends can be observed in the relationship between the rise in other problems and the corresponding maintenance actions?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_007",
+  "question": "How have the types of problems identified in aircraft evolved over time, and what implications does this have for prioritizing maintenance resources?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "trend_analysis_008",
+  "question": "What patterns in maintenance data indicate a potential shift in focus from reactive to proactive safety measures in aviation?",
+  "category": "trend_analysis",
+  "type": "analytical"
+ },
+ {
+  "id": "global_001",
+  "question": "What are the underlying patterns that contribute to the most frequent maintenance problems, such as leakage issues and engine problems?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_002",
+  "question": "How do maintenance anomalies correlate with specific aircraft types or models, and what does this reveal about design vulnerabilities?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_003",
+  "question": "What are the systemic factors contributing to structural damage, and how do they interact to increase risk?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_004",
+  "question": "How do predictive maintenance strategies differ in their effectiveness across different regions or airline operations?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_005",
+  "question": "What are the common root causes identified in the dataset that lead to major maintenance issues, and how can they be mitigated?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_006",
+  "question": "Which maintenance problems have the strongest correlation with safety incidents, and what does this imply for prioritizing safety recommendations?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_007",
+  "question": "What are the emerging trends in fastener issues, and how do they relate to other maintenance problems over time?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_008",
+  "question": "How do the frequencies of different maintenance problems vary based on aircraft age, and what does this indicate about lifecycle management?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_009",
+  "question": "What are the cross-cutting maintenance themes that suggest a need for system-level changes in maintenance protocols?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_010",
+  "question": "How do maintenance issues influence aircraft annotation discrepancies, and what systemic improvements are suggested?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_011",
+  "question": "Which factors contribute most significantly to successful predictive maintenance interventions, and how can they be optimized globally?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_012",
+  "question": "What are the overarching themes in safety recommendations, and how do they align with identified root causes and predictive strategies?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_013",
+  "question": "How do maintenance patterns differ between high-traffic and low-traffic routes, and what implications does this have for resource allocation?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_014",
+  "question": "What systemic relationships exist between various maintenance issues, and how do they inform a holistic understanding of aircraft safety?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "global_015",
+  "question": "What patterns in maintenance data suggest opportunities for technological innovation to enhance safety and efficiency?",
+  "category": "global_sensemaking",
+  "type": "global"
+ },
+ {
+  "id": "maintenance_narratives_001",
+  "question": "1. What common maintenance oversights or pilot errors contribute to the repeated operation of aircraft with known inoperative systems, such as the alternator issue in the Southern Wisconsin Regional record?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_002",
+  "question": "2. How do pilot decision-making processes, such as continuing flights with known mechanical issues, impact the likelihood of subsequent mechanical failures or emergency situations?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_003",
+  "question": "3. What are the recurring themes or patterns regarding the causes of landing gear failures, as indicated by incidents like the one at Chisholm-Hibbing, and how can they be addressed through better maintenance protocols?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_004",
+  "question": "4. How does the lack of pre-flight checks and systems verification, such as ensuring generators are turned on, correlate with in-flight mechanical failures or emergencies?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_005",
+  "question": "5. What role does fuel management and system operation play in engine reliability, as suggested by incidents involving rough running engines and fuel pump issues?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_006",
+  "question": "6. How do pilot training and experience levels, such as those mentioned in records with private and airline transport pilots, influence the frequency and severity of maintenance-related incidents?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_007",
+  "question": "7. What preventive maintenance strategies could be implemented to address the root causes of engine failures during critical phases of flight, such as go-arounds and precautionary landings?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_008",
+  "question": "8. How does the interaction between electrical system failures and other aircraft systems contribute to broader operational risks, and what redundant systems could mitigate these risks?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_009",
+  "question": "9. What are the commonalities in decision-making errors that lead to continued operation of aircraft with known deficiencies, and how can these be mitigated through improved pilot training and awareness programs?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "maintenance_narratives_010",
+  "question": "10. How can maintenance data from various incidents be systematically analyzed to develop predictive maintenance models that prevent similar failures in future operations?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_001",
+  "question": "1. What are the common factors contributing to gasket leaks across different engine components, such as intake and rocker covers, and what preventive measures can be implemented to address these issues?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_002",
+  "question": "2. How frequently do incidents of missing or loose screws, such as the baffle screw, occur, and what inspection protocols can be enhanced to ensure such components are secured properly during routine checks?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_003",
+  "question": "3. What environmental or operational conditions lead to the rough engine incidents, and how can regular maintenance practices be adjusted to detect and rectify these issues before they manifest during operations?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_004",
+  "question": "4. To what extent do cleanliness and maintenance of oil coolers affect engine performance and longevity, and how can regular cleaning schedules be optimized to prevent related engine problems?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_005",
+  "question": "5. Are there any recurring patterns in the types of engine components that experience leakage, and how can material improvements or redesigns help mitigate these leakage issues?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_006",
+  "question": "6. How do engine temperature fluctuations impact the integrity of gaskets and seals, and what monitoring systems can be implemented to detect early signs of wear or failure?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_007",
+  "question": "7. What historical data correlates missing or loose components, like screws, with specific maintenance routines or personnel, and how can training or procedural adjustments reduce these occurrences?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_008",
+  "question": "8. How do the frequencies of different types of engine problems vary with aircraft usage patterns, and what predictive maintenance strategies can be implemented to address the most common issues preemptively?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_009",
+  "question": "9. What are the implications of not finding defects after reports of rough engine operation, and how can diagnostic technologies be improved to better identify subtle or intermittent issues?",
+  "category": "context_specific",
+  "type": "contextual"
+ },
+ {
+  "id": "aircraft_problems_actions_010",
+  "question": "10. What role do manufacturer guidelines and maintenance documentation play in the recurrence of specific problems, and how can these resources be enhanced to provide clearer guidance and preventive strategies?",
+  "category": "context_specific",
+  "type": "contextual"
+ }
+]

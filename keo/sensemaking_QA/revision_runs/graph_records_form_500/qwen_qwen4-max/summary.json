@@ -1,0 +1,79 @@
+{
+  "judge": "qwen/qwen4-max",
+  "arms": {
+    "keo": {
+      "n_questions": 83,
+      "support_rate": 0.324,
+      "supported_per_answer": 3.16,
+      "unsupported_per_answer": 6.58,
+      "median_words": 239
+    },
+    "chunk_tok": {
+      "n_questions": 83,
+      "support_rate": 0.421,
+      "supported_per_answer": 3.39,
+      "unsupported_per_answer": 4.66,
+      "median_words": 174
+    },
+    "graph_records": {
+      "n_questions": 83,
+      "support_rate": 0.396,
+      "supported_per_answer": 2.83,
+      "unsupported_per_answer": 4.33,
+      "median_words": 163
+    },
+    "pool_similarity": {
+      "n_questions": 83,
+      "support_rate": 0.482,
+      "supported_per_answer": 3.98,
+      "unsupported_per_answer": 4.27,
+      "median_words": 178
+    }
+  },
+  "contrasts": {
+    "chunk_tok_minus_keo": {
+      "diff": 0.096,
+      "ci95": [
+        0.047,
+        0.144
+      ],
+      "n_questions": 83
+    },
+    "graph_records_minus_keo": {
+      "diff": 0.071,
+      "ci95": [
+        0.022,
+        0.121
+      ],
+      "n_questions": 83
+    },
+    "chunk_tok_minus_graph_records": {
+      "diff": 0.025,
+      "ci95": [
+        -0.032,
+        0.079
+      ],
+      "n_questions": 83
+    },
+    "pool_similarity_minus_graph_records": {
+      "diff": 0.087,
+      "ci95": [
+        0.034,
+        0.141
+      ],
+      "n_questions": 83
+    },
+    "chunk_tok_minus_pool_similarity": {
+      "diff": -0.062,
+      "ci95": [
+        -0.116,
+        -0.006
+      ],
+      "n_questions": 83
+    }
+  },
+  "graph_records_fill": {
+    "median_share_of_budget": 0.9923677993821551,
+    "median_records": 19
+  }
+}

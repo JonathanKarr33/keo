@@ -1,0 +1,56 @@
+{
+  "judge": "qwen/qwen4-max",
+  "arms": {
+    "keo_answer": {
+      "n_questions": 82,
+      "factual": 1024,
+      "support_rate": 0.113
+    },
+    "chunk_tok_answer": {
+      "n_questions": 83,
+      "factual": 623,
+      "support_rate": 0.376
+    },
+    "keo_full_answer": {
+      "n_questions": 83,
+      "factual": 1037,
+      "support_rate": 0.196
+    }
+  },
+  "contrasts": {
+    "chunks_minus_graph_path": {
+      "diff": 0.254,
+      "ci95": [
+        0.194,
+        0.316
+      ],
+      "n_questions": 82
+    },
+    "chunks_minus_graph_full": {
+      "diff": 0.18,
+      "ci95": [
+        0.127,
+        0.231
+      ],
+      "n_questions": 83
+    },
+    "graph_full_minus_path": {
+      "diff": 0.082,
+      "ci95": [
+        0.058,
+        0.107
+      ],
+      "n_questions": 82
+    }
+  },
+  "per_question_rate_correlation_with_haiku": {
+    "keo_answer": {
+      "n": 82,
+      "pearson": 0.629
+    },
+    "chunk_tok_answer": {
+      "n": 81,
+      "pearson": 0.748
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "answer_model": "mlx-community/gemma-4-E4B-it-qat-4bit",
+  "runtime": "mlx-lm 0.32.2, thinking disabled",
+  "n_questions": 83,
+  "kg": "gpt4o_withprevnodes_cum_500_with_entity_mentions_fixed.gml",
+  "source_records": "gpt4o_withprevnodes_cum_500.csv"
+}

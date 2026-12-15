@@ -10,10 +10,13 @@ actually has. Formally, for a candidate edge set \\(E\\) and token budget \\(B\\
     subject to Σ_{e ∈ S} tokens(e) ≤ B
 
 `cover(e)` is the set of entities an edge touches, so each entity is credited once at
-its best-scoring edge. f is monotone submodular and the constraint is a knapsack, so
-the cost-benefit greedy rule (take the edge with the best marginal gain per token)
-carries the standard constant-factor guarantee for budgeted submodular maximisation
-(Khuller, Moss & Naor 1999; Sviridenko 2004).
+its best-scoring edge. The selector is the plain cost-benefit greedy rule. It does
+not run the partial-enumeration repair in Khuller, Moss & Naor 1999 or Sviridenko
+2004, so this file does not claim their constant-factor guarantee.
+
+`sev(e)` is the severity lexicon. A higher lexicon recall only shows that the
+selector followed that lexicon. Expert omissions and irrelevant warnings are scored
+from a filled sheet in `answer_risk_sheet.py`. A blank sheet is unlabeled, not zero.
 
 This reframes the MST heuristic instead of replacing it: a maximum spanning tree is
 the special case that maximises edge weight per unit of structure while keeping the
@@ -119,13 +122,11 @@ def greedy_budgeted_coverage(
     what makes the objective submodular and what makes the greedy rule sensible: it
     spreads the budget across distinct entities instead of piling onto one hub.
 
-    `risk_floor` reserves that fraction of the budget for high-severity edges before
-    general selection begins. It exists because the severity multiplier alone is
-    fragile: a fact with severity s and relevance r loses to a mundane fact whenever
-    s·r < r', so a rare critical fact is still dropped when the mundane backbone is
-    frequent enough. The reserved pass converts a soft preference into a floor —
-    critical recall is at least min(1, reserved tokens / tokens needed for them) —
-    at the cost of some coverage. See test_risk_retrieval_offline.py for both cases.
+    `risk_floor` reserves that fraction of the budget for edges the severity lexicon
+    marks high, before general selection begins. The multiplier alone is fragile: a
+    fact with severity s and relevance r loses to a mundane fact whenever s·r < r'.
+    The reserved pass is a lexicon floor. It is not a guarantee that an expert-named
+    risk is retrieved. See test_risk_retrieval_offline.py.
 
     `fill_budget` spends whatever the objective leaves over. Coverage saturates: once
     every entity sits at its best-scoring edge, further edges have zero marginal gain

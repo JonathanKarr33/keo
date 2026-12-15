@@ -1,0 +1,143 @@
+{
+  "model": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+  "threshold": 0.5,
+  "claims_from": "claude-haiku-4-5-20251001",
+  "support_rate": {
+    "chunks": 0.361,
+    "graph_path": 0.224,
+    "graph_full": 0.331
+  },
+  "n_claims": {
+    "chunks": 402,
+    "graph": 519
+  },
+  "agreement_with_haiku_same_text": {
+    "chunks": {
+      "n": 402,
+      "agreement": 0.736,
+      "kappa": 0.435
+    },
+    "graph_path": {
+      "n": 519,
+      "agreement": 0.83,
+      "kappa": 0.392
+    }
+  },
+  "paired_bootstrap": {
+    "chunks_minus_graph_path": {
+      "diff": 0.137,
+      "ci95": [
+        0.057,
+        0.208
+      ],
+      "n_questions": 81
+    },
+    "chunks_minus_graph_full": {
+      "diff": 0.025,
+      "ci95": [
+        -0.05,
+        0.092
+      ],
+      "n_questions": 81
+    },
+    "graph_full_minus_path": {
+      "diff": 0.108,
+      "ci95": [
+        0.071,
+        0.146
+      ],
+      "n_questions": 83
+    }
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.5,
+      "chunks": 0.361,
+      "graph_path": 0.225,
+      "graph_full": 0.331,
+      "chunks_minus_graph_path": {
+        "diff": 0.135,
+        "ci95": [
+          0.055,
+          0.206
+        ],
+        "n_questions": 81
+      },
+      "chunks_minus_graph_full": {
+        "diff": 0.025,
+        "ci95": [
+          -0.05,
+          0.092
+        ],
+        "n_questions": 81
+      }
+    },
+    {
+      "threshold": 0.7,
+      "chunks": 0.308,
+      "graph_path": 0.154,
+      "graph_full": 0.277,
+      "chunks_minus_graph_path": {
+        "diff": 0.156,
+        "ci95": [
+          0.085,
+          0.218
+        ],
+        "n_questions": 81
+      },
+      "chunks_minus_graph_full": {
+        "diff": 0.028,
+        "ci95": [
+          -0.042,
+          0.094
+        ],
+        "n_questions": 81
+      }
+    },
+    {
+      "threshold": 0.9,
+      "chunks": 0.224,
+      "graph_path": 0.089,
+      "graph_full": 0.175,
+      "chunks_minus_graph_path": {
+        "diff": 0.136,
+        "ci95": [
+          0.082,
+          0.185
+        ],
+        "n_questions": 81
+      },
+      "chunks_minus_graph_full": {
+        "diff": 0.047,
+        "ci95": [
+          -0.009,
+          0.1
+        ],
+        "n_questions": 81
+      }
+    },
+    {
+      "threshold": 0.97,
+      "chunks": 0.144,
+      "graph_path": 0.039,
+      "graph_full": 0.085,
+      "chunks_minus_graph_path": {
+        "diff": 0.107,
+        "ci95": [
+          0.065,
+          0.146
+        ],
+        "n_questions": 81
+      },
+      "chunks_minus_graph_full": {
+        "diff": 0.058,
+        "ci95": [
+          0.016,
+          0.097
+        ],
+        "n_questions": 81
+      }
+    }
+  ],
+  "note": "Local entailment model on Haiku's claim list. Not a judge score. It accepts generic claims from unrelated record text, so the full-prompt rate is an upper bound."
+}

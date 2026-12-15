@@ -1,0 +1,42 @@
+{
+  "stack": "phi4",
+  "unsupported_from": "entailment model against the full prompt",
+  "threshold": 0.5,
+  "n_closed_book_answers": 83,
+  "arms": {
+    "graph": {
+      "n_unsupported_claims": 304,
+      "in_own_closed_book": 0.336,
+      "in_other_question_closed_book": 0.086,
+      "own_minus_other": {
+        "diff": 0.25,
+        "ci95": [
+          0.168,
+          0.332
+        ],
+        "n_questions": 82
+      }
+    },
+    "chunks": {
+      "n_unsupported_claims": 313,
+      "in_own_closed_book": 0.38,
+      "in_other_question_closed_book": 0.125,
+      "own_minus_other": {
+        "diff": 0.256,
+        "ci95": [
+          0.172,
+          0.336
+        ],
+        "n_questions": 78
+      }
+    }
+  },
+  "graph_minus_chunks_in_own_closed_book": {
+    "diff": -0.036,
+    "ci95": [
+      -0.107,
+      0.035
+    ],
+    "n_questions": 77
+  }
+}

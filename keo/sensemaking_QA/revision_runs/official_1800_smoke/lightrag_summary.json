@@ -1,0 +1,25 @@
+{
+  "context_budget_chars": 1800,
+  "rouge_l": {
+    "naive": {
+      "n": 1,
+      "errors": 0,
+      "rouge_l": 0.04
+    },
+    "local": {
+      "n": 1,
+      "errors": 0,
+      "rouge_l": 0.0
+    },
+    "global": {
+      "n": 1,
+      "errors": 0,
+      "rouge_l": 0.11111111111111112
+    },
+    "hybrid": {
+      "n": 1,
+      "errors": 0,
+      "rouge_l": 0.26666666666666666
+    }
+  }
+}

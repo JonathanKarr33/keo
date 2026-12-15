@@ -1,0 +1,561 @@
+{
+  "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms of that model",
+  "seed": 1234,
+  "stacks": {
+    "graphrag_bench_280": {
+      "reference": "text",
+      "models": {
+        "gpt-5.6-luna": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.266,
+                "delta": -0.008,
+                "delta_full": -0.008295725203098741,
+                "ci95": [
+                  -0.036,
+                  0.02
+                ],
+                "ci95_full": [
+                  -0.03591498886273843,
+                  0.020126750842023502
+                ],
+                "p": 0.5717,
+                "p_holm": 1.0,
+                "p_holm_full": 1.0,
+                "detected": false
+              },
+              "graph_shuffled": {
+                "mean": 0.272,
+                "delta": -0.002,
+                "delta_full": -0.0024210450261949647,
+                "ci95": [
+                  -0.024,
+                  0.018
+                ],
+                "ci95_full": [
+                  -0.024163414877272065,
+                  0.018166117059155697
+                ],
+                "p": 0.8298,
+                "p_holm": 1.0,
+                "p_holm_full": 1.0,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": 0.006,
+            "ci95": [
+              -0.019,
+              0.029
+            ],
+            "p": 0.6399,
+            "detected": false
+          }
+        },
+        "phi4": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.251,
+                "delta": -0.023,
+                "delta_full": -0.022769799467058198,
+                "ci95": [
+                  -0.047,
+                  -0.002
+                ],
+                "ci95_full": [
+                  -0.04722393315613175,
+                  -0.002464726958072758
+                ],
+                "p": 0.0452,
+                "p_holm": 0.0904,
+                "p_holm_full": 0.0903909609039096,
+                "detected": false
+              },
+              "graph_shuffled": {
+                "mean": 0.253,
+                "delta": -0.02,
+                "delta_full": -0.020241857399668484,
+                "ci95": [
+                  -0.046,
+                  0.003
+                ],
+                "ci95_full": [
+                  -0.046468801262180635,
+                  0.0030810124360157727
+                ],
+                "p": 0.1145,
+                "p_holm": 0.1145,
+                "p_holm_full": 0.11448855114488551,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": 0.003,
+            "ci95": [
+              -0.015,
+              0.022
+            ],
+            "p": 0.8061,
+            "detected": false
+          }
+        },
+        "gemma4_31b": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.291,
+                "delta": -0.008,
+                "delta_full": -0.008413172095647466,
+                "ci95": [
+                  -0.039,
+                  0.02
+                ],
+                "ci95_full": [
+                  -0.0391759396111279,
+                  0.019960322124159945
+                ],
+                "p": 0.5887,
+                "p_holm": 0.8661,
+                "p_holm_full": 0.8661133886611339,
+                "detected": false
+              },
+              "graph_shuffled": {
+                "mean": 0.289,
+                "delta": -0.01,
+                "delta_full": -0.00959431899245713,
+                "ci95": [
+                  -0.035,
+                  0.012
+                ],
+                "ci95_full": [
+                  -0.035075439521429996,
+                  0.012054656617712208
+                ],
+                "p": 0.4331,
+                "p_holm": 0.8661,
+                "p_holm_full": 0.8661133886611339,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": -0.001,
+            "ci95": [
+              -0.023,
+              0.02
+            ],
+            "p": 0.9209,
+            "detected": false
+          }
+        }
+      }
+    },
+    "lightrag_style": {
+      "reference": "low",
+      "models": {
+        "gpt-5.6-luna": {
+          "paired_vs_reference": {
+            "reference": "low",
+            "n": 60,
+            "family_size": 3,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "high": {
+                "mean": 0.242,
+                "delta": -0.017,
+                "delta_full": -0.017006143171819324,
+                "ci95": [
+                  -0.054,
+                  0.021
+                ],
+                "ci95_full": [
+                  -0.05369958180706408,
+                  0.020866567831693137
+                ],
+                "p": 0.4062,
+                "p_holm": 0.8123,
+                "p_holm_full": 0.8123187681231877,
+                "detected": false
+              },
+              "hybrid": {
+                "mean": 0.265,
+                "delta": 0.006,
+                "delta_full": 0.0062266163339985015,
+                "ci95": [
+                  -0.021,
+                  0.036
+                ],
+                "ci95_full": [
+                  -0.020621855486632815,
+                  0.03552998914612226
+                ],
+                "p": 0.6895,
+                "p_holm": 0.8123,
+                "p_holm_full": 0.8123187681231877,
+                "detected": false
+              },
+              "hybrid_shuffled": {
+                "mean": 0.246,
+                "delta": -0.013,
+                "delta_full": -0.013009510969205178,
+                "ci95": [
+                  -0.034,
+                  0.008
+                ],
+                "ci95_full": [
+                  -0.034433180144592165,
+                  0.007550867218370252
+                ],
+                "p": 0.2354,
+                "p_holm": 0.7061,
+                "p_holm_full": 0.7061293870612939,
+                "detected": false
+              }
+            }
+          }
+        },
+        "phi4": {
+          "paired_vs_reference": {
+            "reference": "low",
+            "n": 60,
+            "family_size": 3,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "high": {
+                "mean": 0.233,
+                "delta": -0.024,
+                "delta_full": -0.024373159450066444,
+                "ci95": [
+                  -0.043,
+                  -0.007
+                ],
+                "ci95_full": [
+                  -0.04330846132666556,
+                  -0.007026094119559222
+                ],
+                "p": 0.0088,
+                "p_holm": 0.0264,
+                "p_holm_full": 0.026397360263973605,
+                "detected": true
+              },
+              "hybrid": {
+                "mean": 0.253,
+                "delta": -0.004,
+                "delta_full": -0.004204901775938569,
+                "ci95": [
+                  -0.014,
+                  0.006
+                ],
+                "ci95_full": [
+                  -0.014267900532021432,
+                  0.005832246854765781
+                ],
+                "p": 0.4427,
+                "p_holm": 0.8853,
+                "p_holm_full": 0.8853114688531147,
+                "detected": false
+              },
+              "hybrid_shuffled": {
+                "mean": 0.251,
+                "delta": -0.006,
+                "delta_full": -0.005914970337205514,
+                "ci95": [
+                  -0.024,
+                  0.012
+                ],
+                "ci95_full": [
+                  -0.024136314954723567,
+                  0.01200184341366215
+                ],
+                "p": 0.5305,
+                "p_holm": 0.8853,
+                "p_holm_full": 0.8853114688531147,
+                "detected": false
+              }
+            }
+          }
+        },
+        "gemma4_31b": {
+          "paired_vs_reference": {
+            "reference": "low",
+            "n": 60,
+            "family_size": 3,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "high": {
+                "mean": 0.241,
+                "delta": -0.051,
+                "delta_full": -0.051136714663137975,
+                "ci95": [
+                  -0.082,
+                  -0.024
+                ],
+                "ci95_full": [
+                  -0.08187823145232606,
+                  -0.02416158586501384
+                ],
+                "p": 0.0004,
+                "p_holm": 0.0012,
+                "p_holm_full": 0.0011998800119988001,
+                "detected": true
+              },
+              "hybrid": {
+                "mean": 0.279,
+                "delta": -0.014,
+                "delta_full": -0.013677526945297724,
+                "ci95": [
+                  -0.031,
+                  0.003
+                ],
+                "ci95_full": [
+                  -0.031024169580421812,
+                  0.0031036278120837282
+                ],
+                "p": 0.1268,
+                "p_holm": 0.1268,
+                "p_holm_full": 0.1267873212678732,
+                "detected": false
+              },
+              "hybrid_shuffled": {
+                "mean": 0.257,
+                "delta": -0.036,
+                "delta_full": -0.03561066864114789,
+                "ci95": [
+                  -0.062,
+                  -0.011
+                ],
+                "ci95_full": [
+                  -0.06237577464339138,
+                  -0.011045554157655804
+                ],
+                "p": 0.0071,
+                "p_holm": 0.0142,
+                "p_holm_full": 0.014198580141985802,
+                "detected": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "grbench_healthcare": {
+      "reference": "text",
+      "models": {
+        "gpt-5.6-luna": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.148,
+                "delta": 0.137,
+                "delta_full": 0.13684550591428607,
+                "ci95": [
+                  0.079,
+                  0.202
+                ],
+                "ci95_full": [
+                  0.07858703105823184,
+                  0.202142316696544
+                ],
+                "p": 0.0001,
+                "p_holm": 0.0002,
+                "p_holm_full": 0.00019998000199980003,
+                "detected": true
+              },
+              "graph_shuffled": {
+                "mean": 0.034,
+                "delta": 0.022,
+                "delta_full": 0.022173577709062798,
+                "ci95": [
+                  -0.0,
+                  0.051
+                ],
+                "ci95_full": [
+                  -0.00015392418027663157,
+                  0.05105548620685284
+                ],
+                "p": 0.1018,
+                "p_holm": 0.1018,
+                "p_holm_full": 0.10178982101789821,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": -0.115,
+            "ci95": [
+              -0.182,
+              -0.053
+            ],
+            "p": 0.0011,
+            "detected": true
+          }
+        },
+        "phi4": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.094,
+                "delta": 0.086,
+                "delta_full": 0.08641950493653996,
+                "ci95": [
+                  0.042,
+                  0.137
+                ],
+                "ci95_full": [
+                  0.041963495598816986,
+                  0.1365605961716053
+                ],
+                "p": 0.0005,
+                "p_holm": 0.001,
+                "p_holm_full": 0.000999900009999,
+                "detected": true
+              },
+              "graph_shuffled": {
+                "mean": 0.008,
+                "delta": -0.0,
+                "delta_full": -4.2015308233178385e-05,
+                "ci95": [
+                  -0.002,
+                  0.003
+                ],
+                "ci95_full": [
+                  -0.002385366302517465,
+                  0.002609837387479166
+                ],
+                "p": 0.968,
+                "p_holm": 0.968,
+                "p_holm_full": 0.968003199680032,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": -0.086,
+            "ci95": [
+              -0.137,
+              -0.042
+            ],
+            "p": 0.0007,
+            "detected": true
+          }
+        },
+        "gemma4_31b": {
+          "paired_vs_reference": {
+            "reference": "text",
+            "n": 60,
+            "family_size": 2,
+            "metric": "overall",
+            "alpha": 0.05,
+            "seed": 1234,
+            "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+            "arms": {
+              "graph": {
+                "mean": 0.128,
+                "delta": 0.12,
+                "delta_full": 0.12035845143722655,
+                "ci95": [
+                  0.064,
+                  0.183
+                ],
+                "ci95_full": [
+                  0.0637488637235014,
+                  0.18343405351855557
+                ],
+                "p": 0.0002,
+                "p_holm": 0.0004,
+                "p_holm_full": 0.00039996000399960006,
+                "detected": true
+              },
+              "graph_shuffled": {
+                "mean": 0.007,
+                "delta": -0.0,
+                "delta_full": -0.00036356172563069164,
+                "ci95": [
+                  -0.008,
+                  0.007
+                ],
+                "ci95_full": [
+                  -0.008095238095238096,
+                  0.006939581778374879
+                ],
+                "p": 0.9234,
+                "p_holm": 0.9234,
+                "p_holm_full": 0.9234076592340766,
+                "detected": false
+              }
+            }
+          },
+          "rewire": {
+            "contrast": "graph_shuffled_minus_graph",
+            "n": 60,
+            "delta": -0.121,
+            "ci95": [
+              -0.183,
+              -0.064
+            ],
+            "p": 0.0001,
+            "detected": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "stack": "e4b",
+  "judge_claims_from": "claude-haiku-4-5-20251001",
+  "threshold_fit_on_chunk_arm": {
+    "threshold": 0.4,
+    "agreement": 0.791,
+    "majority_baseline": 0.619
+  },
+  "n_chunk_claims_for_fit": 402,
+  "lexical_support_rate": {
+    "chunk_card": 0.266,
+    "graph_triples_only": 0.154,
+    "graph_records_only": 0.054,
+    "graph_full_prompt": 0.197
+  },
+  "paired_bootstrap": {
+    "full_prompt_minus_triples": {
+      "diff": 0.042,
+      "ci95": [
+        0.024,
+        0.064
+      ],
+      "n_questions": 83
+    },
+    "chunk_minus_graph_full_prompt": {
+      "diff": 0.07,
+      "ci95": [
+        0.002,
+        0.135
+      ],
+      "n_questions": 81
+    },
+    "chunk_minus_graph_triples": {
+      "diff": 0.113,
+      "ci95": [
+        0.041,
+        0.185
+      ],
+      "n_questions": 81
+    }
+  },
+  "note": "Word-overlap proxy on Haiku's extracted claims. Not a judge score."
+}

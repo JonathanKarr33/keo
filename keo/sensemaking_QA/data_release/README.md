@@ -25,7 +25,7 @@ A row in `scores.json` is reportable only when `reportable` is true. A benchmark
 - `benchmarks/graphrag_bench_900_not_a_graph_test/` used 900-character chunks. Two chunks fill the 1,800-character budget before any neighbor is added. It is kept so the failed pass is visible. It is not the graph result.
 - Gemma-4 31B Sonnet is complete and is in the table above.
 
-The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below.
+The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The only detected length-matched gap in the finished files is E4B under Haiku.
 
 ## Anchored rescore
 
