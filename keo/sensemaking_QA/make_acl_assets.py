@@ -214,7 +214,7 @@ def main() -> None:
     ax.set_xlabel(
         "Paired difference: length-matched chunks minus KEO (positive = chunks higher)", fontsize=8
     )
-    ax.set_title("Length-matched graph vs chunks across stacks", fontsize=11, pad=8)
+    ax.set_title("Unanchored setup: length-matched chunks minus KEO", fontsize=11, pad=8)
     ax.set_xlim(-0.45, 0.45)
     ax.grid(axis="x", alpha=0.35)
     handles = [
@@ -224,7 +224,7 @@ def main() -> None:
         Line2D(
             [0], [0], marker="o", color="#9b2226", lw=2, label="KEO higher (Holm < .05)"
         ),
-        Line2D([0], [0], marker="o", color="#6c757d", lw=2, label="underpowered / n.s."),
+        Line2D([0], [0], marker="o", color="#6c757d", lw=2, label="not detected"),
     ]
     ax.legend(handles=handles, fontsize=7.5, loc="lower right", frameon=True)
     fig.tight_layout()
@@ -276,7 +276,7 @@ def main() -> None:
         elif r["delta"] < 0 and r["sig"]:
             reading = "KEO higher"
         else:
-            reading = "underpowered"
+            reading = "not detected"
         lines.append(
             f"{r['label']} & {r['keo_mean']:.3f} & {r['chunk_mean']:.3f} & "
             f"${r['delta']:+.3f}$ & $[{r['ci'][0]:+.3f},{r['ci'][1]:+.3f}]$ & {reading} \\\\"

@@ -86,6 +86,24 @@ ANCHORED = {
         "keo_shuf": 3.258,
         "keo_norel": 3.193,
     },
+    "phi4_gpt": {
+        "textchunkrag": 2.386,
+        "keo": 2.439,
+        "chunk_tok": 2.458,
+        "chunk_sum": 2.571,
+        "chunk_dedup": 2.359,
+        "keo_shuf": 2.431,
+        "keo_norel": 2.431,
+    },
+    "g31b_gpt": {
+        "textchunkrag": 2.802,
+        "keo": 2.908,
+        "chunk_tok": 3.075,
+        "chunk_sum": 2.973,
+        "chunk_dedup": 2.802,
+        "keo_shuf": 2.942,
+        "keo_norel": 3.058,
+    },
 }
 
 ANCHORED_FILES = {
@@ -94,7 +112,9 @@ ANCHORED_FILES = {
     "e4b_gpt": "anchored_rejudge/e4b/gpt",
     "phi4_haiku": "anchored_rejudge/phi4/haiku",
     "phi4_sonnet": "anchored_rejudge/phi4/sonnet",
+    "phi4_gpt": "anchored_rejudge/phi4/gpt",
     "g31b_haiku": "anchored_rejudge/g31b/haiku",
+    "g31b_gpt": "anchored_rejudge/g31b/gpt",
 }
 
 
@@ -310,7 +330,8 @@ def main() -> None:
     scores = {
         "description": "Headline numbers recomputed from the files in this release. A nonsignificant gap is not equivalence. Official program scores are not the homemade retrieval scores.",
         "anchored_rescore": {
-            "replaces_published_tables": False,
+            "replaces_published_tables": True,
+            "briefing_result": "Anchored rescore. The pre-anchor matrices are the setup, not the briefing result.",
             "rubric": "mean of five holistic criteria on 83 questions",
             "g31b_sonnet": sonnet_status(),
             "runs": {},
@@ -328,7 +349,7 @@ def main() -> None:
         for arm, expected in ANCHORED[key].items():
             require_close(means[arm]["holistic_mean"], expected, f"{key} {arm}")
         dest = f"judges/anchored/{key}.json"
-        add(str(src.relative_to(RUNS)), dest, f"Complete anchored judge file for {key}. Does not replace the pre-anchor tables.")
+        add(str(src.relative_to(RUNS)), dest, f"Complete anchored judge file for {key}. This is the briefing result.")
         stack = key.rsplit("_", 1)[0]
         add(f"anchored_rejudge/{stack}/answers.json", f"answers/anchored/{stack}.json", f"Published answer file rescored for {stack}.")
         scores["anchored_rescore"]["runs"][key] = {
@@ -343,7 +364,7 @@ def main() -> None:
     if sonnet_src is not None:
         means = arm_means(sonnet_src)
         dest = "judges/anchored/g31b_sonnet.json"
-        add(str(sonnet_src.relative_to(RUNS)), dest, "Complete anchored Gemma-4 31B Sonnet file. Does not replace the pre-anchor tables.")
+        add(str(sonnet_src.relative_to(RUNS)), dest, "Complete anchored Gemma-4 31B Sonnet file. This is the briefing result.")
         add("anchored_rejudge/g31b/answers.json", "answers/anchored/g31b.json", "Published answer file rescored for g31b.")
         scores["anchored_rescore"]["runs"]["g31b_sonnet"] = {
             "reportable": True,
@@ -572,7 +593,9 @@ def anchored_table(scores: dict) -> str:
         "e4b_gpt": "E4B GPT",
         "phi4_haiku": "Phi-4 Haiku",
         "phi4_sonnet": "Phi-4 Sonnet",
+        "phi4_gpt": "Phi-4 GPT",
         "g31b_haiku": "Gemma-4 31B Haiku",
+        "g31b_gpt": "Gemma-4 31B GPT",
         "g31b_sonnet": "Gemma-4 31B Sonnet",
     }
     header = "| Run | " + " | ".join(label for _, label in arms) + " |"
@@ -640,7 +663,7 @@ A row in `scores.json` is reportable only when `reportable` is true. A benchmark
 - `benchmarks/graphrag_bench_900_not_a_graph_test/` used 900-character chunks. Two chunks fill the 1,800-character budget before any neighbor is added. It is kept so the failed pass is visible. It is not the graph result.
 - {sonnet_line}
 
-The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The only detected length-matched gap in the finished files is E4B under Haiku.
+The anchored means are the briefing result in the paper. The pre-anchor matrices are the setup. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The detected length-matched gaps in the finished files are E4B under Haiku and Gemma-4 31B under GPT.
 
 ## Anchored rescore
 
@@ -648,7 +671,7 @@ Holistic mean of five criteria, 83 questions, no failed questions: global perspe
 
 {anchored_table(scores)}
 
-GPT is gpt-5.6-luna, a legacy third family. It is not a replacement for the Claude columns.
+GPT is gpt-5.6-luna, a third judge on the anchored files. It is scored separately from Haiku and Sonnet and is not pooled with them.
 
 ## Official programs
 
@@ -765,7 +788,13 @@ def main():
                 values = [rouge_l(str(row.get("generated_answer") or ""), str(row.get("gold_answer") or "")) for row in rows if not row.get("error")]
                 if len(values) != 60 or abs(sum(values) / len(values) - expected) > 1e-9:
                     sys.exit(f"{bench} {model} {mode} rouge failed verification")
-    sonnet = scores["anchored_rescore"]["g31b_sonnet"]
+    anchored = scores["anchored_rescore"]
+    if anchored.get("replaces_published_tables") is not True:
+        sys.exit("anchored rescore must be marked as the briefing result")
+    for key in ("phi4_gpt", "g31b_gpt"):
+        if key not in anchored.get("runs", {}):
+            sys.exit(f"{key} is missing from the anchored release")
+    sonnet = anchored["g31b_sonnet"]
     sonnet_file = root / "judges" / "anchored" / "g31b_sonnet.json"
     if sonnet.get("reportable") and not sonnet_file.is_file():
         sys.exit("31B Sonnet is marked reportable but the judge file is missing")

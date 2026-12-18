@@ -67,7 +67,13 @@ def main():
                 values = [rouge_l(str(row.get("generated_answer") or ""), str(row.get("gold_answer") or "")) for row in rows if not row.get("error")]
                 if len(values) != 60 or abs(sum(values) / len(values) - expected) > 1e-9:
                     sys.exit(f"{bench} {model} {mode} rouge failed verification")
-    sonnet = scores["anchored_rescore"]["g31b_sonnet"]
+    anchored = scores["anchored_rescore"]
+    if anchored.get("replaces_published_tables") is not True:
+        sys.exit("anchored rescore must be marked as the briefing result")
+    for key in ("phi4_gpt", "g31b_gpt"):
+        if key not in anchored.get("runs", {}):
+            sys.exit(f"{key} is missing from the anchored release")
+    sonnet = anchored["g31b_sonnet"]
     sonnet_file = root / "judges" / "anchored" / "g31b_sonnet.json"
     if sonnet.get("reportable") and not sonnet_file.is_file():
         sys.exit("31B Sonnet is marked reportable but the judge file is missing")

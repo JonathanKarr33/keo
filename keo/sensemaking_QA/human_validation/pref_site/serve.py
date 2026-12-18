@@ -38,7 +38,7 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urlparse
 
-from site_tasks import OmissionTasks, SiteTasks, _omission_clean
+from site_tasks import SiteTasks
 
 ROOT = Path(__file__).resolve().parent
 RATINGS = ROOT.parent / "ratings"
@@ -56,7 +56,6 @@ SEVERITY_CONSENSUS = RATINGS / "severity_consensus.json"
 SESSIONS: Dict[str, Dict[str, Any]] = {}
 LOCK = threading.Lock()
 TASKS = SiteTasks(RATINGS)
-OMISSION = OmissionTasks(RATINGS)
 
 PASSWORDS = {"1": "keo", "2": "eok", "3": "adj"}
 PRIMARY = ("1", "2")
@@ -658,18 +657,9 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
 
-        if path == "/api/omission/labels":
-            return self._json(200, {"summary": OMISSION.summary(), "rows": OMISSION.label_rows()})
-
         if path in ("/api/source/labels", "/api/risk/labels"):
             task = "source_check" if path.startswith("/api/source") else "risk"
             return self._json(200, {"summary": TASKS.summary(task), "rows": TASKS.label_rows(task)})
-
-        if path == "/api/omission/items":
-            sess = self._session()
-            if not sess:
-                return self._json(401, {"error": "login required"})
-            return self._json(200, OMISSION.items_payload(sess["annotator"]))
 
         if path in ("/api/source/items", "/api/risk/items"):
             sess = self._session()
@@ -994,23 +984,6 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         body = self._read_json()
-
-        if path == "/api/omission/vote":
-            sess = self._session()
-            if not sess:
-                return self._json(401, {"error": "login required"})
-            error = OMISSION.record(sess["annotator"], body)
-            if error:
-                return self._json(400, {"error": error})
-            blob = OMISSION.load_votes(sess["annotator"])
-            num = str(body.get("row") if body.get("row") is not None else "")
-            stored = (blob.get("votes") or {}).get(num) or {}
-            n_lines = OMISSION._n_lines(num)
-            return self._json(200, {
-                "ok": True,
-                "complete": _omission_clean(stored, n_lines) is not None,
-                "n_rated": blob.get("n_rated", 0),
-            })
 
         if path in ("/api/source/vote", "/api/risk/vote"):
             sess = self._session()

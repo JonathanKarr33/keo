@@ -20,9 +20,12 @@ Votes: `severity_votes_annotator{1,2,3}.json`, then `severity_consensus.json`.
 
 Classes: catastrophic, hazardous, major, minor, none. Do not show the prior class.
 
+## Needed now: claims
+
+Two raters mark each of the 114 claims stated, contradicted, or absent at `pref_site/sourcecheck.html`. The arm and the model label stay in `revision_runs/expert_labeled/expert_source_check_key.json`. A blank row is unlabeled.
+
 ## Not on the site yet
 
-- Omissions. For each of the 83 questions: the risk the answer must cover, whether the answer covers it, and whether it adds a warning that does not belong. `revision_runs/expert_labeled/expert_risk_sheet.csv` is blank.
 - E4B items where Haiku and Sonnet disagree are on the site at `pref_site/e4b.html` (17 pairs). A 24-item Phi-4 sheet also exists and is not that set.
 
 ## Legacy sheets
@@ -31,4 +34,4 @@ Classes: catastrophic, hazardous, major, minor, none. Do not show the prior clas
 
 ## Reporting
 
-Report preference agreement, item-level disagreement, and the reconciled labels. Then report agreement with Haiku and with Sonnet after unblinding. Do not treat the labels as a gold standard for the auto-generated questions, and do not claim the severity arm reduces the omissions experts care about until the omission sheet is filled.
+Report preference agreement, item-level disagreement, and the reconciled labels. Then report agreement with Haiku and with Sonnet after unblinding. Do not treat the labels as a gold standard for the auto-generated questions. The paper reports no omission count.

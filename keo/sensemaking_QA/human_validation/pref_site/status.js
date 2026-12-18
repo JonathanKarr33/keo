@@ -11,9 +11,6 @@
   const srcSummary = document.getElementById("src-summary");
   const srcAgree = document.getElementById("src-agree");
   const srcBody = document.querySelector("#src-table tbody");
-  const omitSummary = document.getElementById("omit-summary");
-  const omitAgree = document.getElementById("omit-agree");
-  const omitBody = document.querySelector("#omit-table tbody");
   const paths = document.getElementById("paths");
 
   function cards(by, nItems, nDisc) {
@@ -246,14 +243,13 @@
           : `<tr><td colspan="5" class="empty">No severity votes yet — open Severity.</td></tr>`;
 
         paths.textContent =
-          "Claims, omissions, pairs, E4B, and severity each keep votes for annotators 1, 2, and 3. The scoring keys stay offline.";
+          "Claims, pairs, E4B, and severity each keep votes for annotators 1, 2, and 3. The scoring keys stay offline.";
       });
   }
 
   function load() {
     Promise.all([
       loadMarks("/api/source/labels", srcSummary, srcAgree, srcBody, "Claims", "source"),
-      loadMarks("/api/omission/labels", omitSummary, omitAgree, omitBody, "Omissions", "omission"),
       loadPrefs(),
       loadE4b(),
       loadSeverity(),

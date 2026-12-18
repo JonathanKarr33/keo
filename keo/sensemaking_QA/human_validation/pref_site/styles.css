@@ -1059,6 +1059,11 @@ code { font-size: 0.8em; }
   font: 650 0.95rem var(--display);
   margin: 0 0 0.35rem;
 }
+.omit-side-progress {
+  margin: 0 0 0.4rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
 .omit-dock-bar {
   display: flex;
   align-items: center;

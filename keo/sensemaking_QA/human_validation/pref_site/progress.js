@@ -13,13 +13,6 @@
       blurb: "Is the claim stated, contradicted, or absent? No model label is shown.",
     },
     {
-      title: "Omissions",
-      href: "omission.html",
-      api: "/api/omission/labels",
-      fallback: 20,
-      blurb: "Same record lines for both raters. Say whether each answer includes the line.",
-    },
-    {
       title: "Answer pairs",
       href: "rate.html",
       api: "/api/labels",

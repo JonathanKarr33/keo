@@ -122,7 +122,7 @@
     },
     {
       "path": "judges/anchored/e4b_haiku.json",
-      "role": "Complete anchored judge file for e4b_haiku. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for e4b_haiku. This is the briefing result.",
       "bytes": 4160507,
       "sha256": "c3a7e7593af65f3e891a8abf9cfecff73ea8e8e4c7a31d027c6a77d30fdb02e2"
     },
@@ -134,19 +134,19 @@
     },
     {
       "path": "judges/anchored/e4b_sonnet.json",
-      "role": "Complete anchored judge file for e4b_sonnet. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for e4b_sonnet. This is the briefing result.",
       "bytes": 3978660,
       "sha256": "712a71975563099b1fd335f4d1ebcb35d39aaeee79dbcce3d19d27c3056c014f"
     },
     {
       "path": "judges/anchored/e4b_gpt.json",
-      "role": "Complete anchored judge file for e4b_gpt. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for e4b_gpt. This is the briefing result.",
       "bytes": 3662589,
       "sha256": "547a74a0d6957ea6a5de5b6fa251e4e771d44afbc34158bd2e9b3e20395a882a"
     },
     {
       "path": "judges/anchored/phi4_haiku.json",
-      "role": "Complete anchored judge file for phi4_haiku. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for phi4_haiku. This is the briefing result.",
       "bytes": 4311655,
       "sha256": "daea3ceaf0d1118a92c35de5bbe92e8b9a86876a00488de9282b55cf1c19ba70"
     },
@@ -158,13 +158,19 @@
     },
     {
       "path": "judges/anchored/phi4_sonnet.json",
-      "role": "Complete anchored judge file for phi4_sonnet. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for phi4_sonnet. This is the briefing result.",
       "bytes": 4158563,
       "sha256": "7c1cb68e09c6590e928c3d7663338ba2e9e79b430d0a36418e0fa40eb2621ec3"
     },
     {
+      "path": "judges/anchored/phi4_gpt.json",
+      "role": "Complete anchored judge file for phi4_gpt. This is the briefing result.",
+      "bytes": 3762950,
+      "sha256": "b4666248653233eae3d8263b6fdeab5f7fac26ac937da6928ce9683265a485ba"
+    },
+    {
       "path": "judges/anchored/g31b_haiku.json",
-      "role": "Complete anchored judge file for g31b_haiku. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored judge file for g31b_haiku. This is the briefing result.",
       "bytes": 4420188,
       "sha256": "40baf91423454ba7224fd87b24e830a0a0bbf6ea0fe973e5e5fe61e707c6c682"
     },
@@ -175,8 +181,14 @@
       "sha256": "063e796a7addedddb4d1bfaca7073f0cafeec30c17db9a10c9d5bd42e8f957ca"
     },
     {
+      "path": "judges/anchored/g31b_gpt.json",
+      "role": "Complete anchored judge file for g31b_gpt. This is the briefing result.",
+      "bytes": 3959573,
+      "sha256": "c51b8df145514057de2b87f2f0c6ccbf30634f80ea6b2e319ce1847acc63a315"
+    },
+    {
       "path": "judges/anchored/g31b_sonnet.json",
-      "role": "Complete anchored Gemma-4 31B Sonnet file. Does not replace the pre-anchor tables.",
+      "role": "Complete anchored Gemma-4 31B Sonnet file. This is the briefing result.",
       "bytes": 4316638,
       "sha256": "ad5be00ae186340d36c58a1170a2538b795f040760a80c7a93e3a744fcc3792a"
     },

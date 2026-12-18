@@ -1,1 +1,340 @@
 row,question,claim,given_text,label,note
+1,In what ways do maintenance actions such as replacement and repair differ in their effectiveness across different failure patterns like engine problems and structural damage?,"If the underlying cause of engine failure is systemic, a repair might only be a temporary fix leading to recurrence","GRAPH FACTS:
+RAN OUT OF FUEL — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — DESCENT
+AIRCRAFT — related_to — NOSED OVER IN FURROWS
+AIRCRAFT — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — PARKING
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — RPM LOSS
+AIRCRAFT — related_to — BRAKE PROBLEMS
+FAILURE — related_to — AFTER TAKEOFF
+AFTER TAKEOFF — related_to — UNABLE TO STAY AIRBORNE
+DAMAGED — related_to — FLOATS
+DAMAGED — related_to — LONGERON
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- NARRATIVE: THE AIRCRAFT HAD JUST BEEN RETURNED TO SERVICE AFTER A REPAIR TO THE RIGHT ENGINE FOR AN OIL LEAK. MAINT...
+- (-5)ON 12/01/98, AIRCRAFT N244AE, A SABB-340B, TYPE AIRCRAFT HAD UNDERGONE OVERNIGHT MAINTENANCE. MAINTENANCE CONSI...
+- PROPELLER BLADE SHOWED FATIGUE CRACK THROUGH 2/3 OF WIDTH BEFORE FINAL FAILURE. EMERGENCY LANDING MADE IN PASTURE....",contradicted,
+2,"5. Are there any recurring patterns in the types of engine components that experience leakage, and how can material improvements or redesigns help mitigate these leakage issues?",These failures directly lead to loss of lubrication and catastrophic engine failure,"
+Relevant maintenance_remaining context:
+- POWER LOSS ON ENGINES DUE TO WATER IN FUEL, GEAR PARTIALLY EXTENDED, LOW HYDRAULIC FLUID. AIRCRAFT SAT FOR 5 MONTHS...
+- PARTIAL POWERLOSS ON CLIMBOUT. CRASH LANDED TRYING TO RETURN. HAD KNOWN EXHAUST SYSTEM LEAKS. OUT OF ANNUAL....
+- ENGINE LOST POWER DUE TO FUEL CONTAMINATION. EXCESSIVE AMOUNT OF WATER FOUND IN TANKS....
+- ENGINE MALFUNCTION ON INITIAL CLIMBOUT. FOUND WATER AND FINE DIRT PARTICLES IN STRAINER AND FUSELAGE BELLY DRAIN....
+- OIL FILLER CAP NOT SECURED. RAN OUT OF USEFUL OIL. CRASHED IN TREES. GENERALLY POOR ENGINE MAINTENANCE....
+- FLUCTUATION AND GRADUAL LOSS OF OIL PRESSURE BEFORE SHUTTING ENGINE DOWN. LOOSE OIL FILLER CAP....
+- FUEL LEAK ON CLIMB. RETURNED. LEAKING FUEL WAS DUE TO A LOOSE GAS CAP....
+- LOSS OF OIL PREESURE PRECEEDED ENGINE SHUTDOWN. VECTORS TO AIRPORT, 8 QUARTS OIL ADDED. ENGINE HAD MINOR OIL LEAK....
+- CLIMB NR1 ENGINE FIRE LIGHT. SHUTDOWN. STILL ON. USED BOTTLES. LIGHT OUT. HAD FIRE NO LEAK CHK NOZZLE CHANGE PER AD...
+- OIL SMEAR FINALLLY COVERED WINDSHIELD BEFORE EMERGENCY LANDING WAS MADE. CAUSE OF OIL LEAK NOT DEFINED....
+- ENGINE FAILURE DUE TO WATER IN FUEL....
+- FUEL CAP O RINGS WORN. DID NOT SEAL. LARGE QUANTITY WATER FOUND RIGHT TANK....
+- EN ROUTE TO OBTAIN DUAL. LOST POWER.LOST CONTROL. FUEL CONTAMINATION. NEVER SUMPED DRAINS. HAD PRIOR ROUGH ENGINE....
+- ENGINE QUIT ON TAKEOFF LANDED IN FIELD. WRINKLES IN FUEL BLADDERS. MILKY SUBSTANCE IN CARB BOWL AND FUEL SCREEN....
+- FUEL PRESSURE DECREASED. LOST PART POWER. MUSHED INTO CORNFIELD. NOSED DOWN RUSTY FUEL SCREEN. DIRTY FUEL CAN USED....
+- FLUCTUATING ENGINE OIL PRESSURE. PRECAUTIONARY LANDING. DISCOVERED A LOOSE OIL FILTER CAP....
+- LOST OIL PRESSURE. ENGINE FAILED. NOSED OVER ON FORCED LANDING. DIPSTICK LAYING LOOSE. LOST OIL THROUGH OIL FILLER....
+- FUEL LEAKING FROM AIRCRAFT. RETUR",stated,
+3,How do predictive maintenance strategies differ in their effectiveness across different regions or airline operations?,"In harsh climates, PdM must focus on environmental degradation monitoring including anti-ice system performance and leading-edge erosion","GRAPH FACTS:
+RAN OUT OF FUEL — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — DESCENT
+AIRCRAFT — related_to — NOSED OVER IN FURROWS
+AIRCRAFT — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — PARKING
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — RPM LOSS
+AIRCRAFT — related_to — NORTHWEST AIRLINES DC-10 BOEING
+STORAGE — related_to — TEST FLIGHT
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+MARCH 14, 1995 — related_to — EMERGENCY OFF AIRPORT LANDING
+NEAR THE BLO — related_to — EMERGENCY OFF AIRPORT LANDING
+AIRCRAFT TOOK OFF — related_to — SHORTLY AFTER
+FEBRUARY 19, 2000 — related_to — SKYWAY AIRLINE FLIGHT
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- (-5)ON 12/01/98, AIRCRAFT N244AE, A SABB-340B, TYPE AIRCRAFT HAD UNDERGONE OVERNIGHT MAINTENANCE. MAINTENANCE CONSI...
+- NARRATIVE: DURING A MAINTENANCE PROCEDURE, A COUNTER-BALANCE WEIGHT WAS LOADED ON THIS AIRCRAFT. THE COUNTER-BALANC...
+- FLIGHT RETURNED DUE TO MAG. FAILURE. PILOTS TOOK OFF BEFORE REPAIRS WERE COMPLETED....",absent,
+4,"How do maintenance patterns differ between high-traffic and low-traffic routes, and what implications does this have for resource allocation?",Low-traffic maintenance may use condition-based monitoring or deferred maintenance strategies,"GRAPH FACTS:
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- TAXIING TO RAMP NO FREQUENCY FOR AREA. HAD TO BACK UP DUE OUTBONED TRAFFIC. ATC THEN SET UP 1219 FOR TEMP CONTROL....
+- DURING NR2 ENGINE RUNUP ON TAXIWAY SEVERAL LARGE PIECES OF ASPHALT WERE HURLED INTO AIR,HIT TAIL ON MAINTENANCE RUN...
+- EMERGENCY LIFT-OFF AND GO AROUND DUE TO MAINTENANCE EQUIPMENT ON THE RUNWAY...",absent,
+40,In what ways do maintenance actions such as replacement and repair differ in their effectiveness across different failure patterns like engine problems and structural damage?,"A poorly executed structural repair can create a new, often more dangerous failure point","GRAPH FACTS:
+RAN OUT OF FUEL — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — DESCENT
+AIRCRAFT — related_to — NOSED OVER IN FURROWS
+AIRCRAFT — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — PARKING
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — RPM LOSS
+AIRCRAFT — related_to — BRAKE PROBLEMS
+FAILURE — related_to — AFTER TAKEOFF
+AFTER TAKEOFF — related_to — UNABLE TO STAY AIRBORNE
+DAMAGED — related_to — FLOATS
+DAMAGED — related_to — LONGERON
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- NARRATIVE: THE AIRCRAFT HAD JUST BEEN RETURNED TO SERVICE AFTER A REPAIR TO THE RIGHT ENGINE FOR AN OIL LEAK. MAINT...
+- (-5)ON 12/01/98, AIRCRAFT N244AE, A SABB-340B, TYPE AIRCRAFT HAD UNDERGONE OVERNIGHT MAINTENANCE. MAINTENANCE CONSI...
+- PROPELLER BLADE SHOWED FATIGUE CRACK THROUGH 2/3 OF WIDTH BEFORE FINAL FAILURE. EMERGENCY LANDING MADE IN PASTURE....",absent,
+41,In what ways do maintenance actions such as replacement and repair differ in their effectiveness across different failure patterns like engine problems and structural damage?,"Replacement of a failed component is often the most definitive action to restore reliability, especially if the failure mode is catastrophic or the root cause is unknown","
+Relevant maintenance_remaining context:
+- NARRATIVE: THE AIRCRAFT HAD JUST BEEN RETURNED TO SERVICE AFTER A REPAIR TO THE RIGHT ENGINE FOR AN OIL LEAK. MAINT...
+- (-5)ON 12/01/98, AIRCRAFT N244AE, A SABB-340B, TYPE AIRCRAFT HAD UNDERGONE OVERNIGHT MAINTENANCE. MAINTENANCE CONSI...
+- PROPELLER BLADE SHOWED FATIGUE CRACK THROUGH 2/3 OF WIDTH BEFORE FINAL FAILURE. EMERGENCY LANDING MADE IN PASTURE....
+- (.4)THE PILOT SAID THAT THE ACCIDENT FLIGHT WAS THE FIRST FLIGHT FOLLOWING REPAIRS MADE TO THE ENGINE. HE INDICATED...
+- FLIGHT RETURNED DUE TO MAG. FAILURE. PILOTS TOOK OFF BEFORE REPAIRS WERE COMPLETED....
+- LONG GROUND RUN. JET WASH DAMAGED APPROACH LIGHTS AT RUNWAY DEPARTURE END. ENGINE ANTI ICE NOT USED....
+- NARRATIVE: WHAT STARTED AS AN AIRCRAFT GROUND MAINTENANCE CHECK TURNED INTO AN ABORTED TAKEOFF DUE TO LACK OF ANY A...
+- AFTER SEVERAL FORCED LANDINGS DUE TO ROUGH ENGINE WAS FORCED DOWN AGAIN. HAD BEEN IN STORAGE. RUST, VARNISH IN FUEL...
+- (.19)ON MARCH 14, 2001, ABOUT 1120 EASTERN STANDARD TIME, A CESSNA 150, N6584F, WAS SUBSTANTIALLY DAMAGED DURING A...
+- NARRATIVE: DURING A MAINTENANCE PROCEDURE, A COUNTER-BALANCE WEIGHT WAS LOADED ON THIS AIRCRAFT. THE COUNTER-BALANC...
+- (-23)ON DECEMBER 6, 2000, A SIGNATURE FLIGHT SUPPORT BELTLOADER CAUSED M",contradicted,
+42,"How do engine problems and fastener issues correlate with specific maintenance actions, and what patterns emerge in their resolutions?",Fasteners act as critical connection points between primary and secondary systems,"GRAPH FACTS:
+QUIT — related_to — ENGINE
+NOT DEVELOPING ENOUGH POWER — related_to — ENGINE
+AIRCRAFT — related_to — DESCENT
+AIRCRAFT — related_to — NOSED OVER IN FURROWS
+AIRCRAFT — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — PARKING
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — RPM LOSS
+AIRCRAFT — related_to — BRAKE PROBLEMS
+AIRCRAFT — related_to — CESSNA 207
+UNABLE TO STAY AIRBORNE — related_to — AFTER TAKEOFF
+FERRY FLIGHT — related_to — RAN OUT OF FUEL
+POWER FAILURE — related_to — ENGINE
+BAD OIL LEAK — related_to — ENGINE
+OVERHEAT — related_to — ENGINE
+CESSNA 207 — related_to — BETHEL AIRPORT
+CESSNA 207 — related_to — ENGINE
+STARTED CUTTING OUT — related_to — ENGINE
+SOLID ICE IN CARBURETOR BOWL — related_to — ENGINE
+ENGINE — related_to — HOT OIL SMELL
+ENGINE — related_to — CRACKED ENGINE CASE
+ENGINE — related_to — FAILURE
+FAILURE — related_to — AFTER TAKEOFF
+STALLED — related_to — CRASHED
+STALLED — related_to — CLIMBOUT
+CLIMBOUT — related_to — ROUGH ENGINE
+CLIMBOUT — related_to — TOW RELEASE
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+NR1 ENGINE — related_to — COMPRESSOR STALL
+NEAR H71 — related_to — LEFT ENGINE
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- LONG GROUND RUN. JET WASH DAMAGED APPROACH LIGHTS AT RUNWAY DEPARTURE END. ENGINE ANTI ICE NOT USED....
+- NARRATIVE: THE AIRCRAFT HAD JUST BEEN RETURNED TO SERVICE AFTER A REPAIR TO THE RIGHT ENGINE FOR AN OIL LEAK. MAINT...
+- DURING NR2 ENGINE RUNUP ON TAXIWAY SEVERAL LARGE PIECES OF ASPHALT WERE HURLED INTO AIR,HIT TAIL ON MAINTENANCE RUN...",absent,
+89,"3. What environmental or operational conditions lead to the rough engine incidents, and how can regular maintenance practices be adjusted to detect and rectify these issues before they manifest during operations?",Exhaust valve sticking causes rough engine incidents,"GRAPH FACTS:
+QUIT — related_to — ENGINE
+NOT DEVELOPING ENOUGH POWER — related_to — ENGINE
+AIRCRAFT — related_to — DESCENT
+AIRCRAFT — related_to — NOSED OVER IN FURROWS
+AIRCRAFT — related_to — FERRY FLIGHT
+AIRCRAFT — related_to — PARKING
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — RPM LOSS
+AIRCRAFT — related_to — CESSNA 207
+UNABLE TO STAY AIRBORNE — related_to — AFTER TAKEOFF
+POWER FAILURE — related_to — ENGINE
+BAD OIL LEAK — related_to — ENGINE
+OVERHEAT — related_to — ENGINE
+CESSNA 207 — related_to — BETHEL AIRPORT
+CESSNA 207 — related_to — ENGINE
+STARTED CUTTING OUT — related_to — ENGINE
+SOLID ICE IN CARBURETOR BOWL — related_to — ENGINE
+ENGINE — related_to — HOT OIL SMELL
+ENGINE — related_to — CRACKED ENGINE CASE
+ENGINE — related_to — FAILURE
+FAILURE — related_to — AFTER TAKEOFF
+STALLED — related_to — CRASHED
+STALLED — related_to — CLIMBOUT
+CLIMBOUT — related_to — ROUGH ENGINE
+CLIMBOUT — related_to — TOW RELEASE
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+FUEL FILTER — related_to — FUEL CONTAMINATION
+FUEL CONTAMINATION — related_to — AIRFRAME FUEL FILTER
+FUEL CONTAMINATION — related_to — ENGINE DRIVEN FUEL PUMP FILTER
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- AFTER SEVERAL FORCED LANDINGS DUE TO ROUGH ENGINE WAS FORCED DOWN AGAIN. HAD BEEN IN STORAGE. RUST, VARNISH IN FUEL...
+- OBSERVED TO HAVE ROUGH ENGINE ON RUNUP. DEPARTED CONTINUED ROUGH. TRIED RETURN. CRASHED. EXHAUST VALVE STUCK OPEN....
+- ROUGH ENGINE. POWER LOSS. LANDED SOFT TERRAIN. NOSED OVER FOUND WATER IN FUEL....",stated,
+90,"How do maintenance patterns differ between high-traffic and low-traffic routes, and what implications does this have for resource allocation?",High-traffic maintenance patterns are dominated by time-based and cycle-based inspections,"GRAPH FACTS:
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+WORN OUT & INEFFECTIVE BRAKES — related_to — STRUCK
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- TAXIING TO RAMP NO FREQUENCY FOR AREA. HAD TO BACK UP DUE OUTBONED TRAFFIC. ATC THEN SET UP 1219 FOR TEMP CONTROL....
+- DURING NR2 ENGINE RUNUP ON TAXIWAY SEVERAL LARGE PIECES OF ASPHALT WERE HURLED INTO AIR,HIT TAIL ON MAINTENANCE RUN...
+- EMERGENCY LIFT-OFF AND GO AROUND DUE TO MAINTENANCE EQUIPMENT ON THE RUNWAY...",absent,
+91,"How do maintenance patterns differ between high-traffic and low-traffic routes, and what implications does this have for resource allocation?",Maintenance patterns differ between high-traffic and low-traffic routes in frequency and intensity of scheduled inspections,"
+Relevant maintenance_remaining context:
+- TAXIING TO RAMP NO FREQUENCY FOR AREA. HAD TO BACK UP DUE OUTBONED TRAFFIC. ATC THEN SET UP 1219 FOR TEMP CONTROL....
+- DURING NR2 ENGINE RUNUP ON TAXIWAY SEVERAL LARGE PIECES OF ASPHALT WERE HURLED INTO AIR,HIT TAIL ON MAINTENANCE RUN...
+- EMERGENCY LIFT-OFF AND GO AROUND DUE TO MAINTENANCE EQUIPMENT ON THE RUNWAY...
+- DURING TAXI INTO POSITION PROP DAMAGE DUE TO UNKNOWN DEBRIS LEFT FROM RUNWAY MAINTENANCE....
+- LONG GROUND RUN. JET WASH DAMAGED APPROACH LIGHTS AT RUNWAY DEPARTURE END. ENGINE ANTI ICE NOT USED....
+- NARRATIVE: DURING A MAINTENANCE PROCEDURE, A COUNTER-BALANCE WEIGHT WAS LOADED ON THIS AIRCRAFT. THE COUNTER-BALANC...
+- WHILE TAXIING FOR TAKEOFF PAVEMENT GAVE AWAY. WHEEL FELL THRU DEEP HOLE. PAVEMENT UNDERMINED BY BROKEN DRAIN PIPE....
+- NARRATIVE: WHAT STARTED AS AN AIRCR",absent,
+92,"How do incident rates of engine problems compare between different airline operators, and what maintenance practices contribute to these differences?",Instances where pilots operate aircraft before maintenance sign-offs are complete highlight the vital role of strict adherence to operational procedures,"
+Relevant maintenance_remaining context:
+- NARRATIVE: THE AIRCRAFT HAD JUST BEEN RETURNED TO SERVICE AFTER A REPAIR TO THE RIGHT ENGINE FOR AN OIL LEAK. MAINT...
+- CRASH OCCURRED DURING FORCED LANDING AFTER ENGINE FAILURE DURING TAKEOFF. AIRCRAFT HAD NOT HAD ANNUAL INSPECTION....
+- TEST FLIGHT. LOST POWER. HAD HISTORY COMPRESSOR STALLS. DEFERRED INSPECTION. ENGINE STALLED. STATOR VANES ERRODED....
+- (.4)THE PILOT SAID THAT THE ACCIDENT FLIGHT WAS THE FIRST FLIGHT FOLLOWING REPAIRS MADE TO THE ENGINE. HE INDICATED...
+- BOTH ENGINES QUIT EN ROUTE. HIT TREES ON FORCED LANDING. FUEL INLET SCREENS FOULED. AIRCRAFT NOT FLOWN FOR 2 YEARS....
+- ENGINES QUIT DUE TO FUEL VENTS BEING PLUGGED. AIRCRAFT DAMAGED DURING EMERGENCY LANDING....
+- ENGINE FAILED ENROUTE. PILOT DITCHED IN THE OCEAN. PILOT CLAIMED FUEL CONTAMINATION WAS CAUSE OF ACCIDENT....
+- THE ENGINES FAILED WHEN FUEL TANKS WERE SWITCHED. THE PILOT WAS AWARE OF THE PROBLEM. AIRCRAFT WAS DITCHED IN OCEAN...
+- LEFT UPPER ENGINE COWLING CAME LOOSE AND SEPARATED AIRCRAFT. ONE LATCH HAD STRESS DAMAGE....
+- FLIGHT RETURNED DUE TO MAG. FAILURE. PILOTS TOOK OFF BEFORE REPAIRS WERE COMPLETED....
+- NARRATIVE: THE #1 ENGINE CORE COWL CAME OFF THE AIRCRAFT FOLLOWING TAKE-OFF. COMPANY DISCIPLINARY ACTION WAS ADMINI...
+- PILOT FLEW AIRCRAFT NOT SIGNED OFF AFTER INSPECTION. LOST UPPER ENGINE COWLING IN FLIGHT. HAD NOT BEEN FASTENED....
+- THE ENGINE FAILED FROM FUEL CONTAMI",absent,
+93,Which component combinations show the highest risk of recurring leakage issues and what preventive measures can be implemented to mitigate this risk?,Fuel System Sealing and Filtration represent a high-risk area where fuel ingress or contamination is possible.,"GRAPH FACTS:
+QUIT — related_to — ENGINE
+NOT DEVELOPING ENOUGH POWER — related_to — ENGINE
+AIRCRAFT — related_to — ANNUAL INSPECTION
+AIRCRAFT — related_to — CESSNA 207
+UNABLE TO STAY AIRBORNE — related_to — AFTER TAKEOFF
+POWER FAILURE — related_to — ENGINE
+BAD OIL LEAK — related_to — ENGINE
+OVERHEAT — related_to — ENGINE
+CESSNA 207 — related_to — BETHEL AIRPORT
+CESSNA 207 — related_to — ENGINE
+STARTED CUTTING OUT — related_to — ENGINE
+OIL FILLER CAP — related_to — ENGINE
+SOLID ICE IN CARBURETOR BOWL — related_to — ENGINE
+ENGINE — related_to — HOT OIL SMELL
+ENGINE — related_to — CRACKED ENGINE CASE
+ENGINE — related_to — FAILURE
+FAILURE — related_to — AFTER TAKEOFF
+FUEL EXHAUSTION — related_to — FUEL SIPHONED
+FUEL FILTER — related_to — FUEL CONTAMINATION
+FUEL CONTAMINATION — related_to — AIRFRAME FUEL FILTER
+FUEL CONTAMINATION — related_to — ENGINE DRIVEN FUEL PUMP FILTER
+PASSENGERS ONBOARD — related_to — INSUFFICIENT NUMBER OF SEATS AND OXYGEN MASKS
+LEFT FUEL CAP LEAKED — related_to — PREVENTED GRAVITY FUEL FLOW
+
+Community-based Knowledge Summary:
+
+Community 1 (61 nodes):
+Key path: Rough Engine, which relates to Climbout, which relates to Tow Release
+
+Community 2 (9 nodes):
+Key path: Aborted, which relates to Noticed
+
+Community 3 (7 nodes):
+Key path: Baggage Cart, which relates to Ground Stand
+
+RECORDS:
+
+Relevant maintenance_remaining context:
+- PARTIAL POWERLOSS ON CLIMBOUT. CRASH LANDED TRYING TO RETURN. HAD KNOWN EXHAUST SYSTEM LEAKS. OUT OF ANNUAL....
+- OIL SMEAR FINALLLY COVERED WINDSHIELD BEFORE EMERGENCY LANDING WAS MADE. CAUSE OF OIL LEAK NOT DEFINED....
+- PARTIAL POWER FAILURE AT CRUISE. NO DAMAGE DURING EMERGENCY LANDING. WATER FOUND IN FUEL....",stated,

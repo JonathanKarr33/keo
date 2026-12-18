@@ -13,8 +13,7 @@
     fetch("/api/severity/labels").then((r) => r.json()),
     fetch("/api/e4b/labels").then((r) => r.json()),
     fetch("/api/source/labels").then((r) => r.json()),
-    fetch("/api/omission/labels").then((r) => r.json()),
-  ]).then(([prefs, sev, e4b, src, omit]) => {
+  ]).then(([prefs, sev, e4b, src]) => {
     const sevMax = (sev.summary && sev.summary.n_items) || 100;
     const e4bMax = (e4b.summary && e4b.summary.n_items) || 17;
     const pairs = [1, 2].map((who) => rated(prefs, String(who)));
@@ -52,19 +51,8 @@
     document.getElementById("blurb-src").textContent =
       `Annotator 1 ${srcN[0]}/${srcMax} · Annotator 2 ${srcN[1]}/${srcMax}. No model label is shown.`;
 
-    const omitMax = (omit.summary && omit.summary.n_items) || 20;
-    const omitN = [1, 2].map((who) => rated(omit, String(who)));
-    const omitDone = omitMax > 0 && omitN.every((n) => n >= omitMax);
-    const omitCard = document.getElementById("tag-omit").closest(".feature");
-    omitCard.classList.toggle("done", omitDone);
-    omitCard.classList.toggle("now", !omitDone);
-    document.getElementById("tag-omit").textContent = omitDone ? "Done" : "Open";
-    document.getElementById("blurb-omit").textContent =
-      `Annotator 1 ${omitN[0]}/${omitMax} · Annotator 2 ${omitN[1]}/${omitMax}. Same lines for both.`;
-
     const open = [];
     if (!srcDone) open.push("the claim source check");
-    if (!omitDone) open.push("omissions");
     if (!sevDone) open.push("severity");
     if (!e4bDone) open.push("the E4B pairs");
     title.textContent = open.length

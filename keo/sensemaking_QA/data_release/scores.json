@@ -1,7 +1,8 @@
 {
   "description": "Headline numbers recomputed from the files in this release. A nonsignificant gap is not equivalence. Official program scores are not the homemade retrieval scores.",
   "anchored_rescore": {
-    "replaces_published_tables": false,
+    "replaces_published_tables": true,
+    "briefing_result": "Anchored rescore. The pre-anchor matrices are the setup, not the briefing result.",
     "rubric": "mean of five holistic criteria on 83 questions",
     "g31b_sonnet": {
       "reportable": true,
@@ -683,6 +684,141 @@
           }
         }
       },
+      "phi4_gpt": {
+        "reportable": true,
+        "source": "judges/anchored/phi4_gpt.json",
+        "means": {
+          "textchunkrag": 2.386,
+          "keo": 2.439,
+          "chunk_tok": 2.458,
+          "chunk_sum": 2.571,
+          "chunk_dedup": 2.359,
+          "keo_shuf": 2.431,
+          "keo_norel": 2.431
+        },
+        "means_full": {
+          "textchunkrag": 2.3855421686746987,
+          "keo": 2.4385542168674705,
+          "chunk_tok": 2.4578313253012047,
+          "chunk_sum": 2.5710843373493972,
+          "chunk_dedup": 2.359036144578313,
+          "keo_shuf": 2.4313253012048195,
+          "keo_norel": 2.4313253012048195
+        },
+        "paired_vs_keo": {
+          "reference": "keo",
+          "n": 83,
+          "family_size": 6,
+          "metric": "overall",
+          "alpha": 0.05,
+          "seed": 1234,
+          "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+          "arms": {
+            "textchunkrag": {
+              "mean": 2.386,
+              "delta": -0.053,
+              "delta_full": -0.053012048192771076,
+              "ci95": [
+                -0.128,
+                0.022
+              ],
+              "ci95_full": [
+                -0.127710843373494,
+                0.02168674698795184
+              ],
+              "p": 0.1961,
+              "p_holm": 0.7843,
+              "p_holm_full": 0.7843215678432157,
+              "detected": false
+            },
+            "chunk_tok": {
+              "mean": 2.458,
+              "delta": 0.019,
+              "delta_full": 0.01927710843373497,
+              "ci95": [
+                -0.051,
+                0.089
+              ],
+              "ci95_full": [
+                -0.05060240963855417,
+                0.08915662650602414
+              ],
+              "p": 0.6405,
+              "p_holm": 1.0,
+              "p_holm_full": 1.0,
+              "detected": false
+            },
+            "chunk_sum": {
+              "mean": 2.571,
+              "delta": 0.133,
+              "delta_full": 0.13253012048192772,
+              "ci95": [
+                0.06,
+                0.21
+              ],
+              "ci95_full": [
+                0.06024096385542168,
+                0.2096385542168675
+              ],
+              "p": 0.0012,
+              "p_holm": 0.0072,
+              "p_holm_full": 0.007199280071992801,
+              "detected": true
+            },
+            "chunk_dedup": {
+              "mean": 2.359,
+              "delta": -0.08,
+              "delta_full": -0.07951807228915661,
+              "ci95": [
+                -0.157,
+                -0.002
+              ],
+              "ci95_full": [
+                -0.15662650602409636,
+                -0.0024096385542168347
+              ],
+              "p": 0.0569,
+              "p_holm": 0.2845,
+              "p_holm_full": 0.28447155284471554,
+              "detected": false
+            },
+            "keo_shuf": {
+              "mean": 2.431,
+              "delta": -0.007,
+              "delta_full": -0.007228915662650601,
+              "ci95": [
+                -0.077,
+                0.065
+              ],
+              "ci95_full": [
+                -0.07710843373493974,
+                0.06506024096385543
+              ],
+              "p": 0.8964,
+              "p_holm": 1.0,
+              "p_holm_full": 1.0,
+              "detected": false
+            },
+            "keo_norel": {
+              "mean": 2.431,
+              "delta": -0.007,
+              "delta_full": -0.007228915662650587,
+              "ci95": [
+                -0.072,
+                0.055
+              ],
+              "ci95_full": [
+                -0.072289156626506,
+                0.05542168674698801
+              ],
+              "p": 0.886,
+              "p_holm": 1.0,
+              "p_holm_full": 1.0,
+              "detected": false
+            }
+          }
+        }
+      },
       "g31b_haiku": {
         "reportable": true,
         "source": "judges/anchored/g31b_haiku.json",
@@ -814,6 +950,141 @@
               "p_holm": 1.0,
               "p_holm_full": 1.0,
               "detected": false
+            }
+          }
+        }
+      },
+      "g31b_gpt": {
+        "reportable": true,
+        "source": "judges/anchored/g31b_gpt.json",
+        "means": {
+          "textchunkrag": 2.802,
+          "keo": 2.908,
+          "chunk_tok": 3.075,
+          "chunk_sum": 2.973,
+          "chunk_dedup": 2.802,
+          "keo_shuf": 2.942,
+          "keo_norel": 3.058
+        },
+        "means_full": {
+          "textchunkrag": 2.8024096385542165,
+          "keo": 2.9084337349397593,
+          "chunk_tok": 3.0746987951807228,
+          "chunk_sum": 2.9734939759036143,
+          "chunk_dedup": 2.802409638554217,
+          "keo_shuf": 2.942168674698795,
+          "keo_norel": 3.057831325301205
+        },
+        "paired_vs_keo": {
+          "reference": "keo",
+          "n": 83,
+          "family_size": 6,
+          "metric": "overall",
+          "alpha": 0.05,
+          "seed": 1234,
+          "method": "paired percentile bootstrap 95% CI; two-sided sign-flip permutation; Holm across the non-reference arms",
+          "arms": {
+            "textchunkrag": {
+              "mean": 2.802,
+              "delta": -0.106,
+              "delta_full": -0.1060240963855422,
+              "ci95": [
+                -0.227,
+                0.014
+              ],
+              "ci95_full": [
+                -0.2265060240963856,
+                0.014457831325301186
+              ],
+              "p": 0.0932,
+              "p_holm": 0.3728,
+              "p_holm_full": 0.37276272372762725,
+              "detected": false
+            },
+            "chunk_tok": {
+              "mean": 3.075,
+              "delta": 0.166,
+              "delta_full": 0.16626506024096382,
+              "ci95": [
+                0.065,
+                0.27
+              ],
+              "ci95_full": [
+                0.06506024096385536,
+                0.2698795180722891
+              ],
+              "p": 0.0029,
+              "p_holm": 0.0145,
+              "p_holm_full": 0.0144985501449855,
+              "detected": true
+            },
+            "chunk_sum": {
+              "mean": 2.973,
+              "delta": 0.065,
+              "delta_full": 0.06506024096385542,
+              "ci95": [
+                -0.053,
+                0.188
+              ],
+              "ci95_full": [
+                -0.05301204819277109,
+                0.1879518072289156
+              ],
+              "p": 0.3072,
+              "p_holm": 0.6143,
+              "p_holm_full": 0.6143385661433857,
+              "detected": false
+            },
+            "chunk_dedup": {
+              "mean": 2.802,
+              "delta": -0.106,
+              "delta_full": -0.1060240963855422,
+              "ci95": [
+                -0.229,
+                0.014
+              ],
+              "ci95_full": [
+                -0.2289156626506024,
+                0.014457831325301191
+              ],
+              "p": 0.0936,
+              "p_holm": 0.3728,
+              "p_holm_full": 0.37276272372762725,
+              "detected": false
+            },
+            "keo_shuf": {
+              "mean": 2.942,
+              "delta": 0.034,
+              "delta_full": 0.03373493975903611,
+              "ci95": [
+                -0.06,
+                0.125
+              ],
+              "ci95_full": [
+                -0.0602409638554217,
+                0.12530120481927706
+              ],
+              "p": 0.5144,
+              "p_holm": 0.6143,
+              "p_holm_full": 0.6143385661433857,
+              "detected": false
+            },
+            "keo_norel": {
+              "mean": 3.058,
+              "delta": 0.149,
+              "delta_full": 0.14939759036144576,
+              "ci95": [
+                0.06,
+                0.239
+              ],
+              "ci95_full": [
+                0.060240963855421686,
+                0.23855421686746983
+              ],
+              "p": 0.0015,
+              "p_holm": 0.009,
+              "p_holm_full": 0.008999100089991,
+              "detected": true
             }
           }
         }

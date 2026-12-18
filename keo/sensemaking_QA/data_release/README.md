@@ -25,7 +25,7 @@ A row in `scores.json` is reportable only when `reportable` is true. A benchmark
 - `benchmarks/graphrag_bench_900_not_a_graph_test/` used 900-character chunks. Two chunks fill the 1,800-character budget before any neighbor is added. It is kept so the failed pass is visible. It is not the graph result.
 - Gemma-4 31B Sonnet is complete and is in the table above.
 
-The anchored means do not replace the pre-anchor tables in the paper. They are a separate rescore of the same published answer files. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The only detected length-matched gap in the finished files is E4B under Haiku.
+The anchored means are the briefing result in the paper. The pre-anchor matrices are the setup. `anchored_means.csv` is the same table as below. `anchored_paired.csv` is each other arm minus KEO, with a bootstrap 95% interval and a Holm test across the six non-KEO arms. A gap is detected only when `detected` is true. The detected length-matched gaps in the finished files are E4B under Haiku and Gemma-4 31B under GPT.
 
 ## Anchored rescore
 
@@ -38,10 +38,12 @@ Holistic mean of five criteria, 83 questions, no failed questions: global perspe
 | E4B GPT | 2.347 | 2.386 | 2.439 | 2.511 | 2.325 | 2.330 | 2.352 |
 | Phi-4 Haiku | 2.371 | 2.424 | 2.366 | 2.542 | 2.386 | 2.414 | 2.506 |
 | Phi-4 Sonnet | 2.002 | 2.188 | 2.087 | 2.272 | 1.986 | 2.152 | 2.212 |
+| Phi-4 GPT | 2.386 | 2.439 | 2.458 | 2.571 | 2.359 | 2.431 | 2.431 |
 | Gemma-4 31B Haiku | 2.935 | 3.207 | 3.166 | 3.202 | 2.925 | 3.258 | 3.193 |
+| Gemma-4 31B GPT | 2.802 | 2.908 | 3.075 | 2.973 | 2.802 | 2.942 | 3.058 |
 | Gemma-4 31B Sonnet | 2.525 | 2.773 | 2.901 | 2.860 | 2.489 | 2.894 | 2.875 |
 
-GPT is gpt-5.6-luna, a legacy third family. It is not a replacement for the Claude columns.
+GPT is gpt-5.6-luna, a third judge on the anchored files. It is scored separately from Haiku and Sonnet and is not pooled with them.
 
 ## Official programs
 
