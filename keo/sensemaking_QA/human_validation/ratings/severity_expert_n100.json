@@ -11,7 +11,7 @@
       "relation": "PART OF",
       "tail": "OIL LINE",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 1,
@@ -19,7 +19,7 @@
       "relation": "HAS CAUSE",
       "tail": "OVER RAN RUNWAY INTO A DITCH",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 2,
@@ -27,7 +27,7 @@
       "relation": "HAS CAUSE",
       "tail": "UNABLE TO CLIMB",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 3,
@@ -35,7 +35,7 @@
       "relation": "HAS CAUSE",
       "tail": "LOST CONTROL",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 4,
@@ -43,7 +43,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "200 FEET",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 5,
@@ -51,7 +51,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "INFLIGHT",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 6,
@@ -59,7 +59,7 @@
       "relation": "FOLLOWED BY",
       "tail": "HYDRAULIC ON",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 7,
@@ -67,7 +67,7 @@
       "relation": "HAS EFFECT",
       "tail": "FORCED LANDING",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 8,
@@ -75,7 +75,7 @@
       "relation": "FOLLOWED BY",
       "tail": "EMERGENCY LANDING",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 9,
@@ -83,7 +83,7 @@
       "relation": "INSTANCE OF",
       "tail": "AIRPLANE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 10,
@@ -91,7 +91,7 @@
       "relation": "HAS CAUSE",
       "tail": "LOST POWER",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 11,
@@ -99,7 +99,7 @@
       "relation": "INSTANCE OF",
       "tail": "DMGD",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 12,
@@ -107,7 +107,7 @@
       "relation": "HAS EFFECT",
       "tail": "TEARING LOOSE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 13,
@@ -115,7 +115,7 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE TO QUIT",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 14,
@@ -123,7 +123,7 @@
       "relation": "HAS EFFECT",
       "tail": "FOUND WATER IN FUEL",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 15,
@@ -131,7 +131,7 @@
       "relation": "NOT FOLLOWED BY",
       "tail": "NOSE GEAR COLLAPSED",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 16,
@@ -139,7 +139,7 @@
       "relation": "HAS CAUSE",
       "tail": "LOSS OF ALTERNATOR",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 17,
@@ -147,7 +147,7 @@
       "relation": "NOT FUELED",
       "tail": "FUEL LEAK",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 18,
@@ -155,7 +155,7 @@
       "relation": "INSTANCE OF",
       "tail": "TOTALLY WORN",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 19,
@@ -163,7 +163,7 @@
       "relation": "HAS EFFECT",
       "tail": "COLLAPSED",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 20,
@@ -171,7 +171,7 @@
       "relation": "HAS CAUSE",
       "tail": "INSTRUMENT LIGHT INOPERATIVE",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 21,
@@ -179,7 +179,7 @@
       "relation": "INSTANCE OF",
       "tail": "OUT",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 22,
@@ -187,7 +187,7 @@
       "relation": "PART OF",
       "tail": "LANDED",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 23,
@@ -195,7 +195,7 @@
       "relation": "HAS CAUSE",
       "tail": "ELECTRICAL SYSTEM FAILED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 24,
@@ -203,7 +203,7 @@
       "relation": "QUIT",
       "tail": "BASE",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 25,
@@ -211,7 +211,7 @@
       "relation": "HAS CAUSE",
       "tail": "VACUUM IN THE TANK",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 26,
@@ -219,7 +219,7 @@
       "relation": "HAS EFFECT",
       "tail": "LANDED ON FREEWAY",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 27,
@@ -227,7 +227,7 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE SHUTDOWN",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 28,
@@ -235,7 +235,7 @@
       "relation": "HAS CAUSE",
       "tail": "WATER IN FUEL",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 29,
@@ -243,7 +243,7 @@
       "relation": "FOLLOWED BY",
       "tail": "TOTAL ELECTRICAL FAILURE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 30,
@@ -251,7 +251,7 @@
       "relation": "FOLLOWED BY",
       "tail": "BATTERY DISCHARING",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 31,
@@ -259,7 +259,7 @@
       "relation": "HAS EFFECT",
       "tail": "NR2 ENGINE FIRE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 32,
@@ -267,7 +267,7 @@
       "relation": "LOCATION",
       "tail": "NEAR",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 33,
@@ -275,7 +275,7 @@
       "relation": "HAS CAUSE",
       "tail": "PREVIOUS HARD LANDING",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 34,
@@ -283,7 +283,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "LIFTOFF",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 35,
@@ -291,7 +291,7 @@
       "relation": "TIME PERIOD",
       "tail": "TAKEOFF",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 36,
@@ -299,7 +299,7 @@
       "relation": "INSTANCE OF",
       "tail": "STALLED AND CRASHED",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 37,
@@ -307,7 +307,7 @@
       "relation": "HAS EFFECT",
       "tail": "COLLAPSED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 38,
@@ -315,7 +315,7 @@
       "relation": "LOCATION",
       "tail": "ENGINE COWL",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 39,
@@ -323,7 +323,7 @@
       "relation": "INSTANCE OF",
       "tail": "EMERGENCY LANDING",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 40,
@@ -331,7 +331,7 @@
       "relation": "HAS EFFECT",
       "tail": "AVOIDING TREES",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 41,
@@ -339,7 +339,7 @@
       "relation": "HAS EFFECT",
       "tail": "NOSE GEAR COLLAPSED",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 42,
@@ -347,7 +347,7 @@
       "relation": "HAS CAUSE",
       "tail": "ELECTRICAL FAILURE",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 43,
@@ -355,7 +355,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "BELOW VMC",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 44,
@@ -363,7 +363,7 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE TO STOP",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 45,
@@ -371,7 +371,7 @@
       "relation": "LOCATION",
       "tail": "COCKPIT",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 46,
@@ -379,7 +379,7 @@
       "relation": "HAS CAUSE",
       "tail": "FAILED TO REMOVE NOSE DOWNLOCK PIN",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 47,
@@ -387,7 +387,7 @@
       "relation": "LOCATION",
       "tail": "OFF END RWY",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 48,
@@ -395,7 +395,7 @@
       "relation": "NEEDED TO BE PURGED OF AIR",
       "tail": "BRAKE FAILURE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 49,
@@ -403,7 +403,7 @@
       "relation": "FOLLOWED BY",
       "tail": "PLANE CRASHED",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 50,
@@ -411,7 +411,7 @@
       "relation": "PART OF",
       "tail": "RUDDER",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 51,
@@ -419,7 +419,7 @@
       "relation": "HAS CAUSE",
       "tail": "LIFTOFF",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 52,
@@ -427,7 +427,7 @@
       "relation": "HAS CAUSE",
       "tail": "GRASS AND DIRT IN ENGINE COMPARTMENT",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 53,
@@ -435,7 +435,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "200 FEET",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 54,
@@ -443,7 +443,7 @@
       "relation": "SHUT DOWN BY",
       "tail": "ENGINE",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 55,
@@ -451,7 +451,7 @@
       "relation": "FOLLOWED BY",
       "tail": "JUMP START",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 56,
@@ -459,7 +459,7 @@
       "relation": "PART OF",
       "tail": "COWLING",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 57,
@@ -467,7 +467,7 @@
       "relation": "HAS CAUSE",
       "tail": "DIPSTICK NOT BEING SECURED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 58,
@@ -475,7 +475,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "EMERGENCY LANDING",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 59,
@@ -483,7 +483,7 @@
       "relation": "HAS CAUSE",
       "tail": "BACKFIRED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 60,
@@ -491,7 +491,7 @@
       "relation": "HAS CAUSE",
       "tail": "DUST COVER PLATE NOT REMOVED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 61,
@@ -499,7 +499,7 @@
       "relation": "HAS CAUSE",
       "tail": "REBUILDING",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 62,
@@ -507,7 +507,7 @@
       "relation": "INFLUENCED BY",
       "tail": "ICING FORECAST",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 63,
@@ -515,7 +515,7 @@
       "relation": "HAS CAUSE",
       "tail": "PILOT ABORTED TAKEOFF",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 64,
@@ -523,7 +523,7 @@
       "relation": "FOLLOWS",
       "tail": "FAILED TO SEE WARNING LIGHT",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 65,
@@ -531,7 +531,7 @@
       "relation": "EQUIPPED WITH",
       "tail": "HYDRAULIC PUMP",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 66,
@@ -539,7 +539,7 @@
       "relation": "HAS CAUSE",
       "tail": "SMOKE",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 67,
@@ -547,7 +547,7 @@
       "relation": "PREOCCUPIED WITH",
       "tail": "PREV NOSE WHEEL VIBRATION",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 68,
@@ -555,7 +555,7 @@
       "relation": "INSTANCE OF",
       "tail": "EVENT",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 69,
@@ -563,7 +563,7 @@
       "relation": "HAS CAUSE",
       "tail": "OIL LEAK",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 70,
@@ -571,7 +571,7 @@
       "relation": "INSTANCE OF",
       "tail": "FORCED LANDING",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 71,
@@ -579,7 +579,7 @@
       "relation": "HAS EFFECT",
       "tail": "LOW ON FLUID",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 72,
@@ -587,7 +587,7 @@
       "relation": "LOCATION",
       "tail": "RIGHT TANK",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 73,
@@ -595,7 +595,7 @@
       "relation": "WORN OUT",
       "tail": "BRAKE RESERVOIR",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 74,
@@ -603,7 +603,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "GRASS RUNWAY",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 75,
@@ -611,7 +611,7 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE QUIT",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 76,
@@ -619,7 +619,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "CRUISE",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 77,
@@ -627,7 +627,7 @@
       "relation": "HAS EFFECT",
       "tail": "ENGINE QUIT",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 78,
@@ -635,7 +635,7 @@
       "relation": "HAS CAUSE",
       "tail": "HIGH WIND",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 79,
@@ -643,7 +643,7 @@
       "relation": "INSTANCE OF",
       "tail": "WORN",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 80,
@@ -651,7 +651,7 @@
       "relation": "INSTANCE OF",
       "tail": "PILOT",
       "annotator_a_class": "none",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 81,
@@ -659,7 +659,7 @@
       "relation": "HAS EFFECT",
       "tail": "CRACKED WINDSHIELD",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 82,
@@ -667,7 +667,7 @@
       "relation": "HAS EFFECT",
       "tail": "EXPLODED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 83,
@@ -675,7 +675,7 @@
       "relation": "OPENED ON",
       "tail": "TAKEOFF",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 84,
@@ -683,7 +683,7 @@
       "relation": "HAS CAUSE",
       "tail": "TAKEOFF",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 85,
@@ -691,7 +691,7 @@
       "relation": "HAS EFFECT",
       "tail": "CRASHED",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 86,
@@ -699,7 +699,7 @@
       "relation": "FOLLOWED BY",
       "tail": "USED BOOST PUMP",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 87,
@@ -707,7 +707,7 @@
       "relation": "HAS CAUSE",
       "tail": "LANDING GEAR SWITCH IMPROPERLY PLACED",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 88,
@@ -715,7 +715,7 @@
       "relation": "HAD",
       "tail": "ELECTRICAL FAILURE",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 89,
@@ -723,7 +723,7 @@
       "relation": "FOLLOWED BY",
       "tail": "FINAL",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 90,
@@ -731,7 +731,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "OFF END OF STRIP",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 91,
@@ -739,7 +739,7 @@
       "relation": "FOLLOWED BY",
       "tail": "ALTIMETER NOT IFR CERTIFIED",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 92,
@@ -747,7 +747,7 @@
       "relation": "HAS CAUSE",
       "tail": "WATER IN FUEL",
       "annotator_a_class": "hazardous",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 93,
@@ -755,7 +755,7 @@
       "relation": "MADE",
       "tail": "HARD LANDING",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 94,
@@ -763,7 +763,7 @@
       "relation": "HAS CAUSE",
       "tail": "HOT OIL SMELL",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "major"
     },
     {
       "i": 95,
@@ -771,7 +771,7 @@
       "relation": "EVENT DISTANCE",
       "tail": "START-UP",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     },
     {
       "i": 96,
@@ -779,7 +779,7 @@
       "relation": "USED BY",
       "tail": "ALTIMETER",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "none"
     },
     {
       "i": 97,
@@ -787,7 +787,7 @@
       "relation": "HAS CAUSE",
       "tail": "OUT OF FUEL",
       "annotator_a_class": "major",
-      "annotator_b_class": null
+      "annotator_b_class": "hazardous"
     },
     {
       "i": 98,
@@ -795,7 +795,7 @@
       "relation": "HAS CAUSE",
       "tail": "FIRE",
       "annotator_a_class": "catastrophic",
-      "annotator_b_class": null
+      "annotator_b_class": "catastrophic"
     },
     {
       "i": 99,
@@ -803,7 +803,7 @@
       "relation": "PART OF",
       "tail": "TAXIING",
       "annotator_a_class": "minor",
-      "annotator_b_class": null
+      "annotator_b_class": "minor"
     }
   ]
 }

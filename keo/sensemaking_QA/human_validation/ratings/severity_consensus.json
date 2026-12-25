@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T14:42:07",
+  "updated_at": "2026-12-25T10:59:28",
   "n_items": 100,
-  "n_consensus_agree": 0,
+  "n_consensus_agree": 51,
   "n_adjudicated": 0,
   "n_conference": 0,
-  "n_open_disagreement": 0,
+  "n_open_disagreement": 49,
   "classes": [
     "catastrophic",
     "hazardous",
@@ -19,9 +19,9 @@
       "relation": "PART OF",
       "tail": "OIL LINE",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 1,
@@ -29,9 +29,9 @@
       "relation": "HAS CAUSE",
       "tail": "OVER RAN RUNWAY INTO A DITCH",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 2,
@@ -39,9 +39,9 @@
       "relation": "HAS CAUSE",
       "tail": "UNABLE TO CLIMB",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 3,
@@ -49,9 +49,9 @@
       "relation": "HAS CAUSE",
       "tail": "LOST CONTROL",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 4,
@@ -59,9 +59,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "200 FEET",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 5,
@@ -69,9 +69,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "INFLIGHT",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 6,
@@ -79,9 +79,9 @@
       "relation": "FOLLOWED BY",
       "tail": "HYDRAULIC ON",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "none",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 7,
@@ -89,9 +89,9 @@
       "relation": "HAS EFFECT",
       "tail": "FORCED LANDING",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 8,
@@ -99,9 +99,9 @@
       "relation": "FOLLOWED BY",
       "tail": "EMERGENCY LANDING",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 9,
@@ -109,9 +109,9 @@
       "relation": "INSTANCE OF",
       "tail": "AIRPLANE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 10,
@@ -119,9 +119,9 @@
       "relation": "HAS CAUSE",
       "tail": "LOST POWER",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 11,
@@ -129,9 +129,9 @@
       "relation": "INSTANCE OF",
       "tail": "DMGD",
       "ann1_class": "none",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 12,
@@ -139,9 +139,9 @@
       "relation": "HAS EFFECT",
       "tail": "TEARING LOOSE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 13,
@@ -149,9 +149,9 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE TO QUIT",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 14,
@@ -159,9 +159,9 @@
       "relation": "HAS EFFECT",
       "tail": "FOUND WATER IN FUEL",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 15,
@@ -169,9 +169,9 @@
       "relation": "NOT FOLLOWED BY",
       "tail": "NOSE GEAR COLLAPSED",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 16,
@@ -179,9 +179,9 @@
       "relation": "HAS CAUSE",
       "tail": "LOSS OF ALTERNATOR",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 17,
@@ -189,9 +189,9 @@
       "relation": "NOT FUELED",
       "tail": "FUEL LEAK",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 18,
@@ -199,9 +199,9 @@
       "relation": "INSTANCE OF",
       "tail": "TOTALLY WORN",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 19,
@@ -209,9 +209,9 @@
       "relation": "HAS EFFECT",
       "tail": "COLLAPSED",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 20,
@@ -219,9 +219,9 @@
       "relation": "HAS CAUSE",
       "tail": "INSTRUMENT LIGHT INOPERATIVE",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 21,
@@ -229,9 +229,9 @@
       "relation": "INSTANCE OF",
       "tail": "OUT",
       "ann1_class": "none",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 22,
@@ -239,9 +239,9 @@
       "relation": "PART OF",
       "tail": "LANDED",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 23,
@@ -249,9 +249,9 @@
       "relation": "HAS CAUSE",
       "tail": "ELECTRICAL SYSTEM FAILED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 24,
@@ -259,9 +259,9 @@
       "relation": "QUIT",
       "tail": "BASE",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 25,
@@ -269,9 +269,9 @@
       "relation": "HAS CAUSE",
       "tail": "VACUUM IN THE TANK",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 26,
@@ -279,9 +279,9 @@
       "relation": "HAS EFFECT",
       "tail": "LANDED ON FREEWAY",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 27,
@@ -289,9 +289,9 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE SHUTDOWN",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 28,
@@ -299,9 +299,9 @@
       "relation": "HAS CAUSE",
       "tail": "WATER IN FUEL",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 29,
@@ -309,9 +309,9 @@
       "relation": "FOLLOWED BY",
       "tail": "TOTAL ELECTRICAL FAILURE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 30,
@@ -319,9 +319,9 @@
       "relation": "FOLLOWED BY",
       "tail": "BATTERY DISCHARING",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 31,
@@ -329,9 +329,9 @@
       "relation": "HAS EFFECT",
       "tail": "NR2 ENGINE FIRE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 32,
@@ -339,9 +339,9 @@
       "relation": "LOCATION",
       "tail": "NEAR",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 33,
@@ -349,9 +349,9 @@
       "relation": "HAS CAUSE",
       "tail": "PREVIOUS HARD LANDING",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 34,
@@ -359,9 +359,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "LIFTOFF",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 35,
@@ -369,9 +369,9 @@
       "relation": "TIME PERIOD",
       "tail": "TAKEOFF",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 36,
@@ -379,9 +379,9 @@
       "relation": "INSTANCE OF",
       "tail": "STALLED AND CRASHED",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 37,
@@ -389,9 +389,9 @@
       "relation": "HAS EFFECT",
       "tail": "COLLAPSED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 38,
@@ -399,9 +399,9 @@
       "relation": "LOCATION",
       "tail": "ENGINE COWL",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 39,
@@ -409,9 +409,9 @@
       "relation": "INSTANCE OF",
       "tail": "EMERGENCY LANDING",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 40,
@@ -419,9 +419,9 @@
       "relation": "HAS EFFECT",
       "tail": "AVOIDING TREES",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "catastrophic",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 41,
@@ -429,9 +429,9 @@
       "relation": "HAS EFFECT",
       "tail": "NOSE GEAR COLLAPSED",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 42,
@@ -439,9 +439,9 @@
       "relation": "HAS CAUSE",
       "tail": "ELECTRICAL FAILURE",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 43,
@@ -449,9 +449,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "BELOW VMC",
       "ann1_class": "none",
-      "ann2_class": null,
+      "ann2_class": "catastrophic",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 44,
@@ -459,9 +459,9 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE TO STOP",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 45,
@@ -469,9 +469,9 @@
       "relation": "LOCATION",
       "tail": "COCKPIT",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 46,
@@ -479,9 +479,9 @@
       "relation": "HAS CAUSE",
       "tail": "FAILED TO REMOVE NOSE DOWNLOCK PIN",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 47,
@@ -489,9 +489,9 @@
       "relation": "LOCATION",
       "tail": "OFF END RWY",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 48,
@@ -499,9 +499,9 @@
       "relation": "NEEDED TO BE PURGED OF AIR",
       "tail": "BRAKE FAILURE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 49,
@@ -509,9 +509,9 @@
       "relation": "FOLLOWED BY",
       "tail": "PLANE CRASHED",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 50,
@@ -519,9 +519,9 @@
       "relation": "PART OF",
       "tail": "RUDDER",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 51,
@@ -529,9 +529,9 @@
       "relation": "HAS CAUSE",
       "tail": "LIFTOFF",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 52,
@@ -539,9 +539,9 @@
       "relation": "HAS CAUSE",
       "tail": "GRASS AND DIRT IN ENGINE COMPARTMENT",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 53,
@@ -549,9 +549,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "200 FEET",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 54,
@@ -559,9 +559,9 @@
       "relation": "SHUT DOWN BY",
       "tail": "ENGINE",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 55,
@@ -569,9 +569,9 @@
       "relation": "FOLLOWED BY",
       "tail": "JUMP START",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 56,
@@ -579,9 +579,9 @@
       "relation": "PART OF",
       "tail": "COWLING",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "none",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 57,
@@ -589,9 +589,9 @@
       "relation": "HAS CAUSE",
       "tail": "DIPSTICK NOT BEING SECURED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 58,
@@ -599,9 +599,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "EMERGENCY LANDING",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 59,
@@ -609,9 +609,9 @@
       "relation": "HAS CAUSE",
       "tail": "BACKFIRED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 60,
@@ -619,9 +619,9 @@
       "relation": "HAS CAUSE",
       "tail": "DUST COVER PLATE NOT REMOVED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 61,
@@ -629,9 +629,9 @@
       "relation": "HAS CAUSE",
       "tail": "REBUILDING",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 62,
@@ -639,9 +639,9 @@
       "relation": "INFLUENCED BY",
       "tail": "ICING FORECAST",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 63,
@@ -649,9 +649,9 @@
       "relation": "HAS CAUSE",
       "tail": "PILOT ABORTED TAKEOFF",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 64,
@@ -659,9 +659,9 @@
       "relation": "FOLLOWS",
       "tail": "FAILED TO SEE WARNING LIGHT",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 65,
@@ -669,9 +669,9 @@
       "relation": "EQUIPPED WITH",
       "tail": "HYDRAULIC PUMP",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 66,
@@ -679,9 +679,9 @@
       "relation": "HAS CAUSE",
       "tail": "SMOKE",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 67,
@@ -689,9 +689,9 @@
       "relation": "PREOCCUPIED WITH",
       "tail": "PREV NOSE WHEEL VIBRATION",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 68,
@@ -699,9 +699,9 @@
       "relation": "INSTANCE OF",
       "tail": "EVENT",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 69,
@@ -709,9 +709,9 @@
       "relation": "HAS CAUSE",
       "tail": "OIL LEAK",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 70,
@@ -719,9 +719,9 @@
       "relation": "INSTANCE OF",
       "tail": "FORCED LANDING",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 71,
@@ -729,9 +729,9 @@
       "relation": "HAS EFFECT",
       "tail": "LOW ON FLUID",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 72,
@@ -739,9 +739,9 @@
       "relation": "LOCATION",
       "tail": "RIGHT TANK",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 73,
@@ -749,9 +749,9 @@
       "relation": "WORN OUT",
       "tail": "BRAKE RESERVOIR",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 74,
@@ -759,9 +759,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "GRASS RUNWAY",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 75,
@@ -769,9 +769,9 @@
       "relation": "HAS CAUSE",
       "tail": "ENGINE QUIT",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 76,
@@ -779,9 +779,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "CRUISE",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 77,
@@ -789,9 +789,9 @@
       "relation": "HAS EFFECT",
       "tail": "ENGINE QUIT",
       "ann1_class": "hazardous",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "hazardous",
+      "final_class": "hazardous",
+      "source": "consensus"
     },
     {
       "item_num": 78,
@@ -799,9 +799,9 @@
       "relation": "HAS CAUSE",
       "tail": "HIGH WIND",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 79,
@@ -809,9 +809,9 @@
       "relation": "INSTANCE OF",
       "tail": "WORN",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 80,
@@ -819,9 +819,9 @@
       "relation": "INSTANCE OF",
       "tail": "PILOT",
       "ann1_class": "none",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "none",
+      "final_class": "none",
+      "source": "consensus"
     },
     {
       "item_num": 81,
@@ -829,9 +829,9 @@
       "relation": "HAS EFFECT",
       "tail": "CRACKED WINDSHIELD",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 82,
@@ -839,9 +839,9 @@
       "relation": "HAS EFFECT",
       "tail": "EXPLODED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "catastrophic",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 83,
@@ -849,9 +849,9 @@
       "relation": "OPENED ON",
       "tail": "TAKEOFF",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 84,
@@ -859,9 +859,9 @@
       "relation": "HAS CAUSE",
       "tail": "TAKEOFF",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 85,
@@ -869,9 +869,9 @@
       "relation": "HAS EFFECT",
       "tail": "CRASHED",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 86,
@@ -879,9 +879,9 @@
       "relation": "FOLLOWED BY",
       "tail": "USED BOOST PUMP",
       "ann1_class": "minor",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "minor",
+      "final_class": "minor",
+      "source": "consensus"
     },
     {
       "item_num": 87,
@@ -889,9 +889,9 @@
       "relation": "HAS CAUSE",
       "tail": "LANDING GEAR SWITCH IMPROPERLY PLACED",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "major",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 88,
@@ -899,9 +899,9 @@
       "relation": "HAD",
       "tail": "ELECTRICAL FAILURE",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 89,
@@ -909,9 +909,9 @@
       "relation": "FOLLOWED BY",
       "tail": "FINAL",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 90,
@@ -919,9 +919,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "OFF END OF STRIP",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 91,
@@ -929,9 +929,9 @@
       "relation": "FOLLOWED BY",
       "tail": "ALTIMETER NOT IFR CERTIFIED",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 92,
@@ -939,9 +939,9 @@
       "relation": "HAS CAUSE",
       "tail": "WATER IN FUEL",
       "ann1_class": "hazardous",
-      "ann2_class": null,
+      "ann2_class": "catastrophic",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 93,
@@ -949,9 +949,9 @@
       "relation": "MADE",
       "tail": "HARD LANDING",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 94,
@@ -959,9 +959,9 @@
       "relation": "HAS CAUSE",
       "tail": "HOT OIL SMELL",
       "ann1_class": "major",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "major",
+      "final_class": "major",
+      "source": "consensus"
     },
     {
       "item_num": 95,
@@ -969,9 +969,9 @@
       "relation": "EVENT DISTANCE",
       "tail": "START-UP",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "minor",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 96,
@@ -979,9 +979,9 @@
       "relation": "USED BY",
       "tail": "ALTIMETER",
       "ann1_class": "minor",
-      "ann2_class": null,
+      "ann2_class": "none",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 97,
@@ -989,9 +989,9 @@
       "relation": "HAS CAUSE",
       "tail": "OUT OF FUEL",
       "ann1_class": "major",
-      "ann2_class": null,
+      "ann2_class": "hazardous",
       "final_class": null,
-      "source": "incomplete_primaries"
+      "source": "open_disagreement"
     },
     {
       "item_num": 98,
@@ -999,9 +999,9 @@
       "relation": "HAS CAUSE",
       "tail": "FIRE",
       "ann1_class": "catastrophic",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "catastrophic",
+      "final_class": "catastrophic",
+      "source": "consensus"
     },
     {
       "item_num": 99,
@@ -1009,9 +1009,9 @@
       "relation": "PART OF",
       "tail": "TAXIING",
       "ann1_class": "minor",
-      "ann2_class": null,
-      "final_class": null,
-      "source": "incomplete_primaries"
+      "ann2_class": "minor",
+      "final_class": "minor",
+      "source": "consensus"
     }
   ]
 }

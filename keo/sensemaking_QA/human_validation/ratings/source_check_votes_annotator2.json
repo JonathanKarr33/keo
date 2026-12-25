@@ -1,0 +1,578 @@
+{
+  "annotator": "2",
+  "task": "source_check",
+  "updated_at": "2026-12-23T12:12:46",
+  "n_rated": 114,
+  "votes": {
+    "1": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T10:55:13"
+    },
+    "2": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T10:55:46"
+    },
+    "3": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T10:56:23"
+    },
+    "4": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T10:57:41"
+    },
+    "5": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T10:58:10"
+    },
+    "6": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T10:59:42"
+    },
+    "7": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:00:14"
+    },
+    "8": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:01:09"
+    },
+    "9": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:01:40"
+    },
+    "10": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:02:33"
+    },
+    "11": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:03:16"
+    },
+    "12": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:03:32"
+    },
+    "13": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:04:26"
+    },
+    "14": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:05:05"
+    },
+    "15": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:05:37"
+    },
+    "16": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:06:25"
+    },
+    "17": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:06:58"
+    },
+    "18": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:07:53"
+    },
+    "19": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:08:34"
+    },
+    "20": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:09:15"
+    },
+    "21": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:09:47"
+    },
+    "22": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:10:33"
+    },
+    "23": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:11:18"
+    },
+    "24": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:11:50"
+    },
+    "25": {
+      "label": "contradicted",
+      "note": "",
+      "updated_at": "2026-12-23T11:12:25"
+    },
+    "26": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:13:06"
+    },
+    "27": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:13:31"
+    },
+    "28": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:14:06"
+    },
+    "29": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:14:52"
+    },
+    "30": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:15:47"
+    },
+    "31": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:16:12"
+    },
+    "32": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:17:34"
+    },
+    "33": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:18:06"
+    },
+    "34": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:18:25"
+    },
+    "35": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:19:03"
+    },
+    "36": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:19:26"
+    },
+    "37": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:19:58"
+    },
+    "38": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:21:33"
+    },
+    "39": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:22:12"
+    },
+    "40": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:22:39"
+    },
+    "41": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:22:57"
+    },
+    "42": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:23:33"
+    },
+    "43": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:24:08"
+    },
+    "44": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:24:37"
+    },
+    "45": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:25:45"
+    },
+    "46": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:26:05"
+    },
+    "47": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:26:59"
+    },
+    "48": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:27:15"
+    },
+    "49": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:28:17"
+    },
+    "50": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:28:57"
+    },
+    "51": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:30:38"
+    },
+    "52": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:30:56"
+    },
+    "53": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:31:10"
+    },
+    "54": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:31:37"
+    },
+    "55": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:32:07"
+    },
+    "56": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:32:50"
+    },
+    "57": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:33:13"
+    },
+    "58": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:33:36"
+    },
+    "59": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:34:59"
+    },
+    "60": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:35:35"
+    },
+    "61": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:36:47"
+    },
+    "62": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:37:04"
+    },
+    "63": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:37:51"
+    },
+    "64": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:39:09"
+    },
+    "65": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:39:41"
+    },
+    "66": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:40:16"
+    },
+    "67": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:41:00"
+    },
+    "68": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:41:36"
+    },
+    "69": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:42:00"
+    },
+    "70": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:42:42"
+    },
+    "71": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:43:11"
+    },
+    "72": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:43:55"
+    },
+    "73": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:44:53"
+    },
+    "74": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:45:45"
+    },
+    "75": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:46:16"
+    },
+    "76": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:47:20"
+    },
+    "77": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:47:46"
+    },
+    "78": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:48:35"
+    },
+    "79": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:49:16"
+    },
+    "80": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:49:44"
+    },
+    "81": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:50:08"
+    },
+    "82": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:50:47"
+    },
+    "83": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:52:03"
+    },
+    "84": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:52:38"
+    },
+    "85": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:53:31"
+    },
+    "86": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:53:47"
+    },
+    "87": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:54:05"
+    },
+    "88": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:54:39"
+    },
+    "89": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:55:12"
+    },
+    "90": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:56:17"
+    },
+    "91": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:57:09"
+    },
+    "92": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:58:04"
+    },
+    "93": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T11:58:28"
+    },
+    "94": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:59:06"
+    },
+    "95": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T11:59:46"
+    },
+    "96": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:00:43"
+    },
+    "97": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T12:01:11"
+    },
+    "98": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:01:48"
+    },
+    "99": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T12:02:22"
+    },
+    "100": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:02:50"
+    },
+    "101": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T12:03:43"
+    },
+    "102": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:04:06"
+    },
+    "103": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:04:33"
+    },
+    "104": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:05:14"
+    },
+    "105": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:05:33"
+    },
+    "106": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:06:15"
+    },
+    "107": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:07:35"
+    },
+    "108": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:08:16"
+    },
+    "109": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:08:42"
+    },
+    "110": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:09:16"
+    },
+    "111": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:10:19"
+    },
+    "112": {
+      "label": "stated",
+      "note": "",
+      "updated_at": "2026-12-23T12:10:39"
+    },
+    "113": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:11:39"
+    },
+    "114": {
+      "label": "absent",
+      "note": "",
+      "updated_at": "2026-12-23T12:12:46"
+    }
+  }
+}
